@@ -780,12 +780,16 @@ class ConversationEngine(
         val freq = ctx.settings.correctionFrequency
         if (freq == CorrectionFrequency.OFF) return null
         if (analysis.act in setOf(DialogAct.GREETING, DialogAct.THANKS, DialogAct.FAREWELL, DialogAct.CLARIFY, DialogAct.ASK_MEANING) && analysis.wordCount <= 5) return null
-        if (state.turn - state.lastCorrectionTurn <= freq.minTurnGap) return null
+        // Right after a correction only clear mistakes are corrected, so the learner isn't nagged
+        // about small things every turn; "Low" keeps its full gap.
+        val withinGap = state.turn - state.lastCorrectionTurn <= freq.minTurnGap
+        if (withinGap && freq == CorrectionFrequency.LOW) return null
         val policy = GrammarPolicy(freq.minConfidence, ctx.settings.showMinorCorrections)
         val rules = grammar.check(text, policy)
         val model = if (ctx.settings.aiGrammar) modelCorrection(text, analysis, state, policy) else null
         val result = mergeCorrections(rules, model) ?: return null
         if (!result.hasMajorIssues && !ctx.settings.showMinorCorrections) return null
+        if (withinGap && result.issues.none { !it.minor && it.confidence >= CLEAR_MISTAKE }) return null
         state.lastCorrectionTurn = state.turn
         result.issues.filter { !it.minor }.forEach { state.sessionErrors += it.ruleId }
         return result
@@ -851,6 +855,8 @@ class ConversationEngine(
 
     private companion object {
         const val MAX_MODEL_WORDS = 60
+        /** Confidence of a mistake that is corrected even right after another correction. */
+        const val CLEAR_MISTAKE = 0.85
         val ACHIEVEMENT_VERBS = setOf("finish", "pass", "win", "graduate", "launch", "complete", "achieve", "promote", "succeed", "manage")
         val LIKE_VERBS = setOf("like", "love", "enjoy", "adore", "prefer")
         val POSSESSION_QUESTION = Regex("^(do you have|have you got|do you own|do you live with|have you ever been to|have you been to|do you play|do you speak|can you speak|can you play|are you learning)\\b", RegexOption.IGNORE_CASE)

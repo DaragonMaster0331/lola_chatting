@@ -68,7 +68,7 @@ class ChatQualityTest {
     @Test fun foodReactionsFitFood() {
         val texts = replies("My favorite food is pho.", topic = "restaurants").map { it.message.text }
         assertTrue(texts.none { "sounds fun" in it.lowercase() || "sounds like fun" in it.lowercase() })
-        assertTrue(texts.joinToString("\n"), texts.count { Regex("(?i)yum|delicious|love pho|hungry|favorites|good choice").containsMatchIn(it) } >= texts.size / 2)
+        assertTrue(texts.joinToString("\n"), texts.count { Regex("(?i)yum|delicious|love pho|hungry|favorites|good choice|tasty|love to try").containsMatchIn(it) } >= texts.size / 2)
     }
 
     @Test fun problemsGetEmpathyNotOddEchoes() {

@@ -14,7 +14,7 @@ invented by a model.
 
 ## Features
 
-- 6 CEFR levels (A1–C2) and 20 topics, ~340 bank questions in 64 scenarios, 763 templates, 771 intent examples.
+- 6 CEFR levels (A1–C2) and 20 topics, ~340 bank questions in 64 scenarios, 756 templates, 771 intent examples.
 - Context-aware replies: reactions fit what the learner said (food, sport, jobs, places, pets,
   illnesses, achievements, "no" answers, their own adjectives: "It was amazing" → "It sounds amazing!"),
   and answers about other people ("My mother is a teacher") get questions about that person.

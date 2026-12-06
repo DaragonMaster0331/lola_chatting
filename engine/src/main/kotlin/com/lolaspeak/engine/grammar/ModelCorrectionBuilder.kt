@@ -68,7 +68,10 @@ class ModelCorrectionBuilder(
 
         val shown = changes.filter { (!it.minor || policy.includeMinor) && it.confidence >= policy.minConfidence }
         if (shown.none { !it.minor } && !(policy.includeMinor && shown.isNotEmpty())) return null
-        val corrected = apply(original, rewrite, a, b, shown.map { it.hunk })
+        // With a real mistake shown, the corrected sentence also gets its capitals fixed ("I", "AI"),
+        // as the rule checker does; those changes are listed only when minor corrections are on.
+        val applied = if (shown.any { !it.minor }) shown + changes.filter { it.ruleId == "capitalization" && it !in shown } else shown
+        val corrected = apply(original, rewrite, a, b, applied.map { it.hunk })
         if (corrected == original) return null
         val natural = polish(apply(original, rewrite, a, b, changes.map { it.hunk }))
         val issues = shown.map { issue(it, original, rewrite, a, b) }

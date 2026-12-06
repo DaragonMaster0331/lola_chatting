@@ -2690,12 +2690,26 @@
   {
    "id": "show_interest_125",
    "cat": "SHOW_INTEREST",
+   "t": "That sounds like a great time.",
+   "lv": "A2-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_126",
+   "cat": "SHOW_INTEREST",
+   "t": "That sounds exciting!",
+   "lv": "B1-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_127",
+   "cat": "SHOW_INTEREST",
    "t": "OK, thank you!",
    "lv": "A1-A2",
    "mood": "neutral"
   },
   {
-   "id": "show_interest_126",
+   "id": "show_interest_128",
    "cat": "SHOW_INTEREST",
    "t": "Oh, that's interesting.",
    "lv": "A2-C2",
@@ -2705,7 +2719,7 @@
    ]
   },
   {
-   "id": "show_interest_127",
+   "id": "show_interest_129",
    "cat": "SHOW_INTEREST",
    "t": "I didn't know that about you.",
    "lv": "B1-C2",
@@ -2715,7 +2729,7 @@
    ]
   },
   {
-   "id": "show_interest_128",
+   "id": "show_interest_130",
    "cat": "SHOW_INTEREST",
    "t": "Thanks, that helps me get to know you.",
    "lv": "B1-C2",
@@ -2725,7 +2739,7 @@
    ]
   },
   {
-   "id": "show_interest_129",
+   "id": "show_interest_131",
    "cat": "SHOW_INTEREST",
    "t": "That's a really interesting detail.",
    "lv": "C1-C2",
@@ -2735,58 +2749,28 @@
    ]
   },
   {
-   "id": "show_interest_130",
+   "id": "show_interest_132",
    "cat": "SHOW_INTEREST",
    "t": "Ah, I understand.",
    "lv": "A2-C2",
    "mood": "negative"
   },
   {
-   "id": "show_interest_131",
+   "id": "show_interest_133",
    "cat": "SHOW_INTEREST",
    "t": "Yes, I can see why.",
    "lv": "B1-C2",
    "mood": "negative"
   },
   {
-   "id": "show_interest_132",
+   "id": "show_interest_134",
    "cat": "SHOW_INTEREST",
    "t": "That's completely understandable.",
    "lv": "C1-C2",
    "mood": "negative"
   },
   {
-   "id": "show_interest_133",
-   "cat": "SHOW_INTEREST",
-   "t": "Yes? Great!",
-   "lv": "A1-A2",
-   "mood": "positive",
-   "tags": [
-    "ctx:yes"
-   ]
-  },
-  {
-   "id": "show_interest_134",
-   "cat": "SHOW_INTEREST",
-   "t": "Oh, nice!",
-   "lv": "A2-C2",
-   "mood": "positive",
-   "tags": [
-    "ctx:yes"
-   ]
-  },
-  {
    "id": "show_interest_135",
-   "cat": "SHOW_INTEREST",
-   "t": "Oh, great! I hoped you'd say that.",
-   "lv": "B1-C2",
-   "mood": "positive",
-   "tags": [
-    "ctx:yes"
-   ]
-  },
-  {
-   "id": "show_interest_136",
    "cat": "SHOW_INTEREST",
    "t": "OK, no problem.",
    "lv": "A1-A2",
@@ -2796,7 +2780,7 @@
    ]
   },
   {
-   "id": "show_interest_137",
+   "id": "show_interest_136",
    "cat": "SHOW_INTEREST",
    "t": "That's fine. Not everyone does.",
    "lv": "B1-C2",
@@ -2806,57 +2790,7 @@
    ]
   },
   {
-   "id": "show_interest_138",
-   "cat": "SHOW_INTEREST",
-   "t": "That sounds like a great time.",
-   "lv": "A2-C2",
-   "mood": "positive",
-   "tags": [
-    "ctx:past"
-   ]
-  },
-  {
-   "id": "show_interest_139",
-   "cat": "SHOW_INTEREST",
-   "t": "What a nice memory!",
-   "lv": "B1-C2",
-   "mood": "positive",
-   "tags": [
-    "ctx:past"
-   ]
-  },
-  {
-   "id": "show_interest_140",
-   "cat": "SHOW_INTEREST",
-   "t": "That sounds exciting!",
-   "lv": "A2-C2",
-   "mood": "positive",
-   "tags": [
-    "ctx:future"
-   ]
-  },
-  {
-   "id": "show_interest_141",
-   "cat": "SHOW_INTEREST",
-   "t": "Something to look forward to!",
-   "lv": "B1-C2",
-   "mood": "positive",
-   "tags": [
-    "ctx:future"
-   ]
-  },
-  {
-   "id": "show_interest_142",
-   "cat": "SHOW_INTEREST",
-   "t": "That's a good plan.",
-   "lv": "B1-C2",
-   "mood": "neutral",
-   "tags": [
-    "ctx:future"
-   ]
-  },
-  {
-   "id": "show_interest_143",
+   "id": "show_interest_137",
    "cat": "SHOW_INTEREST",
    "t": "{adj}! That's the best kind of day.",
    "lv": "B1-C2",
@@ -2865,7 +2799,7 @@
    ]
   },
   {
-   "id": "show_interest_144",
+   "id": "show_interest_138",
    "cat": "SHOW_INTEREST",
    "t": "{adj}? That doesn't sound fun at all.",
    "lv": "C1-C2",
@@ -2874,7 +2808,7 @@
    ]
   },
   {
-   "id": "show_interest_145",
+   "id": "show_interest_139",
    "cat": "SHOW_INTEREST",
    "t": "Great job!",
    "lv": "A1-A2",
@@ -2883,7 +2817,7 @@
    ]
   },
   {
-   "id": "show_interest_146",
+   "id": "show_interest_140",
    "cat": "SHOW_INTEREST",
    "t": "All that hard work paid off!",
    "lv": "B1-C2",
@@ -2892,7 +2826,7 @@
    ]
   },
   {
-   "id": "show_interest_147",
+   "id": "show_interest_141",
    "cat": "SHOW_INTEREST",
    "t": "That's a real accomplishment. Congratulations!",
    "lv": "C1-C2",
@@ -2901,7 +2835,7 @@
    ]
   },
   {
-   "id": "show_interest_148",
+   "id": "show_interest_142",
    "cat": "SHOW_INTEREST",
    "t": "I like that too!",
    "lv": "A1-A2",
@@ -2912,7 +2846,7 @@
    ]
   },
   {
-   "id": "show_interest_149",
+   "id": "show_interest_143",
    "cat": "SHOW_INTEREST",
    "t": "I can tell you really enjoy it.",
    "lv": "B1-C2",
@@ -2923,7 +2857,7 @@
    ]
   },
   {
-   "id": "show_interest_150",
+   "id": "show_interest_144",
    "cat": "SHOW_INTEREST",
    "t": "OK, I see.",
    "lv": "A2-B1",
@@ -2932,7 +2866,7 @@
    ]
   },
   {
-   "id": "show_interest_151",
+   "id": "show_interest_145",
    "cat": "SHOW_INTEREST",
    "t": "That's a very balanced way to look at it.",
    "lv": "C1-C2",
@@ -2941,17 +2875,7 @@
    ]
   },
   {
-   "id": "show_interest_152",
-   "cat": "SHOW_INTEREST",
-   "t": "Oh, that's nice!",
-   "lv": "*",
-   "mood": "neutral",
-   "tags": [
-    "ctx:third"
-   ]
-  },
-  {
-   "id": "show_interest_153",
+   "id": "show_interest_146",
    "cat": "SHOW_INTEREST",
    "t": "That's nice to hear about {whom}.",
    "lv": "A2-C2",
@@ -2961,7 +2885,7 @@
    ]
   },
   {
-   "id": "show_interest_154",
+   "id": "show_interest_147",
    "cat": "SHOW_INTEREST",
    "t": "I'd love to hear more about {whom}.",
    "lv": "B1-C2",
@@ -2971,27 +2895,27 @@
    ]
   },
   {
-   "id": "show_interest_155",
+   "id": "show_interest_148",
    "cat": "SHOW_INTEREST",
    "t": "{X}? I'd love to try {them}!",
    "lv": "A2-C2",
    "mood": "neutral",
    "tags": [
-    "ctx:cat:dish"
+    "ctx:cat:food"
    ]
   },
   {
-   "id": "show_interest_156",
+   "id": "show_interest_149",
    "cat": "SHOW_INTEREST",
    "t": "{X} {is} so tasty.",
    "lv": "B1-C2",
    "mood": "neutral",
    "tags": [
-    "ctx:cat:dish"
+    "ctx:cat:food"
    ]
   },
   {
-   "id": "show_interest_157",
+   "id": "show_interest_150",
    "cat": "SHOW_INTEREST",
    "t": "{X}! Nice.",
    "lv": "*",
@@ -3001,7 +2925,7 @@
    ]
   },
   {
-   "id": "show_interest_158",
+   "id": "show_interest_151",
    "cat": "SHOW_INTEREST",
    "t": "Nothing beats a good {x}.",
    "lv": "B1-C2",
@@ -3011,7 +2935,7 @@
    ]
   },
   {
-   "id": "show_interest_159",
+   "id": "show_interest_152",
    "cat": "SHOW_INTEREST",
    "t": "{X}? It's fun to play with a team!",
    "lv": "A2-C2",
@@ -3021,7 +2945,7 @@
    ]
   },
   {
-   "id": "show_interest_160",
+   "id": "show_interest_153",
    "cat": "SHOW_INTEREST",
    "t": "{X} is great for making friends.",
    "lv": "B1-C2",
@@ -3031,7 +2955,7 @@
    ]
   },
   {
-   "id": "show_interest_161",
+   "id": "show_interest_154",
    "cat": "SHOW_INTEREST",
    "t": "{X}? So many people use {them}!",
    "lv": "A2-C2",
@@ -3041,7 +2965,7 @@
    ]
   },
   {
-   "id": "show_interest_162",
+   "id": "show_interest_155",
    "cat": "SHOW_INTEREST",
    "t": "Oh, {x}! It's easy to spend hours on {them}.",
    "lv": "B1-C2",
@@ -3051,7 +2975,7 @@
    ]
   },
   {
-   "id": "show_interest_163",
+   "id": "show_interest_156",
    "cat": "SHOW_INTEREST",
    "t": "{X}? How interesting!",
    "lv": "*",
@@ -3061,7 +2985,7 @@
    ]
   },
   {
-   "id": "show_interest_164",
+   "id": "show_interest_157",
    "cat": "SHOW_INTEREST",
    "t": "Oh, {x}! I'd love to visit one day.",
    "lv": "A2-C2",
@@ -3071,7 +2995,7 @@
    ]
   },
   {
-   "id": "show_interest_165",
+   "id": "show_interest_158",
    "cat": "SHOW_INTEREST",
    "t": "{X}? I've heard it's a great city.",
    "lv": "A2-C2",
@@ -3081,7 +3005,7 @@
    ]
   },
   {
-   "id": "show_interest_166",
+   "id": "show_interest_159",
    "cat": "SHOW_INTEREST",
    "t": "Oh, {x}! That's a city with lots to see.",
    "lv": "B1-C2",
@@ -3091,7 +3015,7 @@
    ]
   },
   {
-   "id": "show_interest_167",
+   "id": "show_interest_160",
    "cat": "SHOW_INTEREST",
    "t": "Oh, {x}! Nice.",
    "lv": "*",
@@ -3101,7 +3025,7 @@
    ]
   },
   {
-   "id": "show_interest_168",
+   "id": "show_interest_161",
    "cat": "SHOW_INTEREST",
    "t": "The {x}? That sounds nice.",
    "lv": "A2-C2",
@@ -3111,7 +3035,7 @@
    ]
   },
   {
-   "id": "show_interest_169",
+   "id": "show_interest_162",
    "cat": "SHOW_INTEREST",
    "t": "Oh, I see. The weather changes everything!",
    "lv": "A2-C2",
@@ -3121,7 +3045,7 @@
    ]
   },
   {
-   "id": "show_interest_170",
+   "id": "show_interest_163",
    "cat": "SHOW_INTEREST",
    "t": "Oh, by {x}. That's handy.",
    "lv": "A2-C2",
@@ -3131,7 +3055,7 @@
    ]
   },
   {
-   "id": "show_interest_171",
+   "id": "show_interest_164",
    "cat": "SHOW_INTEREST",
    "t": "OK, so you go by {x}.",
    "lv": "B1-C2",
@@ -3141,7 +3065,7 @@
    ]
   },
   {
-   "id": "show_interest_172",
+   "id": "show_interest_165",
    "cat": "SHOW_INTEREST",
    "t": "Oh, {a_x}! That's a big thing.",
    "lv": "A2-C2",
@@ -3151,7 +3075,7 @@
    ]
   },
   {
-   "id": "show_interest_173",
+   "id": "show_interest_166",
    "cat": "SHOW_INTEREST",
    "t": "{a_x} can be a lot of work.",
    "lv": "B1-C2",
@@ -3161,7 +3085,7 @@
    ]
   },
   {
-   "id": "show_interest_174",
+   "id": "show_interest_167",
    "cat": "SHOW_INTEREST",
    "t": "Oh, that sounds nice.",
    "lv": "*",
@@ -3171,7 +3095,7 @@
    ]
   },
   {
-   "id": "show_interest_175",
+   "id": "show_interest_168",
    "cat": "SHOW_INTEREST",
    "t": "Oh, {x}! I like that subject.",
    "lv": "A2-C2",
@@ -3181,7 +3105,7 @@
    ]
   },
   {
-   "id": "show_interest_176",
+   "id": "show_interest_169",
    "cat": "SHOW_INTEREST",
    "t": "Oh, that's nice.",
    "lv": "A2-C2",
@@ -3191,7 +3115,7 @@
    ]
   },
   {
-   "id": "show_interest_177",
+   "id": "show_interest_170",
    "cat": "SHOW_INTEREST",
    "t": "{X}? That sounds so peaceful.",
    "lv": "A2-C2",
@@ -3201,7 +3125,7 @@
    ]
   },
   {
-   "id": "show_interest_178",
+   "id": "show_interest_171",
    "cat": "SHOW_INTEREST",
    "t": "I love seeing people make art.",
    "lv": "A2-C2",
@@ -3211,7 +3135,7 @@
    ]
   },
   {
-   "id": "show_interest_179",
+   "id": "show_interest_172",
    "cat": "SHOW_INTEREST",
    "t": "Oh, I've heard about {x}!",
    "lv": "A2-C2",
@@ -3221,7 +3145,7 @@
    ]
   },
   {
-   "id": "show_interest_180",
+   "id": "show_interest_173",
    "cat": "SHOW_INTEREST",
    "t": "Fun!",
    "lv": "*",
@@ -3231,7 +3155,7 @@
    ]
   },
   {
-   "id": "show_interest_181",
+   "id": "show_interest_174",
    "cat": "SHOW_INTEREST",
    "t": "Oh, how fun! Trips are the best.",
    "lv": "A2-C2",
@@ -3621,7 +3545,7 @@
   {
    "id": "empathy_45",
    "cat": "EMPATHY",
-   "t": "Ouch! That sounds painful.",
+   "t": "Ouch! That sounds painful. I hope you feel better soon.",
    "lv": "A2-C2",
    "tags": [
     "ctx:ent:headache",
@@ -3634,7 +3558,7 @@
   {
    "id": "empathy_46",
    "cat": "EMPATHY",
-   "t": "Oh no! Drink lots of warm water.",
+   "t": "Oh no! Get well soon, and drink lots of warm water.",
    "lv": "A2-C2",
    "tags": [
     "ctx:ent:cold",

@@ -48,9 +48,21 @@ class GrammarChecker(
     fun check(text: String, policy: GrammarPolicy = GrammarPolicy()): GrammarCorrection? {
         val cleaned = Tokenizer.cleanQuotes(text).trim().replace(Regex("\\s+"), " ")
         if (Tokenizer.words(cleaned).size < 2) return null
-        val issues = mutableListOf<GrammarIssue>()
-        val corrected = Tokenizer.sentences(cleaned).map { correctSentence(it, policy, issues) }
+        var issues = mutableListOf<GrammarIssue>()
+        var corrected = Tokenizer.sentences(cleaned).map { correctSentence(it, policy, issues) }
         if (issues.isEmpty()) return null
+        // A sentence with a real mistake is shown with its capitals fixed too ("i want make ai" ->
+        // "I want to make AI"), but those small fixes are listed only when minor corrections are on.
+        if (!policy.includeMinor && issues.any { !it.minor }) {
+            val all = mutableListOf<GrammarIssue>()
+            val full = Tokenizer.sentences(cleaned).map { s ->
+                correctSentence(s, policy.copy(includeMinor = true), all).replaceFirstChar { it.uppercaseChar() }
+            }
+            if (all.count { !it.minor } == issues.count { !it.minor }) {
+                corrected = full
+                issues = all.filterTo(mutableListOf()) { !it.minor }
+            }
+        }
         val correctedText = corrected.joinToString(" ")
         if (correctedText == cleaned) return null
         return GrammarCorrection(cleaned, correctedText, corrected.joinToString(" ") { polish(it) }, issues)
@@ -166,6 +178,9 @@ class GrammarChecker(
         for (i in t.indices) {
             val tok = t[i]
             if (tok.text == "i") edits += Edit(i, i + 1, "I", "capital_i", 0.99, minor = true)
+            if (tok.lower in ACRONYMS && tok.text != acronym(tok.lower) && tok.text.none { it.isUpperCase() }) {
+                edits += Edit(i, i + 1, acronym(tok.lower), "capitalization", 0.95, minor = true)
+            }
             if (tok.pos != Pos.PUNCT && tok.lower in properWords && tok.text[0].isLowerCase() && tok.lower != "may") {
                 edits += Edit(i, i + 1, tok.text.replaceFirstChar { it.uppercaseChar() }, "capitalization", 0.95, minor = true)
             }
@@ -578,6 +593,15 @@ class GrammarChecker(
             "feedback", "software", "evidence", "traffic", "housework", "scenery", "vocabulary", "garbage",
             "jewelry", "machinery", "clothing", "permission", "progress",
         )
+        /** Acronyms written in capitals ("ai" -> "AI"). Only words that are never ordinary words. */
+        val ACRONYMS = setOf(
+            "ai", "tv", "pc", "usa", "uk", "ceo", "atm", "gps", "dvd", "sms", "vr", "dj", "mba", "phd", "nba", "fifa",
+            "bbc", "cnn", "nasa", "html", "wifi", "ok",
+        )
+        private val ACRONYM_FORMS = mapOf("wifi" to "Wi-Fi", "phd" to "PhD")
+
+        fun acronym(word: String): String = ACRONYM_FORMS[word] ?: word.uppercase()
+
         val PROPER_WORDS = setOf(
             "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday",
             "january", "february", "april", "june", "july", "august", "september", "october", "november", "december",

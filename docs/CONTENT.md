@@ -8,7 +8,7 @@ All conversation content lives in `app/src/main/assets/content/` and is listed i
 |---|---|---|
 | `topics.json` | 20 topics: name, keywords, subtopics, opinion subjects, comparison pairs, tutor opinions, related grammar rules | — |
 | `questions/*.json` | Per topic: scenarios (entry questions) and bank questions with variants, suggested answers, tutor answers, next-question routing (`n`), memory slot | `tools/qgen.py` |
-| `templates.json` | 763 templates in 37 categories with slots (`{name}`, `{x}`, `{do_ing}`, …), level, mood, tags | `tools/tgen.py` (reactions, empathy, follow-ups, topic changes and intros; extra rows for every hand-written category in `EXTRA`, ids `<category>_x_<n>`) |
+| `templates.json` | 756 templates in 37 categories with slots (`{name}`, `{x}`, `{do_ing}`, …), level, mood, tags | `tools/tgen.py` (reactions, empathy, follow-ups, topic changes and intros; extra rows for every hand-written category in `EXTRA`, ids `<category>_x_<n>`) |
 | `entities.json` | 38 categories (tree, follow-up questions `fq`, comments `notes`) and 450 entities (`forms`, `act`, `tips`, `wow`, …) | `tools/egen.py` → `tools/check_entities.py` |
 | `intents.json` | 13 dialog-act intents (`act.*`) and 103 answer intents (`ans.*`, topic-scoped, optional entity); 771 examples (extra ones in `EXTRA_EXAMPLES`) | `tools/igen.py` → `tools/check_intents.py` (also writes `int:` routing keys into question files) |
 | `vocabulary.json` | 480 words: 4 per CEFR level for each topic + `general` | `tools/vgen.py` → `tools/check_vocab.py` |

@@ -227,17 +227,12 @@ SHOW_INTEREST += [
     ("A1-A2", P, [], "Very good!"), ("A1-A2", P, [], "Nice one!"), ("A2-C2", P, [], "That sounds really nice."),
     ("A2-C2", P, [], "Oh, how lovely!"), ("B1-C2", P, [], "That really made me smile."), ("B1-C2", P, [], "What a great thing to hear."),
     ("C1-C2", P, [], "That sounds absolutely delightful."),
+    ("A2-C2", P, [], "That sounds like a great time."), ("B1-C2", P, [], "That sounds exciting!"),
     ("A1-A2", N, [], "OK, thank you!"), ("A2-C2", N, ["!ctx:short"], "Oh, that's interesting."),
     ("B1-C2", N, ["!ctx:short"], "I didn't know that about you."), ("B1-C2", N, ["!ctx:short"], "Thanks, that helps me get to know you."),
     ("C1-C2", N, ["!ctx:short"], "That's a really interesting detail."),
     ("A2-C2", NEG, [], "Ah, I understand."), ("B1-C2", NEG, [], "Yes, I can see why."), ("C1-C2", NEG, [], "That's completely understandable."),
-    # yes answers
-    ("A1-A2", P, ["ctx:yes"], "Yes? Great!"), ("A2-C2", P, ["ctx:yes"], "Oh, nice!"), ("B1-C2", P, ["ctx:yes"], "Oh, great! I hoped you'd say that."),
     ("A1-A2", N, ["ctx:no"], "OK, no problem."), ("B1-C2", N, ["ctx:no"], "That's fine. Not everyone does."),
-    # tense
-    ("A2-C2", P, ["ctx:past"], "That sounds like a great time."), ("B1-C2", P, ["ctx:past"], "What a nice memory!"),
-    ("A2-C2", P, ["ctx:future"], "That sounds exciting!"), ("B1-C2", P, ["ctx:future"], "Something to look forward to!"),
-    ("B1-C2", N, ["ctx:future"], "That's a good plan."),
     # adjectives, achievements, likes, opinions
     ("B1-C2", ANY, ["ctx:adj_pos"], "{adj}! That's the best kind of day."), ("C1-C2", ANY, ["ctx:adj_neg"], "{adj}? That doesn't sound fun at all."),
     ("A1-A2", ANY, ["ctx:achievement"], "Great job!"), ("B1-C2", ANY, ["ctx:achievement"], "All that hard work paid off!"),
@@ -245,10 +240,10 @@ SHOW_INTEREST += [
     ("A1-A2", P, ["ctx:likes", "!ctx:third"], "I like that too!"), ("B1-C2", P, ["ctx:likes", "!ctx:third"], "I can tell you really enjoy it."),
     ("A2-B1", ANY, ["ctx:opinion"], "OK, I see."), ("C1-C2", ANY, ["ctx:opinion"], "That's a very balanced way to look at it."),
     # people talked about
-    ("A1-C2", N, ["ctx:third"], "Oh, that's nice!"), ("A2-C2", N, ["ctx:third"], "That's nice to hear about {whom}."),
+    ("A2-C2", N, ["ctx:third"], "That's nice to hear about {whom}."),
     ("B1-C2", N, ["ctx:third"], "I'd love to hear more about {whom}."),
     # categories
-    ("A2-C2", N, c("dish"), "{X}? I'd love to try {them}!"), ("B1-C2", N, c("dish"), "{X} {is} so tasty."),
+    ("A2-C2", N, c("food"), "{X}? I'd love to try {them}!"), ("B1-C2", N, c("food"), "{X} {is} so tasty."),
     ("A1-C2", N, c("drink"), "{X}! Nice."), ("B1-C2", N, c("drink"), "Nothing beats a good {x}."),
     ("A2-C2", N, c("team_sport"), "{X}? It's fun to play with a team!"), ("B1-C2", N, c("team_sport"), "{X} is great for making friends."),
     ("A2-C2", N, c("platform"), "{X}? So many people use {them}!"), ("B1-C2", N, c("platform"), "Oh, {x}! It's easy to spend hours on {them}."),
@@ -272,8 +267,8 @@ EMPATHY += [
     ("A2-C2", ANY, c("illness") + ["!ctx:third"], "Please take care of yourself."),
     ("B1-C2", ANY, c("illness") + ["!ctx:third"], "Make sure you get plenty of rest."),
     ("B1-C2", ANY, ["ctx:third"], "That must be worrying for you."),
-    ("A2-C2", ANY, e("headache", "toothache", "stomachache", "backache") + ["!ctx:third"], "Ouch! That sounds painful."),
-    ("A2-C2", ANY, e("cold", "flu", "cough", "sore_throat", "fever") + ["!ctx:third"], "Oh no! Drink lots of warm water."),
+    ("A2-C2", ANY, e("headache", "toothache", "stomachache", "backache") + ["!ctx:third"], "Ouch! That sounds painful. I hope you feel better soon."),
+    ("A2-C2", ANY, e("cold", "flu", "cough", "sore_throat", "fever") + ["!ctx:third"], "Oh no! Get well soon, and drink lots of warm water."),
     ("A2-C2", ANY, e("insomnia", "tired"), "Sleep is so important."),
     ("B1-C2", ANY, e("exam", "homework", "deadline"), "Hang in there! It will be over soon."),
     ("A2-C2", ANY, e("nervous", "job_interview", "presentation"), "I'm sure you'll do well."),

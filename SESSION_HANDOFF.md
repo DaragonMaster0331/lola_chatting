@@ -1,6 +1,6 @@
 # Session handoff — LolaSpeak offline English tutor (Android)
 
-Last updated: 2026-12-06 (more templates and examples round). **All 10 planned steps done** (app not yet run on a
+Last updated: 2026-12-06 (grammar fix round: "i want make ai"). **All 10 planned steps done** (app not yet run on a
 device). Start with README.md and docs/ for the current picture.
 
 Latest round (same day): test APKs are in `dist/` (git-ignored; arm64 for most phones), handed
@@ -32,8 +32,26 @@ template"): reviewed simulation transcripts plus a new scripted probe (`ChatProb
 - Results: engine 64 tests (6 ONNX skipped), 0 failures; simulation 0 repeated questions, 0 tutor
   grammar flags. App tests pass; new debug APKs copied to `dist/` (SHA256SUMS.txt refreshed).
 
+Grammar fix round (2026-12-06, user screenshot: "i want make ai" not corrected):
+- Cause 1: MEDIUM corrections skipped the turn right after a correction. Now, within the gap, a
+  clear mistake (confidence >= `ConversationEngine.CLEAR_MISTAKE` 0.85) is still corrected; LOW
+  keeps its full gap.
+- Cause 2: the "Better" line kept "i ... ai" because capitalization is minor. Now, when a sentence
+  has a real mistake, both GrammarChecker and ModelCorrectionBuilder also apply capitalization
+  ("I", sentence start, proper words, acronyms) to the corrected text; those are listed as issues
+  only with "show minor corrections". New acronym list (`GrammarChecker.ACRONYMS`: ai -> AI, tv ->
+  TV, wifi -> Wi-Fi...).
+- `GrammarRegressionTest` (3 tests: rules, consecutive corrections, model + rules merge).
+- Found while testing: engine tests read content by path, so Gradle reused stale passing results
+  after content-only changes. `engine/build.gradle.kts` now declares the content dir as a test
+  input. That exposed 2 ChatQualityTest failures from the templates round (generic tense/yes
+  reactions and single entity-specific lines crowding out food/illness reactions); fixed in tgen.py.
+- Results: engine 75 tests (7 ONNX skipped), 0 failures; simulation learner errors corrected
+  78.3 % -> 85.9 %, 0 repeated questions, 0 tutor grammar flags.
+
 More templates and examples round (2026-12-06, user: "add more template and examples"):
-- Templates 432 → 763. `tools/tgen.py`: more rows for SHOW_INTEREST (181), EMPATHY (53),
+- Templates 432 → 756 (763 at first; 7 generic yes/past/future/third-person reactions removed in
+  the grammar fix round because they crowded out topic-specific ones). `tools/tgen.py`: more rows for SHOW_INTEREST (181), EMPATHY (53),
   GENERIC_FOLLOWUP (54), THIRD_PERSON_FOLLOWUP (35), CHANGE_TOPIC (18), 4 intros per topic, and a new
   `EXTRA` table that appends rows to every hand-written category (ids `<category>_x_<n>`; the
   original hand-written ids are untouched). New ctx coverage: yes answers, future plans, dishes,

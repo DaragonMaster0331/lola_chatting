@@ -42,6 +42,8 @@ tasks.register<JavaExec>("precomputeEmbeddings") {
 tasks.withType<Test>().configureEach {
     // Tests read the very same educational content + model that ships in the APK.
     systemProperty("tutor.assets", rootProject.file("app/src/main/assets").absolutePath)
+    // Re-run the tests when the content changes (it is read by path, so Gradle can't see it otherwise).
+    inputs.dir(rootProject.file("app/src/main/assets/content")).withPathSensitivity(PathSensitivity.RELATIVE)
     systemProperty("tutor.reports", layout.buildDirectory.dir("reports/conversation").get().asFile.absolutePath)
     maxHeapSize = "2g"
     // ONNX Runtime's Windows DLL needs the MSVC runtime. Machines without the VC++ redistributable
