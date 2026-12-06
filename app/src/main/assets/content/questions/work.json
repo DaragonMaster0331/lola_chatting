@@ -1,0 +1,422 @@
+{
+ "topic": "work",
+ "scenarios": [
+  {
+   "id": "work.my_job",
+   "title": "Your job",
+   "lv": "A1-C2",
+   "entry": [
+    "work.job",
+    "work.typical_day",
+    "work.future_work"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "work.workplace",
+   "title": "Workplace",
+   "lv": "A1-C2",
+   "entry": [
+    "work.where_work",
+    "work.colleagues",
+    "work.leadership"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "work.remote_work",
+   "title": "Working from home",
+   "lv": "A2-C2",
+   "entry": [
+    "work.remote"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "work.career",
+   "title": "Dream jobs and careers",
+   "lv": "A2-C2",
+   "entry": [
+    "work.dream_job",
+    "work.career_change"
+   ],
+   "w": 1.0
+  }
+ ],
+ "questions": [
+  {
+   "id": "work.job",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What do you do?",
+    "What is your job?",
+    "What do you do for work?"
+   ],
+   "s": [
+    "I'm a teacher.",
+    "I work in an office.",
+    "I'm a student."
+   ],
+   "b": [
+    "I'm an English tutor, so I talk to people all day!"
+   ],
+   "n": {
+    "cat:job": [
+     "work.job_like"
+    ],
+    "any": [
+     "work.job_like"
+    ],
+    "int:ans.unemployed": [
+     "work.dream_job"
+    ],
+    "int:ans.is_student": [
+     "work.dream_job"
+    ],
+    "int:ans.work_from_home": [
+     "work.remote_like"
+    ],
+    "int:ans.like_job": [
+     "work.job_best"
+    ],
+    "int:ans.dislike_job": [
+     "work.job_hard"
+    ],
+    "int:ans.long_hours": [
+     "work.busy_time"
+    ],
+    "int:ans.own_business": [
+     "work.job_best"
+    ]
+   },
+   "slot": "job",
+   "kw": [
+    "job",
+    "work"
+   ]
+  },
+  {
+   "id": "work.job_like",
+   "lv": "A1-B2",
+   "type": "yes_no",
+   "t": [
+    "Do you like your job?",
+    "Do you enjoy your work?"
+   ],
+   "s": [
+    "Yes, I love it.",
+    "It's OK.",
+    "No, not really."
+   ],
+   "n": {
+    "yes": [
+     "work.job_best"
+    ],
+    "no": [
+     "work.job_hard"
+    ],
+    "any": [
+     "work.job_best"
+    ],
+    "int:ans.like_job": [
+     "work.job_best"
+    ],
+    "int:ans.dislike_job": [
+     "work.job_hard"
+    ],
+    "int:ans.long_hours": [
+     "work.busy_time"
+    ]
+   },
+   "kw": [
+    "job",
+    "like"
+   ]
+  },
+  {
+   "id": "work.job_best",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What do you like most about it?",
+    "What's the best part of your job?"
+   ],
+   "s": [
+    "My colleagues.",
+    "I help people.",
+    "I learn new things."
+   ]
+  },
+  {
+   "id": "work.job_hard",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What is the most difficult part?",
+    "What don't you like about it?"
+   ],
+   "s": [
+    "The long hours.",
+    "My boss.",
+    "It's very stressful."
+   ]
+  },
+  {
+   "id": "work.where_work",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "Where do you work?",
+    "Do you work in an office?"
+   ],
+   "s": [
+    "I work in a hospital.",
+    "I work from home.",
+    "I work in a store."
+   ],
+   "slot": "workplace",
+   "kw": [
+    "office",
+    "work"
+   ]
+  },
+  {
+   "id": "work.colleagues",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What are your colleagues like?",
+    "Do you get along with your coworkers?"
+   ],
+   "s": [
+    "They are very friendly.",
+    "Most of them are nice."
+   ],
+   "n": {
+    "any": [
+     "work.lunch"
+    ]
+   },
+   "kw": [
+    "colleague",
+    "coworker"
+   ]
+  },
+  {
+   "id": "work.lunch",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What do you usually do at lunchtime?",
+    "Where do you have lunch on workdays?"
+   ],
+   "s": [
+    "I eat with my colleagues.",
+    "I bring lunch from home.",
+    "I go to a cafe."
+   ],
+   "kw": [
+    "lunch"
+   ]
+  },
+  {
+   "id": "work.typical_day",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What does a typical day at work look like for you?",
+    "Can you describe a normal workday?"
+   ],
+   "s": [
+    "I answer emails and go to meetings.",
+    "I spend most of the day with customers."
+   ],
+   "n": {
+    "any": [
+     "work.busy_time"
+    ]
+   },
+   "kw": [
+    "workday"
+   ]
+  },
+  {
+   "id": "work.busy_time",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "When is your busiest time at work?",
+    "How do you handle very busy days?"
+   ],
+   "s": [
+    "Monday mornings.",
+    "At the end of the month.",
+    "I make a to-do list."
+   ]
+  },
+  {
+   "id": "work.remote",
+   "lv": "A2-C2",
+   "type": "yes_no",
+   "t": [
+    "Have you ever worked from home?",
+    "Do you sometimes work from home?"
+   ],
+   "s": [
+    "Yes, two days a week.",
+    "No, never."
+   ],
+   "b": [
+    "I always work from home – your phone is my office!"
+   ],
+   "n": {
+    "yes": [
+     "work.remote_like"
+    ],
+    "no": [
+     "work.remote_want"
+    ]
+   },
+   "kw": [
+    "home",
+    "remote"
+   ]
+  },
+  {
+   "id": "work.remote_like",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What do you like about working from home?",
+    "How do you stay productive at home?"
+   ],
+   "s": [
+    "No commute.",
+    "I can wear comfortable clothes.",
+    "I have a routine."
+   ]
+  },
+  {
+   "id": "work.remote_want",
+   "lv": "B1-C2",
+   "type": "yes_no",
+   "t": [
+    "Would you like to work from home?",
+    "Would working from home suit you?"
+   ],
+   "s": [
+    "Yes, I think so.",
+    "No, I'd miss my colleagues."
+   ]
+  },
+  {
+   "id": "work.dream_job",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "What is your dream job?",
+    "If you could have any job, what would it be?"
+   ],
+   "s": [
+    "I'd like to be a pilot.",
+    "I want to be a chef.",
+    "My dream job is a designer."
+   ],
+   "b": [
+    "My dream job is exactly this one: talking to people every day!"
+   ],
+   "n": {
+    "any": [
+     "work.dream_why"
+    ]
+   },
+   "kw": [
+    "dream",
+    "job"
+   ]
+  },
+  {
+   "id": "work.dream_why",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Why does that job interest you?",
+    "What attracts you to that job?"
+   ],
+   "s": [
+    "It looks exciting.",
+    "I love traveling.",
+    "I could help people."
+   ]
+  },
+  {
+   "id": "work.career_change",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "Have you ever thought about changing careers?",
+    "What would make you consider a completely different career?"
+   ],
+   "s": [
+    "Yes, I'd like to work in tech.",
+    "A better work-life balance."
+   ],
+   "n": {
+    "any": [
+     "work.skills_need"
+    ]
+   },
+   "kw": [
+    "career"
+   ]
+  },
+  {
+   "id": "work.skills_need",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "What skills would you need to learn for that?",
+    "What do you think is the most valuable skill in your field?"
+   ],
+   "s": [
+    "Programming.",
+    "Communication skills."
+   ]
+  },
+  {
+   "id": "work.future_work",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "How do you think your profession will change in the next ten years?",
+    "To what extent will automation reshape the way people in your field work?"
+   ],
+   "s": [
+    "Many tasks will be automated.",
+    "I think human skills will become more important."
+   ],
+   "kw": [
+    "future",
+    "ai"
+   ]
+  },
+  {
+   "id": "work.leadership",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "What qualities make someone an effective leader at work?",
+    "What's the difference between a good manager and a great one?"
+   ],
+   "s": [
+    "They listen to their team.",
+    "They give clear feedback."
+   ],
+   "kw": [
+    "leader",
+    "manager"
+   ]
+  }
+ ]
+}

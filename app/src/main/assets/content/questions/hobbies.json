@@ -1,0 +1,342 @@
+{
+ "topic": "hobbies",
+ "scenarios": [
+  {
+   "id": "hobbies.free_time",
+   "title": "Free time",
+   "lv": "A1-C2",
+   "entry": [
+    "hobbies.free_time",
+    "hobbies.weekend_hobby",
+    "hobbies.hobby_value"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "hobbies.creative",
+   "title": "Creative hobbies",
+   "lv": "A2-C2",
+   "entry": [
+    "hobbies.hobby_creative",
+    "hobbies.collect"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "hobbies.new",
+   "title": "New and old hobbies",
+   "lv": "A2-C2",
+   "entry": [
+    "hobbies.new_hobby",
+    "hobbies.childhood_hobby",
+    "hobbies.hobby_job"
+   ],
+   "w": 1.0
+  }
+ ],
+ "questions": [
+  {
+   "id": "hobbies.free_time",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What do you do in your free time?",
+    "What do you like to do in your free time?"
+   ],
+   "s": [
+    "I play games.",
+    "I read books.",
+    "I go running."
+   ],
+   "b": [
+    "In my free time, I love reading and learning new words."
+   ],
+   "n": {
+    "cat:game": [
+     "hobbies.games_type"
+    ],
+    "cat:sport": [
+     "hobbies.hobby_often"
+    ],
+    "any": [
+     "hobbies.hobby_often"
+    ],
+    "int:ans.play_games": [
+     "hobbies.games_type"
+    ],
+    "int:ans.creative_hobby": [
+     "hobbies.creative_what"
+    ],
+    "int:ans.outdoor_activities": [
+     "hobbies.hobby_often"
+    ]
+   },
+   "slot": "free_time",
+   "kw": [
+    "free",
+    "time",
+    "hobby"
+   ]
+  },
+  {
+   "id": "hobbies.hobby_often",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "How often do you do that?",
+    "When do you usually do it?"
+   ],
+   "s": [
+    "Every day.",
+    "On weekends.",
+    "After work."
+   ],
+   "n": {
+    "any": [
+     "hobbies.hobby_start"
+    ]
+   }
+  },
+  {
+   "id": "hobbies.hobby_start",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "How did you get into it?",
+    "When did you start?"
+   ],
+   "s": [
+    "My friend showed me.",
+    "When I was a child."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "hobbies.games_type",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What kind of games do you play?",
+    "What's your favorite game?"
+   ],
+   "s": [
+    "Mobile games.",
+    "Football games.",
+    "Puzzle games."
+   ],
+   "n": {
+    "any": [
+     "hobbies.games_with"
+    ]
+   },
+   "kw": [
+    "game"
+   ]
+  },
+  {
+   "id": "hobbies.games_with",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "Do you play alone or with friends?",
+    "Who do you play with?"
+   ],
+   "s": [
+    "Alone.",
+    "With my friends online."
+   ]
+  },
+  {
+   "id": "hobbies.hobby_creative",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Do you have a creative hobby, like drawing or music?",
+    "Do you play a musical instrument?"
+   ],
+   "s": [
+    "Yes, I play the guitar.",
+    "I like drawing.",
+    "No, I don't."
+   ],
+   "n": {
+    "yes": [
+     "hobbies.creative_what"
+    ],
+    "no": [
+     "hobbies.creative_try"
+    ]
+   },
+   "kw": [
+    "draw",
+    "music",
+    "instrument"
+   ]
+  },
+  {
+   "id": "hobbies.creative_what",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What do you create?",
+    "How long have you been doing it?"
+   ],
+   "s": [
+    "I draw comics.",
+    "For about five years."
+   ]
+  },
+  {
+   "id": "hobbies.creative_try",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Is there a creative hobby you'd like to try?",
+    "What would you like to learn to make?"
+   ],
+   "s": [
+    "Painting.",
+    "I'd love to learn the piano."
+   ]
+  },
+  {
+   "id": "hobbies.new_hobby",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "Is there a new hobby you want to try?",
+    "What hobby would you like to start?"
+   ],
+   "s": [
+    "Photography.",
+    "Rock climbing.",
+    "Gardening."
+   ],
+   "n": {
+    "any": [
+     "hobbies.new_hobby_why"
+    ]
+   },
+   "kw": [
+    "new",
+    "hobby"
+   ]
+  },
+  {
+   "id": "hobbies.new_hobby_why",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Why does it interest you?",
+    "What's stopping you?"
+   ],
+   "s": [
+    "It looks fun.",
+    "I don't have enough time.",
+    "It's expensive."
+   ]
+  },
+  {
+   "id": "hobbies.childhood_hobby",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "What hobbies did you have as a child?",
+    "What did you do for fun when you were young?"
+   ],
+   "s": [
+    "I collected stickers.",
+    "I played outside a lot."
+   ],
+   "kw": [
+    "child",
+    "hobby"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "hobbies.collect",
+   "lv": "A2-C2",
+   "type": "yes_no",
+   "t": [
+    "Do you collect anything?",
+    "Have you ever collected something?"
+   ],
+   "s": [
+    "Yes, I collect coins.",
+    "No, I don't."
+   ],
+   "kw": [
+    "collect"
+   ]
+  },
+  {
+   "id": "hobbies.weekend_hobby",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What do you like to do on Sunday?",
+    "What's your favorite weekend activity?"
+   ],
+   "s": [
+    "I go hiking.",
+    "I relax at home.",
+    "I cook a big meal."
+   ],
+   "kw": [
+    "weekend"
+   ]
+  },
+  {
+   "id": "hobbies.hobby_job",
+   "lv": "B1-C2",
+   "type": "yes_no",
+   "t": [
+    "Would you like to turn your hobby into a job?",
+    "Do you think it's a good idea to make money from your hobby?"
+   ],
+   "s": [
+    "Yes, that's my dream.",
+    "No, it would stop being fun."
+   ],
+   "n": {
+    "any": [
+     "hobbies.hobby_job_why"
+    ]
+   },
+   "kw": [
+    "job",
+    "hobby"
+   ]
+  },
+  {
+   "id": "hobbies.hobby_job_why",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Why do you think so?",
+    "What could be the risks?"
+   ],
+   "s": [
+    "It could become stressful.",
+    "I'd love doing what I enjoy every day."
+   ]
+  },
+  {
+   "id": "hobbies.hobby_value",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "Why do you think hobbies are important for adults?",
+    "Do people today have less time for hobbies than previous generations?"
+   ],
+   "s": [
+    "They reduce stress.",
+    "Yes, because we're always connected."
+   ],
+   "kw": [
+    "hobby"
+   ]
+  }
+ ]
+}

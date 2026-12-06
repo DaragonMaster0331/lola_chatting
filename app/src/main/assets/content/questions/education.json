@@ -1,0 +1,374 @@
+{
+ "topic": "education",
+ "scenarios": [
+  {
+   "id": "education.studies",
+   "title": "Studies",
+   "lv": "A1-C2",
+   "entry": [
+    "education.student",
+    "education.school_past",
+    "education.uni_need"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "education.english",
+   "title": "Learning English",
+   "lv": "A1-C2",
+   "entry": [
+    "education.english_why",
+    "education.learn_next"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "education.exams",
+   "title": "Exams and classes",
+   "lv": "A1-C2",
+   "entry": [
+    "education.exams",
+    "education.online_class",
+    "education.homework",
+    "education.system_c"
+   ],
+   "w": 1.0
+  }
+ ],
+ "questions": [
+  {
+   "id": "education.student",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Are you a student?",
+    "Are you studying at the moment?"
+   ],
+   "s": [
+    "Yes, I'm at university.",
+    "No, I work.",
+    "Yes, I take evening classes."
+   ],
+   "n": {
+    "yes": [
+     "education.what_study"
+    ],
+    "no": [
+     "education.school_past"
+    ],
+    "int:ans.is_student": [
+     "education.what_study"
+    ]
+   },
+   "slot": "student",
+   "kw": [
+    "student",
+    "study"
+   ]
+  },
+  {
+   "id": "education.what_study",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What do you study?",
+    "What's your major?"
+   ],
+   "s": [
+    "I study business.",
+    "Computer science.",
+    "English."
+   ],
+   "n": {
+    "any": [
+     "education.study_like"
+    ]
+   },
+   "slot": "major",
+   "kw": [
+    "study"
+   ]
+  },
+  {
+   "id": "education.study_like",
+   "lv": "A1-B2",
+   "type": "yes_no",
+   "t": [
+    "Do you like it?",
+    "Is it interesting?"
+   ],
+   "s": [
+    "Yes, very much.",
+    "It's difficult but interesting."
+   ]
+  },
+  {
+   "id": "education.school_past",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What was your favorite subject at school?",
+    "Which subject did you like at school?"
+   ],
+   "s": [
+    "Math.",
+    "History.",
+    "Art."
+   ],
+   "n": {
+    "any": [
+     "education.teacher_fav"
+    ]
+   },
+   "kw": [
+    "school",
+    "subject"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "education.teacher_fav",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "Who was your favorite teacher?",
+    "Do you remember a teacher you really liked?"
+   ],
+   "s": [
+    "My English teacher.",
+    "Yes, she was very kind."
+   ],
+   "n": {
+    "any": [
+     "education.teacher_why"
+    ]
+   },
+   "kw": [
+    "teacher"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "education.teacher_why",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Why did you like them?",
+    "What made that teacher special?"
+   ],
+   "s": [
+    "She made lessons fun.",
+    "He believed in me."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "education.english_why",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "Why are you learning English?",
+    "What do you want to use English for?"
+   ],
+   "s": [
+    "For my job.",
+    "To travel.",
+    "I like movies in English."
+   ],
+   "b": [
+    "I love English because it connects people from all over the world."
+   ],
+   "n": {
+    "any": [
+     "education.english_hard"
+    ]
+   },
+   "kw": [
+    "english",
+    "learn"
+   ]
+  },
+  {
+   "id": "education.english_hard",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What is difficult for you in English?",
+    "What's the hardest part of learning English?"
+   ],
+   "s": [
+    "Speaking.",
+    "Grammar.",
+    "Listening."
+   ],
+   "n": {
+    "any": [
+     "education.english_practice"
+    ]
+   },
+   "kw": [
+    "english"
+   ]
+  },
+  {
+   "id": "education.english_practice",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "How do you practice English?",
+    "What helps you learn English?"
+   ],
+   "s": [
+    "I watch movies.",
+    "I talk to you!",
+    "I read books."
+   ],
+   "kw": [
+    "practice"
+   ]
+  },
+  {
+   "id": "education.homework",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Did you have a lot of homework at school?",
+    "Did you like doing homework?"
+   ],
+   "s": [
+    "Yes, too much!",
+    "Not really."
+   ],
+   "kw": [
+    "homework"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "education.exams",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Do you get nervous before exams?",
+    "Are you good at taking tests?"
+   ],
+   "s": [
+    "Yes, very nervous.",
+    "No, I'm calm."
+   ],
+   "n": {
+    "yes": [
+     "education.exam_tips"
+    ],
+    "any": [
+     "education.exam_tips"
+    ]
+   },
+   "kw": [
+    "exam",
+    "test"
+   ]
+  },
+  {
+   "id": "education.exam_tips",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "How do you prepare for an important exam?",
+    "What's your best tip for studying?"
+   ],
+   "s": [
+    "I make a plan.",
+    "I study with friends.",
+    "I sleep well."
+   ]
+  },
+  {
+   "id": "education.online_class",
+   "lv": "A2-C2",
+   "type": "yes_no",
+   "t": [
+    "Have you ever taken an online class?",
+    "Do you like learning online?"
+   ],
+   "s": [
+    "Yes, during the pandemic.",
+    "No, never."
+   ],
+   "n": {
+    "any": [
+     "education.online_vs"
+    ]
+   },
+   "kw": [
+    "online",
+    "class"
+   ]
+  },
+  {
+   "id": "education.online_vs",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Do you think online classes are as good as classes in a classroom?",
+    "What are the pros and cons of learning online?"
+   ],
+   "s": [
+    "Not really, I miss the teacher.",
+    "They're flexible but lonely."
+   ]
+  },
+  {
+   "id": "education.learn_next",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What would you like to learn next?",
+    "Is there a new skill you want to learn?"
+   ],
+   "s": [
+    "I want to learn to cook.",
+    "Spanish.",
+    "Programming."
+   ],
+   "kw": [
+    "learn",
+    "skill"
+   ]
+  },
+  {
+   "id": "education.uni_need",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "Do you think a university degree is necessary to be successful?",
+    "What's more valuable, a degree or experience?"
+   ],
+   "s": [
+    "Not always.",
+    "Experience, in my opinion."
+   ],
+   "kw": [
+    "university",
+    "degree"
+   ]
+  },
+  {
+   "id": "education.system_c",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "If you could change one thing about the education system in your country, what would it be?",
+    "How should schools prepare students for jobs that don't exist yet?"
+   ],
+   "s": [
+    "Less memorizing, more thinking.",
+    "Teach problem-solving and creativity."
+   ],
+   "kw": [
+    "education",
+    "system"
+   ]
+  }
+ ]
+}

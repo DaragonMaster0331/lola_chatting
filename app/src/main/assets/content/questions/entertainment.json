@@ -1,0 +1,405 @@
+{
+ "topic": "entertainment",
+ "scenarios": [
+  {
+   "id": "entertainment.movies",
+   "title": "Movies and TV",
+   "lv": "A1-C2",
+   "entry": [
+    "entertainment.movies_like",
+    "entertainment.last_movie",
+    "entertainment.series",
+    "entertainment.book_film"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "entertainment.music",
+   "title": "Music",
+   "lv": "A1-C2",
+   "entry": [
+    "entertainment.music",
+    "entertainment.concert"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "entertainment.reading",
+   "title": "Books and cinema",
+   "lv": "A1-C2",
+   "entry": [
+    "entertainment.books",
+    "entertainment.cinema_home",
+    "entertainment.streaming_c"
+   ],
+   "w": 1.0
+  }
+ ],
+ "questions": [
+  {
+   "id": "entertainment.movies_like",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Do you like movies?",
+    "Do you like watching movies?"
+   ],
+   "s": [
+    "Yes, I love movies.",
+    "Sometimes.",
+    "Not really."
+   ],
+   "b": [
+    "I love movies, especially comedies."
+   ],
+   "n": {
+    "yes": [
+     "entertainment.movie_genre"
+    ],
+    "no": [
+     "entertainment.free_instead"
+    ]
+   },
+   "kw": [
+    "movie",
+    "film"
+   ]
+  },
+  {
+   "id": "entertainment.movie_genre",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What kind of movies do you like?",
+    "What's your favorite type of movie?"
+   ],
+   "s": [
+    "Comedies.",
+    "Action movies.",
+    "Horror movies."
+   ],
+   "n": {
+    "any": [
+     "entertainment.fav_movie"
+    ]
+   },
+   "kw": [
+    "movie"
+   ]
+  },
+  {
+   "id": "entertainment.fav_movie",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What's your favorite movie?",
+    "What's a movie you really love?"
+   ],
+   "s": [
+    "Titanic.",
+    "I love the Harry Potter movies."
+   ],
+   "n": {
+    "any": [
+     "entertainment.movie_why"
+    ]
+   },
+   "kw": [
+    "movie",
+    "favorite"
+   ]
+  },
+  {
+   "id": "entertainment.movie_why",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What do you like about it?",
+    "Why is it special to you?"
+   ],
+   "s": [
+    "The story is beautiful.",
+    "The actors are great.",
+    "It makes me laugh."
+   ]
+  },
+  {
+   "id": "entertainment.free_instead",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What do you like to watch instead?",
+    "What do you do for fun then?"
+   ],
+   "s": [
+    "I watch videos online.",
+    "I read books.",
+    "I listen to music."
+   ]
+  },
+  {
+   "id": "entertainment.last_movie",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "What was the last movie you watched?",
+    "What did you watch last night?"
+   ],
+   "s": [
+    "An action movie.",
+    "A documentary.",
+    "A series on Netflix."
+   ],
+   "n": {
+    "any": [
+     "entertainment.last_movie_good"
+    ]
+   },
+   "kw": [
+    "movie",
+    "watch"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "entertainment.last_movie_good",
+   "lv": "A2-C2",
+   "type": "yes_no",
+   "t": [
+    "Did you like it?",
+    "Would you recommend it?"
+   ],
+   "s": [
+    "Yes, it was great!",
+    "Not really."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "entertainment.series",
+   "lv": "A1-B2",
+   "type": "yes_no",
+   "t": [
+    "Are you watching a series right now?",
+    "Do you watch TV series?"
+   ],
+   "s": [
+    "Yes, a crime series.",
+    "Not right now."
+   ],
+   "n": {
+    "yes": [
+     "entertainment.series_about"
+    ]
+   },
+   "kw": [
+    "series",
+    "show",
+    "tv"
+   ]
+  },
+  {
+   "id": "entertainment.series_about",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What's it about?",
+    "Why do you like it?"
+   ],
+   "s": [
+    "It's about a detective.",
+    "The story is exciting."
+   ]
+  },
+  {
+   "id": "entertainment.music",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What kind of music do you like?",
+    "What music do you listen to?"
+   ],
+   "s": [
+    "Pop music.",
+    "Rock.",
+    "I like many kinds of music."
+   ],
+   "b": [
+    "I love jazz. It's so relaxing."
+   ],
+   "n": {
+    "any": [
+     "entertainment.singer"
+    ]
+   },
+   "slot": "music",
+   "kw": [
+    "music",
+    "song"
+   ]
+  },
+  {
+   "id": "entertainment.singer",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "Who is your favorite singer or band?",
+    "Which artist do you listen to the most?"
+   ],
+   "s": [
+    "Taylor Swift.",
+    "A local band."
+   ],
+   "n": {
+    "any": [
+     "entertainment.concert"
+    ]
+   },
+   "kw": [
+    "singer",
+    "band"
+   ]
+  },
+  {
+   "id": "entertainment.concert",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Have you ever been to a concert?",
+    "Do you like going to concerts?"
+   ],
+   "s": [
+    "Yes, many times!",
+    "No, never."
+   ],
+   "n": {
+    "yes": [
+     "entertainment.concert_best"
+    ]
+   },
+   "kw": [
+    "concert"
+   ]
+  },
+  {
+   "id": "entertainment.concert_best",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What was the best concert you've ever been to?",
+    "Who did you see?"
+   ],
+   "s": [
+    "A rock concert last summer.",
+    "My favorite band in 2019."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "entertainment.books",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Do you like reading books?",
+    "Do you read a lot?"
+   ],
+   "s": [
+    "Yes, I love reading.",
+    "Not much."
+   ],
+   "n": {
+    "yes": [
+     "entertainment.book_now"
+    ]
+   },
+   "kw": [
+    "book",
+    "read"
+   ]
+  },
+  {
+   "id": "entertainment.book_now",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What are you reading at the moment?",
+    "What's the last good book you read?"
+   ],
+   "s": [
+    "A mystery novel.",
+    "A book about history."
+   ]
+  },
+  {
+   "id": "entertainment.cinema_home",
+   "lv": "A2-C2",
+   "type": "choice",
+   "t": [
+    "Do you prefer watching movies at the cinema or at home?",
+    "Cinema or home – where do you like to watch films?"
+   ],
+   "s": [
+    "At the cinema.",
+    "At home."
+   ],
+   "n": {
+    "any": [
+     "entertainment.cinema_why"
+    ]
+   },
+   "kw": [
+    "cinema"
+   ],
+   "opts": [
+    "cinema",
+    "home"
+   ]
+  },
+  {
+   "id": "entertainment.cinema_why",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Why?",
+    "What's the main reason?"
+   ],
+   "s": [
+    "The big screen.",
+    "It's more comfortable at home."
+   ]
+  },
+  {
+   "id": "entertainment.book_film",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "Do you think books are usually better than their movie versions?",
+    "Can you think of a movie that was better than the book?"
+   ],
+   "s": [
+    "Usually the book is better.",
+    "Yes, some movies are better."
+   ],
+   "kw": [
+    "book",
+    "movie"
+   ]
+  },
+  {
+   "id": "entertainment.streaming_c",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "How have streaming services changed the way we consume entertainment?",
+    "Do you think binge-watching is a harmless pleasure or a bad habit?"
+   ],
+   "s": [
+    "We watch whatever we want, whenever we want.",
+    "It depends how often you do it."
+   ],
+   "kw": [
+    "streaming"
+   ]
+  }
+ ]
+}

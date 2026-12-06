@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="end"
+    android:paddingStart="48dp" android:paddingTop="4dp" android:paddingEnd="12dp" android:paddingBottom="4dp">
+    <TextView android:id="@+id/text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:background="@drawable/bg_bubble_user" android:padding="12dp" android:textColor="@color/bubble_user_text"
+        android:textIsSelectable="true" android:textAppearance="?attr/textAppearanceBodyLarge" />
+    <LinearLayout android:id="@+id/correction" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:background="@drawable/bg_correction" android:orientation="vertical" android:padding="10dp"
+        android:visibility="gone">
+        <TextView android:id="@+id/correction_title" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textAppearance="?attr/textAppearanceLabelLarge" android:textStyle="bold" />
+        <TextView android:id="@+id/correction_text" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp" android:textAppearance="?attr/textAppearanceBodyMedium" />
+        <TextView android:id="@+id/correction_natural" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp" android:textAppearance="?attr/textAppearanceBodySmall" android:textStyle="italic" />
+        <TextView android:id="@+id/correction_explain" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:textAppearance="?attr/textAppearanceBodySmall" />
+    </LinearLayout>
+</LinearLayout>

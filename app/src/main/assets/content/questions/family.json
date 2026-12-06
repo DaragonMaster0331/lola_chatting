@@ -1,0 +1,389 @@
+{
+ "topic": "family",
+ "scenarios": [
+  {
+   "id": "family.members",
+   "title": "Family members",
+   "lv": "A1-C2",
+   "entry": [
+    "family.big_small",
+    "family.siblings",
+    "family.close_to"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "family.together",
+   "title": "Family time",
+   "lv": "A1-C2",
+   "entry": [
+    "family.family_time",
+    "family.traditions",
+    "family.parents_live"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "family.growing_up",
+   "title": "Growing up",
+   "lv": "A2-C2",
+   "entry": [
+    "family.childhood",
+    "family.grandparents",
+    "family.parenting_b",
+    "family.family_role"
+   ],
+   "w": 1.0
+  }
+ ],
+ "questions": [
+  {
+   "id": "family.big_small",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "How many people are there in your family?",
+    "Is your family big or small?"
+   ],
+   "s": [
+    "There are four people in my family.",
+    "My family is small.",
+    "I have a big family."
+   ],
+   "b": [
+    "I have a small family: my parents and one sister."
+   ],
+   "n": {
+    "any": [
+     "family.siblings"
+    ],
+    "int:ans.only_child": [
+     "family.only_child"
+    ],
+    "int:ans.big_family": [
+     "family.close_to"
+    ],
+    "int:ans.small_family": [
+     "family.close_to"
+    ]
+   },
+   "slot": "family_size",
+   "kw": [
+    "family"
+   ]
+  },
+  {
+   "id": "family.siblings",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Do you have any brothers or sisters?",
+    "Do you have any siblings?"
+   ],
+   "s": [
+    "Yes, I have a brother.",
+    "Yes, two sisters.",
+    "No, I'm an only child."
+   ],
+   "b": [
+    "I have one older sister. She's very funny."
+   ],
+   "n": {
+    "yes": [
+     "family.sibling_like"
+    ],
+    "no": [
+     "family.only_child"
+    ],
+    "int:ans.only_child": [
+     "family.only_child"
+    ]
+   },
+   "slot": "siblings",
+   "kw": [
+    "brother",
+    "sister"
+   ]
+  },
+  {
+   "id": "family.sibling_like",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What is your brother or sister like?",
+    "Can you describe your brother or sister?"
+   ],
+   "s": [
+    "He is funny and kind.",
+    "She is very smart.",
+    "We are very different."
+   ],
+   "kw": [
+    "brother",
+    "sister"
+   ]
+  },
+  {
+   "id": "family.only_child",
+   "lv": "A2-C2",
+   "type": "yes_no",
+   "t": [
+    "Did you like being an only child?",
+    "Did you ever want a brother or sister?"
+   ],
+   "s": [
+    "Yes, I liked it.",
+    "Sometimes I wanted a brother."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "family.parents_live",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "Where do your parents live?",
+    "Do you live with your family?"
+   ],
+   "s": [
+    "They live in the same city.",
+    "I live with my parents.",
+    "They live in another country."
+   ],
+   "slot": "parents_live",
+   "kw": [
+    "parents",
+    "live"
+   ]
+  },
+  {
+   "id": "family.close_to",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "Who are you closest to in your family?",
+    "Which family member do you talk to the most?"
+   ],
+   "s": [
+    "My mom.",
+    "My older brother.",
+    "My grandmother."
+   ],
+   "b": [
+    "I'm very close to my sister. We talk every day."
+   ],
+   "n": {
+    "any": [
+     "family.close_why"
+    ]
+   },
+   "kw": [
+    "family",
+    "close"
+   ]
+  },
+  {
+   "id": "family.close_why",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Why do you think you're so close?",
+    "What do you usually talk about?"
+   ],
+   "s": [
+    "We have a lot in common.",
+    "She always listens to me."
+   ]
+  },
+  {
+   "id": "family.family_time",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What do you like to do with your family?",
+    "What do you do together as a family?"
+   ],
+   "s": [
+    "We eat dinner together.",
+    "We watch movies.",
+    "We go to the park."
+   ],
+   "n": {
+    "any": [
+     "family.family_weekend"
+    ]
+   },
+   "kw": [
+    "family",
+    "together"
+   ]
+  },
+  {
+   "id": "family.family_weekend",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "When was the last time you saw your whole family?",
+    "What did you do the last time your family got together?"
+   ],
+   "s": [
+    "Last month, for my mom's birthday.",
+    "At New Year."
+   ],
+   "kw": [
+    "family"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "family.traditions",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Does your family have any special traditions?",
+    "What traditions are important in your family?"
+   ],
+   "s": [
+    "We always have a big dinner on holidays.",
+    "We go camping every summer."
+   ],
+   "b": [
+    "Every New Year, my family makes a big breakfast together."
+   ],
+   "n": {
+    "any": [
+     "family.tradition_keep"
+    ]
+   },
+   "kw": [
+    "tradition",
+    "holiday"
+   ]
+  },
+  {
+   "id": "family.tradition_keep",
+   "lv": "B1-C2",
+   "type": "yes_no",
+   "t": [
+    "Would you like to keep those traditions with your own family one day?",
+    "Do you think you'll continue that tradition in the future?"
+   ],
+   "s": [
+    "Yes, definitely.",
+    "Maybe, with some changes."
+   ]
+  },
+  {
+   "id": "family.childhood",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "What did you like to do as a child?",
+    "What was your favorite game when you were a child?"
+   ],
+   "s": [
+    "I liked playing outside.",
+    "I loved drawing.",
+    "I played with my cousins."
+   ],
+   "n": {
+    "any": [
+     "family.childhood_place"
+    ]
+   },
+   "kw": [
+    "child",
+    "childhood"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "family.childhood_place",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What do you remember most about the place where you grew up?",
+    "How has your hometown changed since you were a child?"
+   ],
+   "s": [
+    "It was a small, quiet town.",
+    "There are many new buildings now."
+   ],
+   "kw": [
+    "hometown"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "family.grandparents",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "Can you tell me about your grandparents?",
+    "Do you see your grandparents often?"
+   ],
+   "s": [
+    "My grandmother lives near me.",
+    "I visit them on holidays."
+   ],
+   "kw": [
+    "grandparents"
+   ]
+  },
+  {
+   "id": "family.parenting_b",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "How is parenting today different from when you were growing up?",
+    "Do you think it's harder to raise children today than in the past?"
+   ],
+   "s": [
+    "Kids have more technology now.",
+    "Parents are more careful now."
+   ],
+   "n": {
+    "any": [
+     "family.parenting_c"
+    ]
+   },
+   "kw": [
+    "parents",
+    "children"
+   ]
+  },
+  {
+   "id": "family.parenting_c",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "What values would you most want to pass on to the next generation?",
+    "Which lessons from your parents have shaped you the most?"
+   ],
+   "s": [
+    "Honesty and hard work.",
+    "To be kind to others."
+   ],
+   "kw": [
+    "values"
+   ]
+  },
+  {
+   "id": "family.family_role",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "How do you think the idea of family is changing in modern society?",
+    "Some people say friends are the new family. Would you agree?"
+   ],
+   "s": [
+    "Families are smaller and more diverse.",
+    "Friends can be just as important."
+   ],
+   "kw": [
+    "family",
+    "society"
+   ]
+  }
+ ]
+}

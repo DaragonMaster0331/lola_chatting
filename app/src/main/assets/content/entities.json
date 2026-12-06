@@ -1,0 +1,8630 @@
+{
+ "categories": [
+  {
+   "id": "activity",
+   "fq": [
+    {
+     "t": "How often do you {do}?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Who do you usually {do} with?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Where do you usually {do}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "How long have you been {do_ing}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What do you like most about {do_ing}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What advice would you give to someone who wants to start {do_ing}?",
+     "lv": "B2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Did you enjoy it?",
+     "lv": "A1-B1",
+     "tense": "past"
+    },
+    {
+     "t": "Who did you {do} with?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Where did you {do}?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "How long did you {do} for?",
+     "lv": "B1-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Who are you going to {do} with?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Where are you going to {do}?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Are you looking forward to it?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Do you still {do}?",
+     "lv": "A1-A2",
+     "tag": "recent"
+    },
+    {
+     "t": "Do you {do} a lot these days?",
+     "lv": "A2-C2",
+     "tag": "recent"
+    },
+    {
+     "t": "Have you {do_pp} recently?",
+     "lv": "B1-C2",
+     "tag": "recent"
+    }
+   ],
+   "notes": [
+    {
+     "t": "{Do_ing} is fun!",
+     "lv": "A1-A2"
+    },
+    {
+     "t": "{Do_ing} sounds like a lot of fun.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "parent": "activity",
+   "fq": [
+    {
+     "t": "Do you usually {do} in the morning or in the evening?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Are you good at {do_ing}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you {do} to stay healthy or just for fun?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Have you ever been injured while {do_ing}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you think {do_ing} helps you deal with stress?",
+     "lv": "B2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Were you tired afterwards?",
+     "lv": "A2-C2",
+     "tense": "past"
+    }
+   ],
+   "notes": [
+    {
+     "t": "{Do_ing} is good for your health.",
+     "lv": "A1-A2"
+    },
+    {
+     "t": "{Do_ing} is a great way to stay in shape.",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "Regular exercise like {do_ing} can really boost your mood.",
+     "lv": "B2-C2"
+    }
+   ]
+  },
+  {
+   "id": "team_sport",
+   "parent": "sport",
+   "fq": [
+    {
+     "t": "Do you play on a team?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you watch {x} on TV?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you have a favorite {x} team?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What position do you usually play?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Did your team win?",
+     "lv": "A1-C2",
+     "tense": "past"
+    },
+    {
+     "t": "What was the score?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Who are you going to play against?",
+     "lv": "B1-C2",
+     "tense": "future"
+    }
+   ],
+   "notes": [
+    {
+     "t": "Team sports like {x} are a great way to make friends.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "hobby",
+   "parent": "activity",
+   "fq": [
+    {
+     "t": "Do you {do} every day?",
+     "lv": "A1-A2",
+     "tense": "present"
+    },
+    {
+     "t": "When did you start {do_ing}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "How did you get into {do_ing}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Is {do_ing} an expensive hobby?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Has {do_ing} taught you anything about yourself?",
+     "lv": "B2-C2",
+     "tense": "present"
+    }
+   ],
+   "notes": [
+    {
+     "t": "{Do_ing} is a great way to relax.",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "I think {do_ing} is a wonderful hobby.",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "Having a hobby like {do_ing} is really good for your well-being.",
+     "lv": "B2-C2"
+    }
+   ]
+  },
+  {
+   "id": "game",
+   "parent": "activity",
+   "fq": [
+    {
+     "t": "Are you good at {x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you play online or offline?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What do you like most about {x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Did you win?",
+     "lv": "A1-C2",
+     "tense": "past"
+    }
+   ],
+   "notes": [
+    {
+     "t": "{X} sounds like fun!",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "instrument",
+   "parent": "activity",
+   "fq": [
+    {
+     "t": "Do you have your own {x}?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you take lessons?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Can you read music?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What kind of music do you play?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Who taught you to {do}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What song would you like to learn next?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What song did you play?",
+     "lv": "A2-C2",
+     "tense": "past"
+    }
+   ],
+   "notes": [
+    {
+     "t": "{Do_ing} takes a lot of practice.",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "I've always wanted to learn to {do}.",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "Learning to {do} is great for your brain.",
+     "lv": "B2-C2"
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "parent": "activity",
+   "fq": [
+    {
+     "t": "Do you usually {do} by yourself or with friends?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you {do} in English?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Has {do_ing} helped your English?",
+     "lv": "B2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Was it good?",
+     "lv": "A1-B1",
+     "tense": "past"
+    },
+    {
+     "t": "What was it about?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Would you recommend it?",
+     "lv": "B1-C2",
+     "tense": "past"
+    }
+   ],
+   "notes": [
+    {
+     "t": "{Do_ing} is a nice way to relax.",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "{Do_ing} in English is a great way to learn new words.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "platform",
+   "parent": "media",
+   "fq": [
+    {
+     "t": "How much time do you spend on {x} every day?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What kind of content do you like on {x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you think {x} is good for young people?",
+     "lv": "B2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "fq": [
+    {
+     "t": "When do you usually listen to {x}?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you listen to {x} when you study or work?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "How does {x} make you feel?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Did you enjoy it?",
+     "lv": "A1-B1",
+     "tense": "past"
+    },
+    {
+     "t": "Have you listened to any good {x} recently?",
+     "lv": "B1-C2",
+     "tag": "recent"
+    }
+   ],
+   "notes": [
+    {
+     "t": "Music can really change your mood.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "genre",
+   "parent": "music",
+   "fq": [
+    {
+     "t": "Who is your favorite {x} artist?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What is your favorite {x} song?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Have you ever been to a {x} concert?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "When did you start listening to {x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    }
+   ],
+   "notes": [
+    {
+     "t": "{X} has a really unique sound.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "art",
+   "fq": [
+    {
+     "t": "What kind of {x} do you like?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Who is your favorite artist?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you ever go to art museums or galleries?",
+     "lv": "B1-C2",
+     "tense": "present"
+    }
+   ],
+   "notes": [
+    {
+     "t": "Art is a wonderful way to express yourself.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "fq": [
+    {
+     "t": "How often do you eat {x}?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What kind of {x} do you like?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Where do you usually eat {x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you think {x} {is} healthy?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "{was} {it} good?",
+     "lv": "A1-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Where did you eat {them}?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Did you make {them} yourself?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Who are you going to eat with?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Do you still eat {x} a lot?",
+     "lv": "A1-A2",
+     "tag": "recent"
+    },
+    {
+     "t": "Have you had {x} recently?",
+     "lv": "B1-C2",
+     "tag": "recent"
+    }
+   ],
+   "notes": [
+    {
+     "t": "A lot of people love {x}.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "dish",
+   "parent": "food",
+   "fq": [
+    {
+     "t": "Can you make {x} at home?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What do you usually have with {x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Where can you get really good {x} in your city?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What is the secret to making really good {x}?",
+     "lv": "B2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "drink",
+   "fq": [
+    {
+     "t": "How often do you drink {x}?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "When do you usually drink {x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Where is the best place to get {x} near you?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "{was} {it} good?",
+     "lv": "A1-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Where did you get {them}?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Have you had any {x} today?",
+     "lv": "B1-C2",
+     "tag": "recent"
+    }
+   ]
+  },
+  {
+   "id": "place",
+   "fq": [
+    {
+     "t": "What do you like about {x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Did you have a good time?",
+     "lv": "A1-B1",
+     "tense": "past"
+    },
+    {
+     "t": "Who did you go with?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "What was the best part?",
+     "lv": "B1-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Are you excited?",
+     "lv": "A1-B1",
+     "tense": "future"
+    },
+    {
+     "t": "Who are you going with?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "What are you going to do there?",
+     "lv": "B1-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Have you been to {x} recently?",
+     "lv": "B1-C2",
+     "tag": "recent"
+    }
+   ]
+  },
+  {
+   "id": "destination",
+   "parent": "place",
+   "fq": [
+    {
+     "t": "What is {x} famous for?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What is the food like in {x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What is the weather like in {x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What is the best time of year to visit {x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What should a tourist see in {x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What did you do in {x}?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "How long did you stay in {x}?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "What was the food like in {x}?",
+     "lv": "B1-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Would you like to go back to {x} one day?",
+     "lv": "B1-C2",
+     "tense": "past"
+    },
+    {
+     "t": "What are you going to do in {x}?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "How long are you going to stay in {x}?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Have you been to {x} before?",
+     "lv": "B1-C2",
+     "tense": "future"
+    }
+   ],
+   "notes": [
+    {
+     "t": "I've heard {x} is a wonderful place to visit.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "country",
+   "parent": "destination",
+   "fq": [
+    {
+     "t": "What languages do people speak in {x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What do you think makes {x} different from other countries?",
+     "lv": "B2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "city",
+   "parent": "destination",
+   "fq": [
+    {
+     "t": "Is {x} a big city?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "How do people usually get around in {x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What is the best area to stay in {x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "venue",
+   "parent": "place",
+   "fq": [
+    {
+     "t": "How often do you go to {x}?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Who do you usually go to {x} with?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What do you usually do at {x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What did you do there?",
+     "lv": "A2-C2",
+     "tense": "past"
+    }
+   ]
+  },
+  {
+   "id": "nature",
+   "parent": "place",
+   "fq": [
+    {
+     "t": "How often do you go to {x}?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What do you like to do in {x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you prefer {x} or the city?",
+     "lv": "B1-C2",
+     "tense": "present"
+    }
+   ],
+   "notes": [
+    {
+     "t": "Spending time in nature is so relaxing.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "landmark",
+   "parent": "place",
+   "fq": [
+    {
+     "t": "Have you ever seen {x} in person?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Would you like to visit {x} one day?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Did you take a lot of photos?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Was it very crowded?",
+     "lv": "B1-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Was it as amazing as you expected?",
+     "lv": "B1-C2",
+     "tense": "past"
+    }
+   ]
+  },
+  {
+   "id": "item",
+   "fq": [
+    {
+     "t": "What kind of {x} did you buy?",
+     "lv": "A1-B1",
+     "tense": "past",
+     "verb": "buy"
+    },
+    {
+     "t": "Where did you buy {them}?",
+     "lv": "A2-C2",
+     "tense": "past",
+     "verb": "buy"
+    },
+    {
+     "t": "Are you happy with {them}?",
+     "lv": "B1-C2",
+     "tense": "past",
+     "verb": "buy"
+    },
+    {
+     "t": "What kind of {x} did you get?",
+     "lv": "A1-B1",
+     "tense": "past",
+     "verb": "get"
+    },
+    {
+     "t": "Where did you get {them}?",
+     "lv": "A2-C2",
+     "tense": "past",
+     "verb": "get"
+    },
+    {
+     "t": "Are you happy with {them}?",
+     "lv": "B1-C2",
+     "tense": "past",
+     "verb": "get"
+    },
+    {
+     "t": "How much did {it} cost?",
+     "lv": "A2-C2",
+     "tense": "past",
+     "verb": "buy"
+    },
+    {
+     "t": "Why did you decide to buy {them}?",
+     "lv": "B1-C2",
+     "tense": "past",
+     "verb": "buy"
+    },
+    {
+     "t": "What kind of {x} are you going to buy?",
+     "lv": "A2-C2",
+     "tense": "future",
+     "verb": "buy"
+    },
+    {
+     "t": "Where are you going to buy {them}?",
+     "lv": "A2-C2",
+     "tense": "future",
+     "verb": "buy"
+    },
+    {
+     "t": "How much are you going to spend?",
+     "lv": "B1-C2",
+     "tense": "future",
+     "verb": "buy"
+    }
+   ]
+  },
+  {
+   "id": "clothing",
+   "parent": "item",
+   "fq": [
+    {
+     "t": "What color {is} your favorite {x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Where do you usually buy clothes?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you care a lot about fashion?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What color {is} {it}?",
+     "lv": "A2-C2",
+     "tense": "past",
+     "verb": "buy"
+    },
+    {
+     "t": "What color {is} {it}?",
+     "lv": "A2-C2",
+     "tense": "past",
+     "verb": "get"
+    }
+   ]
+  },
+  {
+   "id": "gadget",
+   "parent": "item",
+   "fq": [
+    {
+     "t": "What do you use your {x} for?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What brand {is} your {x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "How long have you had your {x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Could you live without your {x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What brand {is} {it}?",
+     "lv": "A2-C2",
+     "tense": "past",
+     "verb": "buy"
+    },
+    {
+     "t": "{is} {it} better than your old {x}?",
+     "lv": "B1-C2",
+     "tense": "past",
+     "verb": "buy"
+    },
+    {
+     "t": "{is} {it} better than your old {x}?",
+     "lv": "B1-C2",
+     "tense": "past",
+     "verb": "get"
+    }
+   ]
+  },
+  {
+   "id": "person",
+   "fq": [
+    {
+     "t": "How often do you see your {x}?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you live with your {x}?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What {is} your {x} like?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you get along well with your {x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What do you usually do together?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Did you have a good time together?",
+     "lv": "A1-B1",
+     "tense": "past"
+    },
+    {
+     "t": "What did you do together?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "What are you going to do together?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Have you talked to your {x} recently?",
+     "lv": "B1-C2",
+     "tag": "recent"
+    }
+   ]
+  },
+  {
+   "id": "job",
+   "fq": [
+    {
+     "t": "Do you work every day?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you like being {a_x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Where do you work?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "How long have you been {a_x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What do you like most about being {a_x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What is the hardest part of being {a_x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What skills do you need to be a good {x_sg}?",
+     "lv": "B2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Why do you want to be {a_x}?",
+     "lv": "A2-C2",
+     "tense": "present",
+     "verb": "want"
+    },
+    {
+     "t": "What do you need to do to become {a_x}?",
+     "lv": "B1-C2",
+     "tense": "present",
+     "verb": "want"
+    },
+    {
+     "t": "Why do you want to be {a_x}?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Did you enjoy being {a_x}?",
+     "lv": "B1-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Why did you change jobs?",
+     "lv": "B1-C2",
+     "tense": "past"
+    }
+   ],
+   "notes": [
+    {
+     "t": "Being {a_x} sounds really interesting.",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "I imagine being {a_x} can be quite demanding.",
+     "lv": "B2-C2"
+    }
+   ]
+  },
+  {
+   "id": "problem",
+   "fq": [
+    {
+     "t": "How are you feeling now?",
+     "lv": "A1-C2"
+    },
+    {
+     "t": "Is it getting better?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What usually helps you?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Is it better now?",
+     "lv": "A2-C2",
+     "tense": "past"
+    }
+   ],
+   "notes": [
+    {
+     "t": "I hope things get better soon.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "illness",
+   "parent": "problem",
+   "fq": [
+    {
+     "t": "Have you seen a doctor?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "How long have you had {a_x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Are you taking any medicine?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Are you feeling better now?",
+     "lv": "A1-C2",
+     "tense": "past"
+    }
+   ],
+   "notes": [
+    {
+     "t": "I hope you feel better soon!",
+     "lv": "A1-C2"
+    },
+    {
+     "t": "Make sure you get plenty of rest.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "event",
+   "fq": [
+    {
+     "t": "How are you preparing for it?",
+     "lv": "B1-C2",
+     "tense": "future"
+    }
+   ]
+  },
+  {
+   "id": "occasion",
+   "parent": "event",
+   "fq": [
+    {
+     "t": "How was the {x_sg}?",
+     "lv": "A1-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Who did you go with?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "What was the best part of the {x_sg}?",
+     "lv": "B1-C2",
+     "tense": "past"
+    },
+    {
+     "t": "When is the {x_sg}?",
+     "lv": "A1-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Who are you going with?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "What are you going to wear?",
+     "lv": "B1-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Did you have a good time?",
+     "lv": "A1-B1",
+     "tense": "past"
+    },
+    {
+     "t": "Are you excited?",
+     "lv": "A1-B1",
+     "tense": "future"
+    },
+    {
+     "t": "Are you looking forward to it?",
+     "lv": "A2-C2",
+     "tense": "future"
+    }
+   ]
+  },
+  {
+   "id": "task",
+   "parent": "event",
+   "fq": [
+    {
+     "t": "How did it go?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Was it difficult?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "When is the {x_sg}?",
+     "lv": "A1-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Are you nervous?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "How are you preparing for the {x_sg}?",
+     "lv": "B1-C2",
+     "tense": "future"
+    }
+   ],
+   "notes": [
+    {
+     "t": "Good preparation always makes a big difference.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "journey",
+   "parent": "event",
+   "fq": [
+    {
+     "t": "How was your {x_sg}?",
+     "lv": "A1-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Where did you go?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Who did you go with?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "What was the best part of your {x_sg}?",
+     "lv": "B1-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Where are you going?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "How long are you going to stay?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Have you planned everything yet?",
+     "lv": "B1-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Have you taken any trips recently?",
+     "lv": "B1-C2",
+     "tag": "recent"
+    },
+    {
+     "t": "Did you have a good time?",
+     "lv": "A1-B1",
+     "tense": "past"
+    },
+    {
+     "t": "Are you excited?",
+     "lv": "A1-B1",
+     "tense": "future"
+    },
+    {
+     "t": "Are you looking forward to it?",
+     "lv": "A2-C2",
+     "tense": "future"
+    }
+   ]
+  },
+  {
+   "id": "holiday",
+   "parent": "event",
+   "fq": [
+    {
+     "t": "How do you usually celebrate {x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What is your favorite thing about {x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What special food do people eat at {x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you prefer to spend {x} with family or friends?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "How did you celebrate {x}?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "What did you eat?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "How are you going to celebrate {x}?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Who are you going to spend {x} with?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Did you have a good time?",
+     "lv": "A1-B1",
+     "tense": "past"
+    },
+    {
+     "t": "Are you excited?",
+     "lv": "A1-B1",
+     "tense": "future"
+    },
+    {
+     "t": "Are you looking forward to it?",
+     "lv": "A2-C2",
+     "tense": "future"
+    }
+   ]
+  },
+  {
+   "id": "pet",
+   "fq": [
+    {
+     "t": "What is your {x_sg}'s name?",
+     "lv": "A1-C2",
+     "tense": "present",
+     "verb": "have"
+    },
+    {
+     "t": "How old {is} your {x}?",
+     "lv": "A1-C2",
+     "tense": "present",
+     "verb": "have"
+    },
+    {
+     "t": "Who takes care of your {x}?",
+     "lv": "A2-C2",
+     "tense": "present",
+     "verb": "have"
+    },
+    {
+     "t": "How long have you had your {x}?",
+     "lv": "B1-C2",
+     "tense": "present",
+     "verb": "have"
+    },
+    {
+     "t": "Is it easy to take care of {a_x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "How is your {x_sg} doing?",
+     "lv": "B1-C2",
+     "tag": "recent"
+    }
+   ]
+  },
+  {
+   "id": "subject",
+   "fq": [
+    {
+     "t": "Is {x} difficult for you?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "How many hours a week do you study {x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What do you find most interesting about {x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you think {x} will be useful in your future?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Was {x} your favorite subject at school?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Did you have a good {x} teacher?",
+     "lv": "A2-C2",
+     "tense": "past"
+    }
+   ],
+   "notes": [
+    {
+     "t": "{X} can be really interesting.",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "A good teacher can make {x} so much more interesting.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "fq": [
+    {
+     "t": "Do you like {x}?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What do you usually do in {x}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "How does {x} affect your mood?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Did you stay at home?",
+     "lv": "A1-B1",
+     "tense": "past"
+    },
+    {
+     "t": "What did you do?",
+     "lv": "A2-C2",
+     "tense": "past"
+    }
+   ]
+  },
+  {
+   "id": "transport",
+   "fq": [
+    {
+     "t": "Do you like traveling by {x_sg}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "How long does it take you to get to work by {x_sg}?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What do you like or dislike about traveling by {x_sg}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "How long did the trip take?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "How long will the trip take?",
+     "lv": "A2-C2",
+     "tense": "future"
+    }
+   ]
+  },
+  {
+   "id": "language",
+   "fq": [
+    {
+     "t": "Can you speak {x}?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Is {x} difficult to learn?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Where did you learn {x}?",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "How long have you been learning {x}?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Why did you decide to learn {x}?",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "What is the hardest part of learning {x}?",
+     "lv": "B2-C2",
+     "tense": "present"
+    }
+   ],
+   "notes": [
+    {
+     "t": "Learning {x} opens a lot of doors.",
+     "lv": "B1-C2"
+    }
+   ]
+  }
+ ],
+ "entities": [
+  {
+   "id": "football",
+   "c": "team_sport",
+   "forms": [
+    "football",
+    "soccer"
+   ],
+   "act": "play football",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Football is the most popular sport in the world.",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "Watching a big football match with friends is so exciting.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "basketball",
+   "c": "team_sport",
+   "forms": [
+    "basketball"
+   ],
+   "act": "play basketball",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Basketball is a fast and exciting game.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "volleyball",
+   "c": "team_sport",
+   "forms": [
+    "volleyball",
+    "beach volleyball"
+   ],
+   "act": "play volleyball",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Volleyball on the beach is so much fun.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "baseball",
+   "c": "team_sport",
+   "forms": [
+    "baseball"
+   ],
+   "act": "play baseball",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ]
+  },
+  {
+   "id": "hockey",
+   "c": "team_sport",
+   "forms": [
+    "hockey",
+    "ice hockey"
+   ],
+   "act": "play hockey",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ]
+  },
+  {
+   "id": "rugby",
+   "c": "team_sport",
+   "forms": [
+    "rugby"
+   ],
+   "act": "play rugby",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ]
+  },
+  {
+   "id": "cricket",
+   "c": "team_sport",
+   "forms": [
+    "cricket"
+   ],
+   "act": "play cricket",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ]
+  },
+  {
+   "id": "tennis",
+   "c": "sport",
+   "forms": [
+    "tennis"
+   ],
+   "act": "play tennis",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ],
+   "fq": [
+    {
+     "t": "Who is your favorite tennis player?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "badminton",
+   "c": "sport",
+   "forms": [
+    "badminton"
+   ],
+   "act": "play badminton",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Badminton is really popular in Asia.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "table_tennis",
+   "c": "sport",
+   "forms": [
+    "table tennis",
+    "ping pong"
+   ],
+   "act": "play table tennis",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ]
+  },
+  {
+   "id": "golf",
+   "c": "sport",
+   "forms": [
+    "golf"
+   ],
+   "act": "play golf",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Golf takes a lot of patience.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "swimming",
+   "c": "sport",
+   "forms": [
+    "swimming",
+    "swim"
+   ],
+   "act": "swim",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Swimming is great exercise for your whole body.",
+     "lv": "A2-C2"
+    }
+   ],
+   "fq": [
+    {
+     "t": "Do you swim in a pool or in the sea?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "running",
+   "c": "sport",
+   "forms": [
+    "running",
+    "run",
+    "jogging",
+    "jog"
+   ],
+   "act": "run",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Running is a great way to clear your mind.",
+     "lv": "B1-C2"
+    }
+   ],
+   "fq": [
+    {
+     "t": "How far do you usually run?",
+     "lv": "B1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Have you ever run a race?",
+     "lv": "B2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "cycling",
+   "c": "sport",
+   "forms": [
+    "cycling",
+    "ride a bike",
+    "riding a bike",
+    "bike riding"
+   ],
+   "act": "ride a bike",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Cycling is a great way to see the city.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "yoga",
+   "c": "sport",
+   "forms": [
+    "yoga"
+   ],
+   "act": "do yoga",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health",
+    "personal_development"
+   ],
+   "notes": [
+    {
+     "t": "Yoga is great for your body and your mind.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "working_out",
+   "c": "sport",
+   "forms": [
+    "work out",
+    "working out",
+    "workout",
+    "exercise",
+    "exercising",
+    "go to the gym"
+   ],
+   "act": "work out",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Working out regularly takes real discipline.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "boxing",
+   "c": "sport",
+   "forms": [
+    "boxing"
+   ],
+   "act": "do boxing",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ]
+  },
+  {
+   "id": "martial_arts",
+   "c": "sport",
+   "forms": [
+    "martial arts",
+    "karate",
+    "taekwondo",
+    "kung fu",
+    "judo"
+   ],
+   "name": "martial arts",
+   "act": "do martial arts",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Martial arts teach you a lot of self-discipline.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "skiing",
+   "c": "sport",
+   "forms": [
+    "skiing",
+    "ski"
+   ],
+   "act": "ski",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health",
+    "travel"
+   ]
+  },
+  {
+   "id": "surfing",
+   "c": "sport",
+   "forms": [
+    "surfing",
+    "surf"
+   ],
+   "act": "surf",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health",
+    "travel"
+   ],
+   "wow": true
+  },
+  {
+   "id": "climbing",
+   "c": "sport",
+   "forms": [
+    "climbing",
+    "rock climbing",
+    "bouldering"
+   ],
+   "act": "go climbing",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ],
+   "wow": true
+  },
+  {
+   "id": "skateboarding",
+   "c": "sport",
+   "forms": [
+    "skateboarding",
+    "skateboard"
+   ],
+   "act": "go skateboarding",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ]
+  },
+  {
+   "id": "walking",
+   "c": "sport",
+   "forms": [
+    "walking",
+    "go for a walk",
+    "going for walks"
+   ],
+   "act": "go for a walk",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health",
+    "daily_life"
+   ],
+   "notes": [
+    {
+     "t": "A walk is a simple way to feel better.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "dancing",
+   "c": "hobby",
+   "forms": [
+    "dancing",
+    "dance"
+   ],
+   "act": "dance",
+   "topics": [
+    "hobbies",
+    "entertainment"
+   ],
+   "notes": [
+    {
+     "t": "Dancing is a great way to have fun and stay fit.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "skydiving",
+   "c": "sport",
+   "forms": [
+    "skydiving",
+    "bungee jumping",
+    "scuba diving",
+    "diving"
+   ],
+   "name": "skydiving",
+   "act": "go skydiving",
+   "topics": [
+    "sports",
+    "hobbies",
+    "health"
+   ],
+   "wow": true
+  },
+  {
+   "id": "marathon",
+   "c": "task",
+   "forms": [
+    "marathon",
+    "half marathon"
+   ],
+   "topics": [
+    "sports",
+    "health"
+   ],
+   "fq": [
+    {
+     "t": "What was your time?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "How are you training for it?",
+     "lv": "B1-C2",
+     "tense": "future"
+    }
+   ],
+   "wow": true
+  },
+  {
+   "id": "reading",
+   "c": "hobby",
+   "forms": [
+    "reading",
+    "read"
+   ],
+   "act": "read",
+   "topics": [
+    "hobbies",
+    "education"
+   ],
+   "notes": [
+    {
+     "t": "Reading is a wonderful way to learn new words.",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "A good book can take you to another world.",
+     "lv": "B1-C2"
+    }
+   ],
+   "fq": [
+    {
+     "t": "What kind of books do you like to read?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What is the best book you have ever read?",
+     "lv": "B1-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "cooking",
+   "c": "hobby",
+   "forms": [
+    "cooking",
+    "cook"
+   ],
+   "act": "cook",
+   "topics": [
+    "hobbies",
+    "restaurants"
+   ],
+   "notes": [
+    {
+     "t": "Cooking for other people is so nice.",
+     "lv": "A2-C2"
+    }
+   ],
+   "fq": [
+    {
+     "t": "What is your best dish?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What did you cook?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Who taught you to cook?",
+     "lv": "B1-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "baking",
+   "c": "hobby",
+   "forms": [
+    "baking",
+    "bake"
+   ],
+   "act": "bake",
+   "topics": [
+    "hobbies"
+   ],
+   "fq": [
+    {
+     "t": "What do you like to bake?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What did you bake?",
+     "lv": "A2-C2",
+     "tense": "past"
+    }
+   ]
+  },
+  {
+   "id": "drawing",
+   "c": "hobby",
+   "forms": [
+    "drawing",
+    "draw",
+    "sketching"
+   ],
+   "act": "draw",
+   "topics": [
+    "hobbies"
+   ],
+   "fq": [
+    {
+     "t": "What do you like to draw?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "painting",
+   "c": "hobby",
+   "forms": [
+    "painting",
+    "paint"
+   ],
+   "act": "paint",
+   "topics": [
+    "hobbies"
+   ],
+   "fq": [
+    {
+     "t": "What do you like to paint?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "photography",
+   "c": "hobby",
+   "forms": [
+    "photography",
+    "taking photos",
+    "take photos",
+    "taking pictures",
+    "take pictures"
+   ],
+   "name": "photography",
+   "act": "take photos",
+   "topics": [
+    "hobbies",
+    "travel"
+   ],
+   "fq": [
+    {
+     "t": "What do you like to take photos of?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "gardening",
+   "c": "hobby",
+   "forms": [
+    "gardening",
+    "garden"
+   ],
+   "act": "do gardening",
+   "topics": [
+    "hobbies"
+   ],
+   "fq": [
+    {
+     "t": "What do you grow in your garden?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "singing",
+   "c": "hobby",
+   "forms": [
+    "singing",
+    "sing",
+    "karaoke"
+   ],
+   "act": "sing",
+   "topics": [
+    "hobbies",
+    "entertainment"
+   ],
+   "notes": [
+    {
+     "t": "Singing is a great way to practice English pronunciation.",
+     "lv": "A2-C2"
+    }
+   ],
+   "fq": [
+    {
+     "t": "What songs do you like to sing?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "c": "hobby",
+   "forms": [
+    "writing",
+    "write stories",
+    "writing stories",
+    "write poems"
+   ],
+   "name": "writing",
+   "act": "write",
+   "topics": [
+    "hobbies"
+   ],
+   "fq": [
+    {
+     "t": "What do you like to write about?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "knitting",
+   "c": "hobby",
+   "forms": [
+    "knitting",
+    "knit",
+    "sewing",
+    "sew"
+   ],
+   "act": "knit",
+   "topics": [
+    "hobbies"
+   ]
+  },
+  {
+   "id": "fishing",
+   "c": "hobby",
+   "forms": [
+    "fishing"
+   ],
+   "act": "go fishing",
+   "topics": [
+    "hobbies"
+   ],
+   "notes": [
+    {
+     "t": "Fishing takes a lot of patience.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "camping",
+   "c": "hobby",
+   "forms": [
+    "camping"
+   ],
+   "act": "go camping",
+   "topics": [
+    "hobbies",
+    "travel"
+   ],
+   "notes": [
+    {
+     "t": "Sleeping under the stars sounds amazing.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "hiking",
+   "c": "hobby",
+   "forms": [
+    "hiking",
+    "hike",
+    "trekking"
+   ],
+   "act": "go hiking",
+   "topics": [
+    "hobbies",
+    "travel",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Hiking is a great way to enjoy nature.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "traveling",
+   "c": "hobby",
+   "forms": [
+    "traveling",
+    "travelling",
+    "travel"
+   ],
+   "name": "traveling",
+   "act": "travel",
+   "topics": [
+    "travel",
+    "hobbies"
+   ],
+   "notes": [
+    {
+     "t": "Traveling is the best way to learn about other cultures.",
+     "lv": "A2-C2"
+    }
+   ],
+   "fq": [
+    {
+     "t": "Where would you like to travel next?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "shopping",
+   "c": "hobby",
+   "forms": [
+    "shopping",
+    "go shopping"
+   ],
+   "act": "go shopping",
+   "topics": [
+    "shopping",
+    "hobbies"
+   ],
+   "fq": [
+    {
+     "t": "What do you usually buy?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What did you buy?",
+     "lv": "A2-C2",
+     "tense": "past"
+    }
+   ]
+  },
+  {
+   "id": "collecting",
+   "c": "hobby",
+   "forms": [
+    "collecting",
+    "collect stamps",
+    "collecting stamps",
+    "collect coins"
+   ],
+   "name": "collecting",
+   "act": "collect things",
+   "topics": [
+    "hobbies"
+   ]
+  },
+  {
+   "id": "gaming",
+   "c": "game",
+   "forms": [
+    "gaming",
+    "video games",
+    "video game",
+    "computer games",
+    "games",
+    "play games"
+   ],
+   "name": "video games",
+   "pl": true,
+   "act": "play video games",
+   "topics": [
+    "hobbies",
+    "technology",
+    "entertainment"
+   ],
+   "notes": [
+    {
+     "t": "Video games can be really addictive!",
+     "lv": "A2-C2"
+    }
+   ],
+   "fq": [
+    {
+     "t": "What is your favorite game?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Do you play on your phone or on a computer?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "chess",
+   "c": "game",
+   "forms": [
+    "chess"
+   ],
+   "act": "play chess",
+   "topics": [
+    "hobbies"
+   ],
+   "notes": [
+    {
+     "t": "Chess is great for your brain.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "board_games",
+   "c": "game",
+   "forms": [
+    "board games",
+    "board game",
+    "card games",
+    "cards"
+   ],
+   "name": "board games",
+   "pl": true,
+   "act": "play board games",
+   "topics": [
+    "hobbies",
+    "friends"
+   ],
+   "notes": [
+    {
+     "t": "Board games are perfect for a night with friends.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "puzzles",
+   "c": "game",
+   "forms": [
+    "puzzles",
+    "puzzle",
+    "jigsaw",
+    "sudoku",
+    "crosswords",
+    "crossword"
+   ],
+   "name": "puzzles",
+   "pl": true,
+   "act": "do puzzles",
+   "topics": [
+    "hobbies"
+   ]
+  },
+  {
+   "id": "minecraft",
+   "c": "game",
+   "forms": [
+    "minecraft"
+   ],
+   "name": "Minecraft",
+   "proper": true,
+   "act": "play Minecraft",
+   "topics": [
+    "hobbies",
+    "technology"
+   ]
+  },
+  {
+   "id": "league_of_legends",
+   "c": "game",
+   "forms": [
+    "league of legends"
+   ],
+   "name": "League of Legends",
+   "proper": true,
+   "act": "play League of Legends",
+   "topics": [
+    "hobbies",
+    "technology"
+   ]
+  },
+  {
+   "id": "pubg",
+   "c": "game",
+   "forms": [
+    "pubg"
+   ],
+   "name": "PUBG",
+   "proper": true,
+   "act": "play PUBG",
+   "topics": [
+    "hobbies",
+    "technology"
+   ]
+  },
+  {
+   "id": "mobile_legends",
+   "c": "game",
+   "forms": [
+    "mobile legends"
+   ],
+   "name": "Mobile Legends",
+   "proper": true,
+   "act": "play Mobile Legends",
+   "topics": [
+    "hobbies",
+    "technology"
+   ]
+  },
+  {
+   "id": "fifa",
+   "c": "game",
+   "forms": [
+    "fifa",
+    "ea fc"
+   ],
+   "name": "FIFA",
+   "proper": true,
+   "act": "play FIFA",
+   "topics": [
+    "hobbies",
+    "technology",
+    "sports"
+   ]
+  },
+  {
+   "id": "roblox",
+   "c": "game",
+   "forms": [
+    "roblox"
+   ],
+   "name": "Roblox",
+   "proper": true,
+   "act": "play Roblox",
+   "topics": [
+    "hobbies",
+    "technology"
+   ]
+  },
+  {
+   "id": "guitar",
+   "c": "instrument",
+   "forms": [
+    "guitar",
+    "guitars"
+   ],
+   "name": "guitar",
+   "act": "play the guitar",
+   "topics": [
+    "hobbies",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "piano",
+   "c": "instrument",
+   "forms": [
+    "piano",
+    "keyboard"
+   ],
+   "name": "piano",
+   "act": "play the piano",
+   "topics": [
+    "hobbies",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "violin",
+   "c": "instrument",
+   "forms": [
+    "violin"
+   ],
+   "name": "violin",
+   "act": "play the violin",
+   "topics": [
+    "hobbies",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "drums",
+   "c": "instrument",
+   "forms": [
+    "drums",
+    "drum"
+   ],
+   "name": "drums",
+   "pl": true,
+   "act": "play the drums",
+   "topics": [
+    "hobbies",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "ukulele",
+   "c": "instrument",
+   "forms": [
+    "ukulele"
+   ],
+   "name": "ukulele",
+   "act": "play the ukulele",
+   "topics": [
+    "hobbies",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "flute",
+   "c": "instrument",
+   "forms": [
+    "flute"
+   ],
+   "name": "flute",
+   "act": "play the flute",
+   "topics": [
+    "hobbies",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "saxophone",
+   "c": "instrument",
+   "forms": [
+    "saxophone",
+    "sax"
+   ],
+   "name": "saxophone",
+   "act": "play the saxophone",
+   "topics": [
+    "hobbies",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "cello",
+   "c": "instrument",
+   "forms": [
+    "cello"
+   ],
+   "name": "cello",
+   "act": "play the cello",
+   "topics": [
+    "hobbies",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "movies",
+   "c": "media",
+   "forms": [
+    "movies",
+    "movie",
+    "films",
+    "film",
+    "cinema"
+   ],
+   "name": "movies",
+   "pl": true,
+   "act": "watch movies",
+   "topics": [
+    "entertainment",
+    "hobbies"
+   ],
+   "notes": [
+    {
+     "t": "A good movie can make you think for days.",
+     "lv": "B1-C2"
+    }
+   ],
+   "fq": [
+    {
+     "t": "What kind of movies do you like?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Who is your favorite actor?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What movie did you watch?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "What is the best movie you have ever seen?",
+     "lv": "B1-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "tv_shows",
+   "c": "media",
+   "forms": [
+    "tv shows",
+    "tv show",
+    "series",
+    "tv series",
+    "dramas",
+    "drama",
+    "sitcom"
+   ],
+   "name": "TV shows",
+   "pl": true,
+   "act": "watch TV shows",
+   "topics": [
+    "entertainment"
+   ],
+   "fq": [
+    {
+     "t": "What is your favorite TV show?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Are you watching any good series at the moment?",
+     "lv": "B1-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "tv",
+   "c": "media",
+   "forms": [
+    "tv",
+    "television"
+   ],
+   "name": "TV",
+   "proper": true,
+   "act": "watch TV",
+   "topics": [
+    "entertainment",
+    "daily_life"
+   ],
+   "fq": [
+    {
+     "t": "What do you usually watch on TV?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "k_dramas",
+   "c": "media",
+   "forms": [
+    "k-dramas",
+    "k-drama",
+    "kdrama",
+    "korean dramas",
+    "korean drama"
+   ],
+   "name": "K-dramas",
+   "pl": true,
+   "act": "watch K-dramas",
+   "topics": [
+    "entertainment"
+   ],
+   "fq": [
+    {
+     "t": "What is your favorite K-drama?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "anime",
+   "c": "media",
+   "forms": [
+    "anime",
+    "manga"
+   ],
+   "name": "anime",
+   "act": "watch anime",
+   "topics": [
+    "entertainment",
+    "hobbies"
+   ],
+   "fq": [
+    {
+     "t": "What is your favorite anime?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "cartoons",
+   "c": "media",
+   "forms": [
+    "cartoons",
+    "cartoon"
+   ],
+   "name": "cartoons",
+   "pl": true,
+   "act": "watch cartoons",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "books",
+   "c": "media",
+   "forms": [
+    "a book",
+    "the book",
+    "novels",
+    "novel",
+    "read books",
+    "reading books",
+    "books about"
+   ],
+   "name": "books",
+   "pl": true,
+   "act": "read books",
+   "topics": [
+    "entertainment",
+    "education",
+    "hobbies"
+   ],
+   "fq": [
+    {
+     "t": "What kind of books do you like?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Who is your favorite writer?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What book did you read?",
+     "lv": "A2-C2",
+     "tense": "past"
+    }
+   ]
+  },
+  {
+   "id": "comics",
+   "c": "media",
+   "forms": [
+    "comics",
+    "comic books",
+    "comic"
+   ],
+   "name": "comics",
+   "pl": true,
+   "act": "read comics",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "podcasts",
+   "c": "media",
+   "forms": [
+    "podcasts",
+    "podcast"
+   ],
+   "name": "podcasts",
+   "pl": true,
+   "act": "listen to podcasts",
+   "topics": [
+    "entertainment",
+    "education"
+   ],
+   "notes": [
+    {
+     "t": "Podcasts are a great way to improve your listening skills.",
+     "lv": "B1-C2"
+    }
+   ],
+   "fq": [
+    {
+     "t": "What kind of podcasts do you listen to?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "news",
+   "c": "media",
+   "forms": [
+    "news",
+    "newspaper",
+    "newspapers"
+   ],
+   "name": "the news",
+   "proper": true,
+   "act": "read the news",
+   "topics": [
+    "entertainment",
+    "daily_life"
+   ],
+   "fq": [
+    {
+     "t": "What kind of news are you most interested in?",
+     "lv": "B1-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "documentaries",
+   "c": "media",
+   "forms": [
+    "documentaries",
+    "documentary"
+   ],
+   "name": "documentaries",
+   "pl": true,
+   "act": "watch documentaries",
+   "topics": [
+    "entertainment",
+    "education"
+   ]
+  },
+  {
+   "id": "youtube",
+   "c": "platform",
+   "forms": [
+    "youtube",
+    "youtube videos"
+   ],
+   "name": "YouTube",
+   "proper": true,
+   "act": "watch YouTube",
+   "topics": [
+    "entertainment",
+    "technology"
+   ],
+   "fq": [
+    {
+     "t": "Who is your favorite YouTuber?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "tiktok",
+   "c": "platform",
+   "forms": [
+    "tiktok",
+    "tik tok"
+   ],
+   "name": "TikTok",
+   "proper": true,
+   "act": "watch TikTok",
+   "topics": [
+    "entertainment",
+    "technology"
+   ]
+  },
+  {
+   "id": "netflix",
+   "c": "platform",
+   "forms": [
+    "netflix"
+   ],
+   "name": "Netflix",
+   "proper": true,
+   "act": "watch Netflix",
+   "topics": [
+    "entertainment",
+    "technology"
+   ]
+  },
+  {
+   "id": "facebook",
+   "c": "platform",
+   "forms": [
+    "facebook"
+   ],
+   "name": "Facebook",
+   "proper": true,
+   "act": "use Facebook",
+   "topics": [
+    "technology",
+    "friends"
+   ]
+  },
+  {
+   "id": "instagram",
+   "c": "platform",
+   "forms": [
+    "instagram"
+   ],
+   "name": "Instagram",
+   "proper": true,
+   "act": "use Instagram",
+   "topics": [
+    "technology",
+    "friends"
+   ]
+  },
+  {
+   "id": "social_media",
+   "c": "platform",
+   "forms": [
+    "social media"
+   ],
+   "name": "social media",
+   "act": "use social media",
+   "topics": [
+    "technology",
+    "friends"
+   ]
+  },
+  {
+   "id": "music",
+   "c": "music",
+   "forms": [
+    "music",
+    "songs",
+    "listen to music",
+    "listening to music"
+   ],
+   "name": "music",
+   "act": "listen to music",
+   "topics": [
+    "entertainment",
+    "hobbies"
+   ],
+   "fq": [
+    {
+     "t": "What kind of music do you like?",
+     "lv": "A1-C2",
+     "tense": "present"
+    },
+    {
+     "t": "Who is your favorite singer?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "pop",
+   "c": "genre",
+   "forms": [
+    "pop",
+    "pop music"
+   ],
+   "name": "pop music",
+   "act": "listen to pop music",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "rock",
+   "c": "genre",
+   "forms": [
+    "rock",
+    "rock music"
+   ],
+   "name": "rock music",
+   "act": "listen to rock music",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "jazz",
+   "c": "genre",
+   "forms": [
+    "jazz"
+   ],
+   "name": "jazz",
+   "act": "listen to jazz",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "classical",
+   "c": "genre",
+   "forms": [
+    "classical music",
+    "classical"
+   ],
+   "name": "classical music",
+   "act": "listen to classical music",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "hip_hop",
+   "c": "genre",
+   "forms": [
+    "hip-hop",
+    "hip hop",
+    "rap"
+   ],
+   "name": "hip-hop",
+   "act": "listen to hip-hop",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "kpop",
+   "c": "genre",
+   "forms": [
+    "k-pop",
+    "kpop"
+   ],
+   "name": "K-pop",
+   "proper": true,
+   "act": "listen to K-pop",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "edm",
+   "c": "genre",
+   "forms": [
+    "edm",
+    "electronic music",
+    "dance music"
+   ],
+   "name": "electronic music",
+   "act": "listen to electronic music",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "country_music",
+   "c": "genre",
+   "forms": [
+    "country music"
+   ],
+   "name": "country music",
+   "act": "listen to country music",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "rnb",
+   "c": "genre",
+   "forms": [
+    "r&b",
+    "rnb"
+   ],
+   "name": "R&B",
+   "proper": true,
+   "act": "listen to R&B",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "ballads",
+   "c": "genre",
+   "forms": [
+    "ballads",
+    "ballad"
+   ],
+   "name": "ballads",
+   "pl": true,
+   "act": "listen to ballads",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "vpop",
+   "c": "genre",
+   "forms": [
+    "v-pop",
+    "vpop"
+   ],
+   "name": "V-pop",
+   "proper": true,
+   "act": "listen to V-pop",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "indie",
+   "c": "genre",
+   "forms": [
+    "indie",
+    "indie music"
+   ],
+   "name": "indie music",
+   "act": "listen to indie music",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "art",
+   "c": "art",
+   "forms": [
+    "art",
+    "modern art",
+    "street art",
+    "artwork"
+   ],
+   "name": "art",
+   "topics": [
+    "hobbies",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "rice",
+   "c": "food",
+   "forms": [
+    "rice"
+   ],
+   "name": "rice",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Rice goes well with almost everything.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "noodles",
+   "c": "food",
+   "forms": [
+    "noodles",
+    "noodle"
+   ],
+   "name": "noodles",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "bread",
+   "c": "food",
+   "forms": [
+    "bread"
+   ],
+   "name": "bread",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "fruit",
+   "c": "food",
+   "forms": [
+    "fruit",
+    "fruits"
+   ],
+   "name": "fruit",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Fruit is very good for you.",
+     "lv": "A1-C2"
+    }
+   ]
+  },
+  {
+   "id": "vegetables",
+   "c": "food",
+   "forms": [
+    "vegetables",
+    "vegetable",
+    "veggies"
+   ],
+   "name": "vegetables",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Vegetables are very good for you.",
+     "lv": "A1-C2"
+    }
+   ]
+  },
+  {
+   "id": "meat",
+   "c": "food",
+   "forms": [
+    "meat"
+   ],
+   "name": "meat",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "chicken",
+   "c": "food",
+   "forms": [
+    "chicken"
+   ],
+   "name": "chicken",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "beef",
+   "c": "food",
+   "forms": [
+    "beef"
+   ],
+   "name": "beef",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "pork",
+   "c": "food",
+   "forms": [
+    "pork"
+   ],
+   "name": "pork",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "fish",
+   "c": "food",
+   "forms": [
+    "fish"
+   ],
+   "name": "fish",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Fish is really healthy.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "seafood",
+   "c": "food",
+   "forms": [
+    "seafood",
+    "shrimp",
+    "crab",
+    "prawns"
+   ],
+   "name": "seafood",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Fresh seafood is the best!",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "eggs",
+   "c": "food",
+   "forms": [
+    "eggs",
+    "egg"
+   ],
+   "name": "eggs",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "cheese",
+   "c": "food",
+   "forms": [
+    "cheese"
+   ],
+   "name": "cheese",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "chocolate",
+   "c": "food",
+   "forms": [
+    "chocolate"
+   ],
+   "name": "chocolate",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Chocolate always makes people happy.",
+     "lv": "A1-C2"
+    }
+   ]
+  },
+  {
+   "id": "ice_cream",
+   "c": "food",
+   "forms": [
+    "ice cream"
+   ],
+   "name": "ice cream",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Ice cream is perfect on a hot day.",
+     "lv": "A1-C2"
+    }
+   ]
+  },
+  {
+   "id": "cake",
+   "c": "food",
+   "forms": [
+    "cake",
+    "cakes"
+   ],
+   "name": "cake",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "cookies",
+   "c": "food",
+   "forms": [
+    "cookies",
+    "cookie",
+    "biscuits"
+   ],
+   "name": "cookies",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "salad",
+   "c": "food",
+   "forms": [
+    "salad",
+    "salads"
+   ],
+   "name": "salad",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "soup",
+   "c": "food",
+   "forms": [
+    "soup"
+   ],
+   "name": "soup",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "tofu",
+   "c": "food",
+   "forms": [
+    "tofu"
+   ],
+   "name": "tofu",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "apples",
+   "c": "food",
+   "forms": [
+    "apples",
+    "apple"
+   ],
+   "name": "apples",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "bananas",
+   "c": "food",
+   "forms": [
+    "bananas",
+    "banana"
+   ],
+   "name": "bananas",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "mangoes",
+   "c": "food",
+   "forms": [
+    "mangoes",
+    "mango",
+    "mangos"
+   ],
+   "name": "mangoes",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Mangoes are so sweet in summer.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "strawberries",
+   "c": "food",
+   "forms": [
+    "strawberries",
+    "strawberry"
+   ],
+   "name": "strawberries",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "spicy_food",
+   "c": "food",
+   "forms": [
+    "spicy food"
+   ],
+   "name": "spicy food",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Some people love spicy food, and some people can't eat it at all!",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "fast_food",
+   "c": "food",
+   "forms": [
+    "fast food",
+    "junk food"
+   ],
+   "name": "fast food",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Fast food is tasty, but it isn't very healthy.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "street_food",
+   "c": "food",
+   "forms": [
+    "street food"
+   ],
+   "name": "street food",
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ],
+   "notes": [
+    {
+     "t": "Street food is often the most delicious food.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "sweets",
+   "c": "food",
+   "forms": [
+    "sweets",
+    "candy",
+    "desserts",
+    "dessert"
+   ],
+   "name": "sweets",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "snacks",
+   "c": "food",
+   "forms": [
+    "snacks",
+    "snack",
+    "chips",
+    "french fries",
+    "fries"
+   ],
+   "name": "snacks",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "daily_life",
+    "health"
+   ]
+  },
+  {
+   "id": "pizza",
+   "c": "dish",
+   "forms": [
+    "pizza",
+    "pizzas"
+   ],
+   "name": "pizza",
+   "topics": [
+    "restaurants",
+    "travel"
+   ],
+   "notes": [
+    {
+     "t": "Pizza is delicious!",
+     "lv": "A1-C2"
+    }
+   ]
+  },
+  {
+   "id": "sushi",
+   "c": "dish",
+   "forms": [
+    "sushi"
+   ],
+   "name": "sushi",
+   "topics": [
+    "restaurants",
+    "travel"
+   ],
+   "notes": [
+    {
+     "t": "Sushi is one of my favorite foods.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "pho",
+   "c": "dish",
+   "forms": [
+    "pho",
+    "beef noodle soup"
+   ],
+   "name": "pho",
+   "topics": [
+    "restaurants",
+    "travel"
+   ],
+   "notes": [
+    {
+     "t": "Pho is famous all over the world.",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "The broth is the most important part of a good bowl of pho.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "burgers",
+   "c": "dish",
+   "forms": [
+    "burgers",
+    "burger",
+    "hamburger",
+    "hamburgers"
+   ],
+   "name": "burgers",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "pasta",
+   "c": "dish",
+   "forms": [
+    "pasta",
+    "spaghetti"
+   ],
+   "name": "pasta",
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "ramen",
+   "c": "dish",
+   "forms": [
+    "ramen"
+   ],
+   "name": "ramen",
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "curry",
+   "c": "dish",
+   "forms": [
+    "curry"
+   ],
+   "name": "curry",
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "fried_rice",
+   "c": "dish",
+   "forms": [
+    "fried rice"
+   ],
+   "name": "fried rice",
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "banh_mi",
+   "c": "dish",
+   "forms": [
+    "banh mi"
+   ],
+   "name": "banh mi",
+   "topics": [
+    "restaurants",
+    "travel"
+   ],
+   "notes": [
+    {
+     "t": "Banh mi is a perfect breakfast.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "spring_rolls",
+   "c": "dish",
+   "forms": [
+    "spring rolls",
+    "spring roll"
+   ],
+   "name": "spring rolls",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "steak",
+   "c": "dish",
+   "forms": [
+    "steak"
+   ],
+   "name": "steak",
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "sandwiches",
+   "c": "dish",
+   "forms": [
+    "sandwiches",
+    "sandwich"
+   ],
+   "name": "sandwiches",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "tacos",
+   "c": "dish",
+   "forms": [
+    "tacos",
+    "taco"
+   ],
+   "name": "tacos",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "dumplings",
+   "c": "dish",
+   "forms": [
+    "dumplings",
+    "dumpling"
+   ],
+   "name": "dumplings",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "hot_pot",
+   "c": "dish",
+   "forms": [
+    "hot pot",
+    "hotpot"
+   ],
+   "name": "hot pot",
+   "topics": [
+    "restaurants",
+    "travel"
+   ],
+   "notes": [
+    {
+     "t": "Hot pot is perfect for sharing with friends.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "kimchi",
+   "c": "dish",
+   "forms": [
+    "kimchi"
+   ],
+   "name": "kimchi",
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "bun_cha",
+   "c": "dish",
+   "forms": [
+    "bun cha"
+   ],
+   "name": "bun cha",
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "fried_chicken",
+   "c": "dish",
+   "forms": [
+    "fried chicken"
+   ],
+   "name": "fried chicken",
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "bbq",
+   "c": "dish",
+   "forms": [
+    "bbq",
+    "barbecue food",
+    "grilled meat"
+   ],
+   "name": "barbecue",
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "japanese_food",
+   "c": "dish",
+   "forms": [
+    "japanese food"
+   ],
+   "name": "Japanese food",
+   "proper": true,
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "vietnamese_food",
+   "c": "dish",
+   "forms": [
+    "vietnamese food"
+   ],
+   "name": "Vietnamese food",
+   "proper": true,
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "korean_food",
+   "c": "dish",
+   "forms": [
+    "korean food"
+   ],
+   "name": "Korean food",
+   "proper": true,
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "chinese_food",
+   "c": "dish",
+   "forms": [
+    "chinese food"
+   ],
+   "name": "Chinese food",
+   "proper": true,
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "thai_food",
+   "c": "dish",
+   "forms": [
+    "thai food"
+   ],
+   "name": "Thai food",
+   "proper": true,
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "italian_food",
+   "c": "dish",
+   "forms": [
+    "italian food"
+   ],
+   "name": "Italian food",
+   "proper": true,
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "indian_food",
+   "c": "dish",
+   "forms": [
+    "indian food"
+   ],
+   "name": "Indian food",
+   "proper": true,
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "mexican_food",
+   "c": "dish",
+   "forms": [
+    "mexican food"
+   ],
+   "name": "Mexican food",
+   "proper": true,
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "french_food",
+   "c": "dish",
+   "forms": [
+    "french food"
+   ],
+   "name": "French food",
+   "proper": true,
+   "topics": [
+    "restaurants",
+    "travel"
+   ]
+  },
+  {
+   "id": "coffee",
+   "c": "drink",
+   "forms": [
+    "coffee",
+    "iced coffee",
+    "latte",
+    "cappuccino",
+    "espresso"
+   ],
+   "name": "coffee",
+   "topics": [
+    "restaurants",
+    "daily_life"
+   ],
+   "notes": [
+    {
+     "t": "Vietnamese coffee is really strong!",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "tea",
+   "c": "drink",
+   "forms": [
+    "tea",
+    "green tea"
+   ],
+   "name": "tea",
+   "topics": [
+    "restaurants",
+    "daily_life"
+   ],
+   "notes": [
+    {
+     "t": "A cup of tea is so relaxing.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "milk_tea",
+   "c": "drink",
+   "forms": [
+    "milk tea",
+    "bubble tea",
+    "boba"
+   ],
+   "name": "milk tea",
+   "topics": [
+    "restaurants",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "juice",
+   "c": "drink",
+   "forms": [
+    "juice",
+    "orange juice"
+   ],
+   "name": "juice",
+   "topics": [
+    "restaurants",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "water",
+   "c": "drink",
+   "forms": [
+    "water"
+   ],
+   "name": "water",
+   "topics": [
+    "restaurants",
+    "daily_life"
+   ],
+   "notes": [
+    {
+     "t": "It's important to drink a lot of water.",
+     "lv": "A1-C2"
+    }
+   ]
+  },
+  {
+   "id": "milk",
+   "c": "drink",
+   "forms": [
+    "milk"
+   ],
+   "name": "milk",
+   "topics": [
+    "restaurants",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "beer",
+   "c": "drink",
+   "forms": [
+    "beer"
+   ],
+   "name": "beer",
+   "topics": [
+    "restaurants",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "wine",
+   "c": "drink",
+   "forms": [
+    "wine"
+   ],
+   "name": "wine",
+   "topics": [
+    "restaurants",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "smoothies",
+   "c": "drink",
+   "forms": [
+    "smoothies",
+    "smoothie"
+   ],
+   "name": "smoothies",
+   "pl": true,
+   "topics": [
+    "restaurants",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "soda",
+   "c": "drink",
+   "forms": [
+    "soda",
+    "coke",
+    "soft drinks",
+    "soft drink"
+   ],
+   "name": "soda",
+   "topics": [
+    "restaurants",
+    "daily_life"
+   ],
+   "notes": [
+    {
+     "t": "Soda is tasty, but it has a lot of sugar.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "hot_chocolate",
+   "c": "drink",
+   "forms": [
+    "hot chocolate"
+   ],
+   "name": "hot chocolate",
+   "topics": [
+    "restaurants",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "coconut_water",
+   "c": "drink",
+   "forms": [
+    "coconut water",
+    "coconut"
+   ],
+   "name": "coconut water",
+   "topics": [
+    "restaurants",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "vietnam",
+   "c": "country",
+   "forms": [
+    "vietnam",
+    "viet nam"
+   ],
+   "name": "Vietnam",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "japan",
+   "c": "country",
+   "forms": [
+    "japan"
+   ],
+   "name": "Japan",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "korea",
+   "c": "country",
+   "forms": [
+    "korea",
+    "south korea"
+   ],
+   "name": "Korea",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "china",
+   "c": "country",
+   "forms": [
+    "china"
+   ],
+   "name": "China",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "thailand",
+   "c": "country",
+   "forms": [
+    "thailand"
+   ],
+   "name": "Thailand",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "malaysia",
+   "c": "country",
+   "forms": [
+    "malaysia"
+   ],
+   "name": "Malaysia",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "indonesia",
+   "c": "country",
+   "forms": [
+    "indonesia"
+   ],
+   "name": "Indonesia",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "philippines",
+   "c": "country",
+   "forms": [
+    "philippines",
+    "the philippines"
+   ],
+   "name": "the Philippines",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "cambodia",
+   "c": "country",
+   "forms": [
+    "cambodia"
+   ],
+   "name": "Cambodia",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "laos",
+   "c": "country",
+   "forms": [
+    "laos"
+   ],
+   "name": "Laos",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "india",
+   "c": "country",
+   "forms": [
+    "india"
+   ],
+   "name": "India",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "taiwan",
+   "c": "country",
+   "forms": [
+    "taiwan"
+   ],
+   "name": "Taiwan",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "australia",
+   "c": "country",
+   "forms": [
+    "australia"
+   ],
+   "name": "Australia",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "new_zealand",
+   "c": "country",
+   "forms": [
+    "new zealand"
+   ],
+   "name": "New Zealand",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "usa",
+   "c": "country",
+   "forms": [
+    "usa",
+    "the us",
+    "america",
+    "united states",
+    "the united states"
+   ],
+   "name": "the USA",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "canada",
+   "c": "country",
+   "forms": [
+    "canada"
+   ],
+   "name": "Canada",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "mexico",
+   "c": "country",
+   "forms": [
+    "mexico"
+   ],
+   "name": "Mexico",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "brazil",
+   "c": "country",
+   "forms": [
+    "brazil"
+   ],
+   "name": "Brazil",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "argentina",
+   "c": "country",
+   "forms": [
+    "argentina"
+   ],
+   "name": "Argentina",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "uk",
+   "c": "country",
+   "forms": [
+    "uk",
+    "the uk",
+    "england",
+    "britain",
+    "united kingdom"
+   ],
+   "name": "the UK",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "france",
+   "c": "country",
+   "forms": [
+    "france"
+   ],
+   "name": "France",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "germany",
+   "c": "country",
+   "forms": [
+    "germany"
+   ],
+   "name": "Germany",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "italy",
+   "c": "country",
+   "forms": [
+    "italy"
+   ],
+   "name": "Italy",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "spain",
+   "c": "country",
+   "forms": [
+    "spain"
+   ],
+   "name": "Spain",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "portugal",
+   "c": "country",
+   "forms": [
+    "portugal"
+   ],
+   "name": "Portugal",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "netherlands",
+   "c": "country",
+   "forms": [
+    "netherlands",
+    "the netherlands",
+    "holland"
+   ],
+   "name": "the Netherlands",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "switzerland",
+   "c": "country",
+   "forms": [
+    "switzerland"
+   ],
+   "name": "Switzerland",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sweden",
+   "c": "country",
+   "forms": [
+    "sweden"
+   ],
+   "name": "Sweden",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "norway",
+   "c": "country",
+   "forms": [
+    "norway"
+   ],
+   "name": "Norway",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "russia",
+   "c": "country",
+   "forms": [
+    "russia"
+   ],
+   "name": "Russia",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "turkey",
+   "c": "country",
+   "forms": [
+    "turkey"
+   ],
+   "name": "Turkey",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "egypt",
+   "c": "country",
+   "forms": [
+    "egypt"
+   ],
+   "name": "Egypt",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "greece",
+   "c": "country",
+   "forms": [
+    "greece"
+   ],
+   "name": "Greece",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "ireland",
+   "c": "country",
+   "forms": [
+    "ireland"
+   ],
+   "name": "Ireland",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "south_africa",
+   "c": "country",
+   "forms": [
+    "south africa"
+   ],
+   "name": "South Africa",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "hanoi",
+   "c": "city",
+   "forms": [
+    "hanoi",
+    "ha noi"
+   ],
+   "name": "Hanoi",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "ho_chi_minh_city",
+   "c": "city",
+   "forms": [
+    "ho chi minh city",
+    "saigon",
+    "sai gon",
+    "hcmc"
+   ],
+   "name": "Ho Chi Minh City",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "da_nang",
+   "c": "city",
+   "forms": [
+    "da nang",
+    "danang"
+   ],
+   "name": "Da Nang",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "hue",
+   "c": "city",
+   "forms": [
+    "hue"
+   ],
+   "name": "Hue",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "hoi_an",
+   "c": "city",
+   "forms": [
+    "hoi an"
+   ],
+   "name": "Hoi An",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "nha_trang",
+   "c": "city",
+   "forms": [
+    "nha trang"
+   ],
+   "name": "Nha Trang",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "da_lat",
+   "c": "city",
+   "forms": [
+    "da lat",
+    "dalat"
+   ],
+   "name": "Da Lat",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "tokyo",
+   "c": "city",
+   "forms": [
+    "tokyo"
+   ],
+   "name": "Tokyo",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "kyoto",
+   "c": "city",
+   "forms": [
+    "kyoto"
+   ],
+   "name": "Kyoto",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "osaka",
+   "c": "city",
+   "forms": [
+    "osaka"
+   ],
+   "name": "Osaka",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "seoul",
+   "c": "city",
+   "forms": [
+    "seoul"
+   ],
+   "name": "Seoul",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "busan",
+   "c": "city",
+   "forms": [
+    "busan"
+   ],
+   "name": "Busan",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "beijing",
+   "c": "city",
+   "forms": [
+    "beijing"
+   ],
+   "name": "Beijing",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "shanghai",
+   "c": "city",
+   "forms": [
+    "shanghai"
+   ],
+   "name": "Shanghai",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "hong_kong",
+   "c": "city",
+   "forms": [
+    "hong kong"
+   ],
+   "name": "Hong Kong",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "taipei",
+   "c": "city",
+   "forms": [
+    "taipei"
+   ],
+   "name": "Taipei",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "bangkok",
+   "c": "city",
+   "forms": [
+    "bangkok"
+   ],
+   "name": "Bangkok",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "singapore",
+   "c": "city",
+   "forms": [
+    "singapore"
+   ],
+   "name": "Singapore",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "kuala_lumpur",
+   "c": "city",
+   "forms": [
+    "kuala lumpur"
+   ],
+   "name": "Kuala Lumpur",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "bali",
+   "c": "city",
+   "forms": [
+    "bali"
+   ],
+   "name": "Bali",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "paris",
+   "c": "city",
+   "forms": [
+    "paris"
+   ],
+   "name": "Paris",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "london",
+   "c": "city",
+   "forms": [
+    "london"
+   ],
+   "name": "London",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "new_york",
+   "c": "city",
+   "forms": [
+    "new york",
+    "new york city",
+    "nyc"
+   ],
+   "name": "New York",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "los_angeles",
+   "c": "city",
+   "forms": [
+    "los angeles"
+   ],
+   "name": "Los Angeles",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "san_francisco",
+   "c": "city",
+   "forms": [
+    "san francisco"
+   ],
+   "name": "San Francisco",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "rome",
+   "c": "city",
+   "forms": [
+    "rome"
+   ],
+   "name": "Rome",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "venice",
+   "c": "city",
+   "forms": [
+    "venice"
+   ],
+   "name": "Venice",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "barcelona",
+   "c": "city",
+   "forms": [
+    "barcelona"
+   ],
+   "name": "Barcelona",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "berlin",
+   "c": "city",
+   "forms": [
+    "berlin"
+   ],
+   "name": "Berlin",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "amsterdam",
+   "c": "city",
+   "forms": [
+    "amsterdam"
+   ],
+   "name": "Amsterdam",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "prague",
+   "c": "city",
+   "forms": [
+    "prague"
+   ],
+   "name": "Prague",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "sydney",
+   "c": "city",
+   "forms": [
+    "sydney"
+   ],
+   "name": "Sydney",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "melbourne",
+   "c": "city",
+   "forms": [
+    "melbourne"
+   ],
+   "name": "Melbourne",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "dubai",
+   "c": "city",
+   "forms": [
+    "dubai"
+   ],
+   "name": "Dubai",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "istanbul",
+   "c": "city",
+   "forms": [
+    "istanbul"
+   ],
+   "name": "Istanbul",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "toronto",
+   "c": "city",
+   "forms": [
+    "toronto"
+   ],
+   "name": "Toronto",
+   "proper": true,
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "eiffel_tower",
+   "c": "landmark",
+   "forms": [
+    "eiffel tower"
+   ],
+   "name": "the Eiffel Tower",
+   "proper": true,
+   "topics": [
+    "travel"
+   ],
+   "wow": true
+  },
+  {
+   "id": "great_wall",
+   "c": "landmark",
+   "forms": [
+    "great wall",
+    "great wall of china"
+   ],
+   "name": "the Great Wall",
+   "proper": true,
+   "topics": [
+    "travel"
+   ],
+   "wow": true
+  },
+  {
+   "id": "ha_long_bay",
+   "c": "landmark",
+   "forms": [
+    "ha long bay",
+    "halong bay",
+    "ha long"
+   ],
+   "name": "Ha Long Bay",
+   "proper": true,
+   "topics": [
+    "travel"
+   ],
+   "wow": true
+  },
+  {
+   "id": "angkor_wat",
+   "c": "landmark",
+   "forms": [
+    "angkor wat"
+   ],
+   "name": "Angkor Wat",
+   "proper": true,
+   "topics": [
+    "travel"
+   ],
+   "wow": true
+  },
+  {
+   "id": "mount_fuji",
+   "c": "landmark",
+   "forms": [
+    "mount fuji",
+    "mt fuji",
+    "fuji"
+   ],
+   "name": "Mount Fuji",
+   "proper": true,
+   "topics": [
+    "travel"
+   ],
+   "wow": true
+  },
+  {
+   "id": "big_ben",
+   "c": "landmark",
+   "forms": [
+    "big ben"
+   ],
+   "name": "Big Ben",
+   "proper": true,
+   "topics": [
+    "travel"
+   ],
+   "wow": true
+  },
+  {
+   "id": "taj_mahal",
+   "c": "landmark",
+   "forms": [
+    "taj mahal"
+   ],
+   "name": "the Taj Mahal",
+   "proper": true,
+   "topics": [
+    "travel"
+   ],
+   "wow": true
+  },
+  {
+   "id": "colosseum",
+   "c": "landmark",
+   "forms": [
+    "colosseum"
+   ],
+   "name": "the Colosseum",
+   "proper": true,
+   "topics": [
+    "travel"
+   ],
+   "wow": true
+  },
+  {
+   "id": "machu_picchu",
+   "c": "landmark",
+   "forms": [
+    "machu picchu"
+   ],
+   "name": "Machu Picchu",
+   "proper": true,
+   "topics": [
+    "travel"
+   ],
+   "wow": true
+  },
+  {
+   "id": "statue_of_liberty",
+   "c": "landmark",
+   "forms": [
+    "statue of liberty"
+   ],
+   "name": "the Statue of Liberty",
+   "proper": true,
+   "topics": [
+    "travel"
+   ],
+   "wow": true
+  },
+  {
+   "id": "pyramids",
+   "c": "landmark",
+   "forms": [
+    "pyramids",
+    "the pyramids"
+   ],
+   "name": "the Pyramids",
+   "proper": true,
+   "topics": [
+    "travel"
+   ],
+   "wow": true
+  },
+  {
+   "id": "golden_bridge",
+   "c": "landmark",
+   "forms": [
+    "golden bridge"
+   ],
+   "name": "the Golden Bridge",
+   "proper": true,
+   "topics": [
+    "travel"
+   ],
+   "wow": true
+  },
+  {
+   "id": "beach",
+   "c": "venue",
+   "forms": [
+    "beach",
+    "beaches",
+    "the sea",
+    "seaside"
+   ],
+   "name": "the beach",
+   "topics": [
+    "travel",
+    "hobbies",
+    "weather"
+   ]
+  },
+  {
+   "id": "park",
+   "c": "venue",
+   "forms": [
+    "park",
+    "parks"
+   ],
+   "name": "the park",
+   "topics": [
+    "daily_life",
+    "hobbies"
+   ]
+  },
+  {
+   "id": "gym",
+   "c": "venue",
+   "forms": [
+    "gym",
+    "fitness center"
+   ],
+   "name": "the gym",
+   "topics": [
+    "sports",
+    "health"
+   ]
+  },
+  {
+   "id": "library",
+   "c": "venue",
+   "forms": [
+    "library"
+   ],
+   "name": "the library",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "cafe",
+   "c": "venue",
+   "forms": [
+    "cafe",
+    "coffee shop",
+    "cafes",
+    "coffee shops"
+   ],
+   "name": "the cafe",
+   "topics": [
+    "daily_life",
+    "friends"
+   ]
+  },
+  {
+   "id": "mall",
+   "c": "venue",
+   "forms": [
+    "mall",
+    "shopping mall",
+    "shopping center"
+   ],
+   "name": "the mall",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "cinema_venue",
+   "c": "venue",
+   "forms": [
+    "movie theater",
+    "movie theatre"
+   ],
+   "name": "the movie theater",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "museum",
+   "c": "venue",
+   "forms": [
+    "museum",
+    "museums"
+   ],
+   "name": "the museum",
+   "topics": [
+    "travel",
+    "education"
+   ]
+  },
+  {
+   "id": "market",
+   "c": "venue",
+   "forms": [
+    "market",
+    "night market",
+    "markets"
+   ],
+   "name": "the market",
+   "topics": [
+    "shopping",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "supermarket",
+   "c": "venue",
+   "forms": [
+    "supermarket",
+    "grocery store"
+   ],
+   "name": "the supermarket",
+   "topics": [
+    "shopping",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "zoo",
+   "c": "venue",
+   "forms": [
+    "zoo"
+   ],
+   "name": "the zoo",
+   "topics": [
+    "entertainment",
+    "family"
+   ]
+  },
+  {
+   "id": "theme_park",
+   "c": "venue",
+   "forms": [
+    "theme park",
+    "amusement park"
+   ],
+   "name": "the theme park",
+   "topics": [
+    "entertainment",
+    "family"
+   ]
+  },
+  {
+   "id": "pool",
+   "c": "venue",
+   "forms": [
+    "swimming pool",
+    "pool"
+   ],
+   "name": "the pool",
+   "topics": [
+    "sports"
+   ]
+  },
+  {
+   "id": "pagoda",
+   "c": "venue",
+   "forms": [
+    "pagoda",
+    "temple",
+    "temples",
+    "pagodas"
+   ],
+   "name": "the pagoda",
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "mountains",
+   "c": "nature",
+   "forms": [
+    "mountains",
+    "mountain"
+   ],
+   "name": "the mountains",
+   "pl": true,
+   "topics": [
+    "travel",
+    "hobbies"
+   ]
+  },
+  {
+   "id": "countryside",
+   "c": "nature",
+   "forms": [
+    "countryside"
+   ],
+   "name": "the countryside",
+   "topics": [
+    "travel",
+    "hobbies"
+   ]
+  },
+  {
+   "id": "forest",
+   "c": "nature",
+   "forms": [
+    "forest",
+    "forests",
+    "woods"
+   ],
+   "name": "the forest",
+   "topics": [
+    "travel",
+    "hobbies"
+   ]
+  },
+  {
+   "id": "lake",
+   "c": "nature",
+   "forms": [
+    "lake",
+    "lakes"
+   ],
+   "name": "the lake",
+   "topics": [
+    "travel",
+    "hobbies"
+   ]
+  },
+  {
+   "id": "clothes",
+   "c": "clothing",
+   "forms": [
+    "clothes",
+    "clothing",
+    "outfit",
+    "outfits"
+   ],
+   "name": "clothes",
+   "pl": true,
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "shoes",
+   "c": "clothing",
+   "forms": [
+    "shoes",
+    "shoe"
+   ],
+   "name": "shoes",
+   "pl": true,
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "sneakers",
+   "c": "clothing",
+   "forms": [
+    "sneakers",
+    "sneaker",
+    "trainers"
+   ],
+   "name": "sneakers",
+   "pl": true,
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "jeans",
+   "c": "clothing",
+   "forms": [
+    "jeans"
+   ],
+   "name": "jeans",
+   "pl": true,
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "dress",
+   "c": "clothing",
+   "forms": [
+    "dress"
+   ],
+   "name": "dress",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "shirt",
+   "c": "clothing",
+   "forms": [
+    "shirt",
+    "shirts"
+   ],
+   "name": "shirt",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "t_shirt",
+   "c": "clothing",
+   "forms": [
+    "t-shirt",
+    "t-shirts",
+    "tshirt"
+   ],
+   "name": "T-shirt",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "jacket",
+   "c": "clothing",
+   "forms": [
+    "jacket",
+    "coat"
+   ],
+   "name": "jacket",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "hat",
+   "c": "clothing",
+   "forms": [
+    "hat",
+    "cap"
+   ],
+   "name": "hat",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "skirt",
+   "c": "clothing",
+   "forms": [
+    "skirt"
+   ],
+   "name": "skirt",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "sweater",
+   "c": "clothing",
+   "forms": [
+    "sweater",
+    "hoodie",
+    "jumper"
+   ],
+   "name": "sweater",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "boots",
+   "c": "clothing",
+   "forms": [
+    "boots"
+   ],
+   "name": "boots",
+   "pl": true,
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "suit",
+   "c": "clothing",
+   "forms": [
+    "suit"
+   ],
+   "name": "suit",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "ao_dai",
+   "c": "clothing",
+   "forms": [
+    "ao dai"
+   ],
+   "name": "ao dai",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "bag",
+   "c": "item",
+   "forms": [
+    "bag",
+    "backpack",
+    "handbag"
+   ],
+   "name": "bag",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "watch",
+   "c": "item",
+   "forms": [
+    "wristwatch"
+   ],
+   "name": "watch",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "wallet",
+   "c": "item",
+   "forms": [
+    "wallet"
+   ],
+   "name": "wallet",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "glasses",
+   "c": "item",
+   "forms": [
+    "glasses",
+    "sunglasses"
+   ],
+   "name": "glasses",
+   "pl": true,
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "perfume",
+   "c": "item",
+   "forms": [
+    "perfume"
+   ],
+   "name": "perfume",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "makeup",
+   "c": "item",
+   "forms": [
+    "makeup",
+    "lipstick",
+    "cosmetics"
+   ],
+   "name": "makeup",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "jewelry",
+   "c": "item",
+   "forms": [
+    "jewelry",
+    "necklace",
+    "earrings"
+   ],
+   "name": "jewelry",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "gift",
+   "c": "item",
+   "forms": [
+    "gift",
+    "gifts",
+    "presents"
+   ],
+   "name": "gift",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "souvenirs",
+   "c": "item",
+   "forms": [
+    "souvenirs",
+    "souvenir"
+   ],
+   "name": "souvenirs",
+   "pl": true,
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "furniture",
+   "c": "item",
+   "forms": [
+    "furniture",
+    "sofa",
+    "desk"
+   ],
+   "name": "furniture",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "umbrella",
+   "c": "item",
+   "forms": [
+    "umbrella"
+   ],
+   "name": "umbrella",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "toys",
+   "c": "item",
+   "forms": [
+    "toys",
+    "toy"
+   ],
+   "name": "toys",
+   "pl": true,
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "phone",
+   "c": "gadget",
+   "forms": [
+    "phone",
+    "smartphone",
+    "mobile phone",
+    "cell phone",
+    "iphone",
+    "samsung"
+   ],
+   "name": "phone",
+   "topics": [
+    "technology",
+    "shopping"
+   ]
+  },
+  {
+   "id": "laptop",
+   "c": "gadget",
+   "forms": [
+    "laptop",
+    "macbook",
+    "notebook computer"
+   ],
+   "name": "laptop",
+   "topics": [
+    "technology",
+    "shopping"
+   ]
+  },
+  {
+   "id": "computer",
+   "c": "gadget",
+   "forms": [
+    "computer",
+    "pc",
+    "desktop"
+   ],
+   "name": "computer",
+   "topics": [
+    "technology",
+    "shopping"
+   ]
+  },
+  {
+   "id": "tablet",
+   "c": "gadget",
+   "forms": [
+    "tablet",
+    "ipad"
+   ],
+   "name": "tablet",
+   "topics": [
+    "technology",
+    "shopping"
+   ]
+  },
+  {
+   "id": "headphones",
+   "c": "gadget",
+   "forms": [
+    "headphones",
+    "earphones",
+    "earbuds",
+    "airpods",
+    "headset"
+   ],
+   "name": "headphones",
+   "pl": true,
+   "topics": [
+    "technology",
+    "shopping"
+   ]
+  },
+  {
+   "id": "smartwatch",
+   "c": "gadget",
+   "forms": [
+    "smartwatch",
+    "smart watch",
+    "apple watch"
+   ],
+   "name": "smartwatch",
+   "topics": [
+    "technology",
+    "shopping"
+   ]
+  },
+  {
+   "id": "camera",
+   "c": "gadget",
+   "forms": [
+    "camera"
+   ],
+   "name": "camera",
+   "topics": [
+    "technology",
+    "shopping"
+   ]
+  },
+  {
+   "id": "game_console",
+   "c": "gadget",
+   "forms": [
+    "game console",
+    "console",
+    "playstation",
+    "ps5",
+    "xbox",
+    "nintendo switch"
+   ],
+   "name": "game console",
+   "topics": [
+    "technology",
+    "shopping"
+   ]
+  },
+  {
+   "id": "speaker",
+   "c": "gadget",
+   "forms": [
+    "bluetooth speaker",
+    "portable speaker"
+   ],
+   "name": "speaker",
+   "topics": [
+    "technology",
+    "shopping"
+   ]
+  },
+  {
+   "id": "drone",
+   "c": "gadget",
+   "forms": [
+    "drone"
+   ],
+   "name": "drone",
+   "topics": [
+    "technology",
+    "shopping"
+   ],
+   "wow": true
+  },
+  {
+   "id": "e_reader",
+   "c": "gadget",
+   "forms": [
+    "e-reader",
+    "kindle"
+   ],
+   "name": "e-reader",
+   "topics": [
+    "technology",
+    "shopping"
+   ]
+  },
+  {
+   "id": "mother",
+   "c": "person",
+   "forms": [
+    "mother",
+    "mom",
+    "mum",
+    "mommy"
+   ],
+   "name": "mother",
+   "topics": [
+    "family"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "father",
+   "c": "person",
+   "forms": [
+    "father",
+    "dad",
+    "daddy"
+   ],
+   "name": "father",
+   "topics": [
+    "family"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "parents",
+   "c": "person",
+   "forms": [
+    "parents",
+    "parent"
+   ],
+   "name": "parents",
+   "pl": true,
+   "topics": [
+    "family"
+   ]
+  },
+  {
+   "id": "brother",
+   "c": "person",
+   "forms": [
+    "brother",
+    "brothers"
+   ],
+   "name": "brother",
+   "topics": [
+    "family"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "sister",
+   "c": "person",
+   "forms": [
+    "sister",
+    "sisters"
+   ],
+   "name": "sister",
+   "topics": [
+    "family"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "siblings",
+   "c": "person",
+   "forms": [
+    "siblings",
+    "sibling"
+   ],
+   "name": "siblings",
+   "pl": true,
+   "topics": [
+    "family"
+   ]
+  },
+  {
+   "id": "wife",
+   "c": "person",
+   "forms": [
+    "wife"
+   ],
+   "name": "wife",
+   "topics": [
+    "family",
+    "relationships"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "husband",
+   "c": "person",
+   "forms": [
+    "husband"
+   ],
+   "name": "husband",
+   "topics": [
+    "family",
+    "relationships"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "son",
+   "c": "person",
+   "forms": [
+    "son",
+    "sons"
+   ],
+   "name": "son",
+   "topics": [
+    "family"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "daughter",
+   "c": "person",
+   "forms": [
+    "daughter",
+    "daughters"
+   ],
+   "name": "daughter",
+   "topics": [
+    "family"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "children",
+   "c": "person",
+   "forms": [
+    "children",
+    "child",
+    "kids",
+    "kid"
+   ],
+   "name": "children",
+   "pl": true,
+   "topics": [
+    "family"
+   ]
+  },
+  {
+   "id": "grandmother",
+   "c": "person",
+   "forms": [
+    "grandmother",
+    "grandma",
+    "granny"
+   ],
+   "name": "grandmother",
+   "topics": [
+    "family"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "grandfather",
+   "c": "person",
+   "forms": [
+    "grandfather",
+    "grandpa"
+   ],
+   "name": "grandfather",
+   "topics": [
+    "family"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "grandparents",
+   "c": "person",
+   "forms": [
+    "grandparents"
+   ],
+   "name": "grandparents",
+   "pl": true,
+   "topics": [
+    "family"
+   ]
+  },
+  {
+   "id": "cousin",
+   "c": "person",
+   "forms": [
+    "cousin",
+    "cousins"
+   ],
+   "name": "cousin",
+   "topics": [
+    "family"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "uncle",
+   "c": "person",
+   "forms": [
+    "uncle"
+   ],
+   "name": "uncle",
+   "topics": [
+    "family"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "aunt",
+   "c": "person",
+   "forms": [
+    "aunt",
+    "auntie"
+   ],
+   "name": "aunt",
+   "topics": [
+    "family"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "best_friend",
+   "c": "person",
+   "forms": [
+    "best friend",
+    "bestie"
+   ],
+   "name": "best friend",
+   "topics": [
+    "friends",
+    "relationships"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "friends",
+   "c": "person",
+   "forms": [
+    "friends",
+    "friend"
+   ],
+   "name": "friends",
+   "pl": true,
+   "topics": [
+    "friends",
+    "relationships"
+   ]
+  },
+  {
+   "id": "boyfriend",
+   "c": "person",
+   "forms": [
+    "boyfriend"
+   ],
+   "name": "boyfriend",
+   "topics": [
+    "friends",
+    "relationships"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "girlfriend",
+   "c": "person",
+   "forms": [
+    "girlfriend"
+   ],
+   "name": "girlfriend",
+   "topics": [
+    "friends",
+    "relationships"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "partner",
+   "c": "person",
+   "forms": [
+    "partner"
+   ],
+   "name": "partner",
+   "topics": [
+    "friends",
+    "relationships"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "boss",
+   "c": "person",
+   "forms": [
+    "boss",
+    "manager at work"
+   ],
+   "name": "boss",
+   "topics": [
+    "work"
+   ],
+   "fq": [
+    {
+     "t": "What does your {x} do?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "colleagues",
+   "c": "person",
+   "forms": [
+    "colleagues",
+    "colleague",
+    "coworkers",
+    "coworker"
+   ],
+   "name": "colleagues",
+   "pl": true,
+   "topics": [
+    "work"
+   ]
+  },
+  {
+   "id": "classmates",
+   "c": "person",
+   "forms": [
+    "classmates",
+    "classmate"
+   ],
+   "name": "classmates",
+   "pl": true,
+   "topics": [
+    "education",
+    "friends"
+   ]
+  },
+  {
+   "id": "neighbors",
+   "c": "person",
+   "forms": [
+    "neighbors",
+    "neighbor",
+    "neighbours"
+   ],
+   "name": "neighbors",
+   "pl": true,
+   "topics": [
+    "daily_life"
+   ]
+  },
+  {
+   "id": "teacher",
+   "c": "job",
+   "forms": [
+    "teacher",
+    "teachers",
+    "tutor"
+   ],
+   "name": "teacher",
+   "topics": [
+    "work",
+    "job_interviews"
+   ],
+   "notes": [
+    {
+     "t": "Teachers do such important work.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "doctor",
+   "c": "job",
+   "forms": [
+    "doctor",
+    "doctors"
+   ],
+   "name": "doctor",
+   "topics": [
+    "work",
+    "job_interviews"
+   ],
+   "notes": [
+    {
+     "t": "Doctors have a very important job.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "nurse",
+   "c": "job",
+   "forms": [
+    "nurse",
+    "nurses"
+   ],
+   "name": "nurse",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "engineer",
+   "c": "job",
+   "forms": [
+    "engineer",
+    "engineers"
+   ],
+   "name": "engineer",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "software_engineer",
+   "c": "job",
+   "forms": [
+    "software engineer",
+    "software developer",
+    "developer",
+    "programmer",
+    "coder",
+    "it engineer"
+   ],
+   "name": "software engineer",
+   "topics": [
+    "work",
+    "job_interviews"
+   ],
+   "notes": [
+    {
+     "t": "Software engineers are needed everywhere these days.",
+     "lv": "B1-C2"
+    }
+   ]
+  },
+  {
+   "id": "student",
+   "c": "job",
+   "forms": [
+    "student",
+    "students",
+    "university student"
+   ],
+   "name": "student",
+   "topics": [
+    "work",
+    "job_interviews"
+   ],
+   "notes": [
+    {
+     "t": "Being a student can be busy but fun.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "accountant",
+   "c": "job",
+   "forms": [
+    "accountant"
+   ],
+   "name": "accountant",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "designer",
+   "c": "job",
+   "forms": [
+    "designer",
+    "graphic designer"
+   ],
+   "name": "designer",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "chef_job",
+   "c": "job",
+   "forms": [
+    "chef"
+   ],
+   "name": "chef",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "driver",
+   "c": "job",
+   "forms": [
+    "driver",
+    "taxi driver",
+    "delivery driver"
+   ],
+   "name": "driver",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "lawyer",
+   "c": "job",
+   "forms": [
+    "lawyer"
+   ],
+   "name": "lawyer",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "police_officer",
+   "c": "job",
+   "forms": [
+    "police officer",
+    "policeman",
+    "policewoman"
+   ],
+   "name": "police officer",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "farmer",
+   "c": "job",
+   "forms": [
+    "farmer"
+   ],
+   "name": "farmer",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "manager",
+   "c": "job",
+   "forms": [
+    "manager",
+    "team leader"
+   ],
+   "name": "manager",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "salesperson",
+   "c": "job",
+   "forms": [
+    "salesperson",
+    "sales assistant"
+   ],
+   "name": "salesperson",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "receptionist",
+   "c": "job",
+   "forms": [
+    "receptionist"
+   ],
+   "name": "receptionist",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "waiter",
+   "c": "job",
+   "forms": [
+    "waiter",
+    "waitress"
+   ],
+   "name": "waiter",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "pharmacist",
+   "c": "job",
+   "forms": [
+    "pharmacist"
+   ],
+   "name": "pharmacist",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "architect",
+   "c": "job",
+   "forms": [
+    "architect"
+   ],
+   "name": "architect",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "journalist",
+   "c": "job",
+   "forms": [
+    "journalist",
+    "reporter"
+   ],
+   "name": "journalist",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "marketing",
+   "c": "job",
+   "forms": [
+    "marketing specialist",
+    "marketer"
+   ],
+   "name": "marketing specialist",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "businessman",
+   "c": "job",
+   "forms": [
+    "businessman",
+    "businesswoman",
+    "business owner",
+    "entrepreneur"
+   ],
+   "name": "business owner",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "freelancer",
+   "c": "job",
+   "forms": [
+    "freelancer"
+   ],
+   "name": "freelancer",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "office_worker",
+   "c": "job",
+   "forms": [
+    "office worker",
+    "office staff"
+   ],
+   "name": "office worker",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "translator",
+   "c": "job",
+   "forms": [
+    "translator",
+    "interpreter"
+   ],
+   "name": "translator",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "dentist",
+   "c": "job",
+   "forms": [
+    "dentist"
+   ],
+   "name": "dentist",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "artist_job",
+   "c": "job",
+   "forms": [
+    "artist"
+   ],
+   "name": "artist",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "photographer",
+   "c": "job",
+   "forms": [
+    "photographer"
+   ],
+   "name": "photographer",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "pilot",
+   "c": "job",
+   "forms": [
+    "pilot"
+   ],
+   "name": "pilot",
+   "topics": [
+    "work",
+    "job_interviews"
+   ],
+   "notes": [
+    {
+     "t": "Being a pilot sounds exciting!",
+     "lv": "A2-C2"
+    }
+   ],
+   "wow": true
+  },
+  {
+   "id": "tour_guide",
+   "c": "job",
+   "forms": [
+    "tour guide"
+   ],
+   "name": "tour guide",
+   "topics": [
+    "work",
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "stress",
+   "c": "problem",
+   "forms": [
+    "stress",
+    "stressed",
+    "stressful"
+   ],
+   "name": "stress",
+   "topics": [
+    "health",
+    "work",
+    "personal_development"
+   ],
+   "fq": [
+    {
+     "t": "What makes you stressed?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "How do you usually deal with stress?",
+     "lv": "B1-C2",
+     "tense": "present"
+    }
+   ],
+   "tips": [
+    "take a short walk",
+    "try some deep breathing",
+    "talk to a friend about it",
+    "take a break and listen to some music"
+   ]
+  },
+  {
+   "id": "tired",
+   "c": "problem",
+   "forms": [
+    "tired",
+    "exhausted",
+    "sleepy",
+    "tiredness"
+   ],
+   "name": "tiredness",
+   "topics": [
+    "health",
+    "daily_life"
+   ],
+   "fq": [
+    {
+     "t": "Did you sleep well last night?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "What time did you go to bed?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ],
+   "tips": [
+    "go to bed a little earlier tonight",
+    "take a short nap",
+    "drink some water and get some fresh air"
+   ]
+  },
+  {
+   "id": "insomnia",
+   "c": "problem",
+   "forms": [
+    "insomnia",
+    "can not sleep",
+    "could not sleep",
+    "trouble sleeping"
+   ],
+   "name": "insomnia",
+   "topics": [
+    "health"
+   ],
+   "tips": [
+    "stop using your phone an hour before bed",
+    "drink some warm milk",
+    "read a book before bed"
+   ]
+  },
+  {
+   "id": "bored",
+   "c": "problem",
+   "forms": [
+    "bored",
+    "boredom"
+   ],
+   "name": "boredom",
+   "topics": [
+    "hobbies",
+    "daily_life"
+   ],
+   "fq": [
+    {
+     "t": "What do you usually do when you are bored?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ],
+   "tips": [
+    "try a new hobby",
+    "call a friend",
+    "go for a walk",
+    "watch a movie in English"
+   ]
+  },
+  {
+   "id": "lonely",
+   "c": "problem",
+   "forms": [
+    "lonely",
+    "loneliness"
+   ],
+   "name": "loneliness",
+   "topics": [
+    "friends",
+    "relationships",
+    "personal_development"
+   ],
+   "tips": [
+    "call a friend or someone in your family",
+    "join a club",
+    "try an online community for your hobby"
+   ]
+  },
+  {
+   "id": "nervous",
+   "c": "problem",
+   "forms": [
+    "nervous",
+    "anxious",
+    "anxiety",
+    "worried"
+   ],
+   "name": "nerves",
+   "pl": true,
+   "topics": [
+    "health",
+    "personal_development"
+   ],
+   "fq": [
+    {
+     "t": "What are you nervous about?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ],
+   "tips": [
+    "take a few deep breaths",
+    "prepare as much as you can",
+    "write down what you are worried about"
+   ]
+  },
+  {
+   "id": "busy",
+   "c": "problem",
+   "forms": [
+    "busy",
+    "so busy",
+    "too busy"
+   ],
+   "name": "being busy",
+   "topics": [
+    "work",
+    "daily_life"
+   ],
+   "fq": [
+    {
+     "t": "What are you busy with?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ],
+   "tips": [
+    "make a to-do list",
+    "take a few minutes for yourself",
+    "ask someone for help"
+   ]
+  },
+  {
+   "id": "homework",
+   "c": "problem",
+   "forms": [
+    "homework",
+    "assignment",
+    "assignments"
+   ],
+   "name": "homework",
+   "topics": [
+    "education"
+   ],
+   "fq": [
+    {
+     "t": "What subject is your homework for?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ],
+   "tips": [
+    "make a study plan",
+    "do a little every day",
+    "take short breaks while you study"
+   ]
+  },
+  {
+   "id": "deadline",
+   "c": "problem",
+   "forms": [
+    "deadline",
+    "deadlines"
+   ],
+   "name": "deadline",
+   "topics": [
+    "work"
+   ],
+   "tips": [
+    "break the work into small steps",
+    "start with the most important task",
+    "turn off notifications for a while"
+   ]
+  },
+  {
+   "id": "traffic",
+   "c": "problem",
+   "forms": [
+    "traffic",
+    "traffic jam",
+    "traffic jams"
+   ],
+   "name": "traffic",
+   "topics": [
+    "daily_life",
+    "travel"
+   ],
+   "fq": [
+    {
+     "t": "Is the traffic bad where you live?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ],
+   "tips": [
+    "leave home a little earlier",
+    "listen to a podcast in the car",
+    "try a different route"
+   ]
+  },
+  {
+   "id": "overtime",
+   "c": "problem",
+   "forms": [
+    "overtime",
+    "work late",
+    "working late",
+    "worked late"
+   ],
+   "name": "overtime",
+   "topics": [
+    "work"
+   ],
+   "tips": [
+    "talk to your manager about your workload",
+    "make sure you get enough rest"
+   ]
+  },
+  {
+   "id": "no_motivation",
+   "c": "problem",
+   "forms": [
+    "no motivation",
+    "lazy",
+    "unmotivated",
+    "procrastinate",
+    "procrastination"
+   ],
+   "name": "low motivation",
+   "topics": [
+    "personal_development"
+   ],
+   "tips": [
+    "set a small goal for today",
+    "reward yourself when you finish something",
+    "find a study buddy"
+   ]
+  },
+  {
+   "id": "money_problems",
+   "c": "problem",
+   "forms": [
+    "no money",
+    "money problems",
+    "debt"
+   ],
+   "name": "money problems",
+   "pl": true,
+   "topics": [
+    "money"
+   ],
+   "tips": [
+    "make a simple budget",
+    "write down everything you spend for a week",
+    "cook at home more often"
+   ]
+  },
+  {
+   "id": "argument",
+   "c": "problem",
+   "forms": [
+    "argument",
+    "arguments",
+    "fight",
+    "quarrel"
+   ],
+   "name": "argument",
+   "topics": [
+    "friends",
+    "relationships",
+    "family"
+   ],
+   "tips": [
+    "give it a little time",
+    "talk about how you feel calmly",
+    "try to see things from their side"
+   ]
+  },
+  {
+   "id": "jet_lag",
+   "c": "problem",
+   "forms": [
+    "jet lag",
+    "jetlag"
+   ],
+   "name": "jet lag",
+   "topics": [
+    "travel",
+    "health"
+   ],
+   "tips": [
+    "get some sunlight in the morning",
+    "try to sleep at the local time"
+   ]
+  },
+  {
+   "id": "sick",
+   "c": "problem",
+   "forms": [
+    "sick",
+    "ill",
+    "unwell",
+    "not feeling well"
+   ],
+   "name": "being sick",
+   "topics": [
+    "health"
+   ],
+   "fq": [
+    {
+     "t": "What's wrong?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ],
+   "tips": [
+    "get plenty of rest",
+    "drink lots of water",
+    "see a doctor if it gets worse"
+   ]
+  },
+  {
+   "id": "headache",
+   "c": "illness",
+   "forms": [
+    "headache",
+    "headaches"
+   ],
+   "name": "headache",
+   "topics": [
+    "health"
+   ],
+   "tips": [
+    "drink some water",
+    "rest in a quiet room",
+    "take a break from your screen"
+   ]
+  },
+  {
+   "id": "cold",
+   "c": "illness",
+   "forms": [
+    "a cold",
+    "caught a cold"
+   ],
+   "name": "cold",
+   "topics": [
+    "health"
+   ],
+   "tips": [
+    "drink some warm tea with honey",
+    "get plenty of rest"
+   ]
+  },
+  {
+   "id": "flu",
+   "c": "illness",
+   "forms": [
+    "flu",
+    "the flu"
+   ],
+   "name": "the flu",
+   "proper": true,
+   "topics": [
+    "health"
+   ],
+   "tips": [
+    "stay in bed and rest",
+    "drink lots of water",
+    "see a doctor"
+   ]
+  },
+  {
+   "id": "fever",
+   "c": "illness",
+   "forms": [
+    "fever",
+    "a temperature"
+   ],
+   "name": "fever",
+   "topics": [
+    "health"
+   ],
+   "tips": [
+    "get plenty of rest",
+    "see a doctor if it does not go away"
+   ]
+  },
+  {
+   "id": "cough",
+   "c": "illness",
+   "forms": [
+    "cough",
+    "coughing"
+   ],
+   "name": "cough",
+   "topics": [
+    "health"
+   ],
+   "tips": [
+    "drink some warm water with honey",
+    "rest your voice"
+   ]
+  },
+  {
+   "id": "sore_throat",
+   "c": "illness",
+   "forms": [
+    "sore throat"
+   ],
+   "name": "sore throat",
+   "topics": [
+    "health"
+   ],
+   "tips": [
+    "drink some warm tea with honey",
+    "gargle with salt water"
+   ]
+  },
+  {
+   "id": "toothache",
+   "c": "illness",
+   "forms": [
+    "toothache"
+   ],
+   "name": "toothache",
+   "topics": [
+    "health"
+   ],
+   "tips": [
+    "see a dentist soon"
+   ]
+  },
+  {
+   "id": "stomachache",
+   "c": "illness",
+   "forms": [
+    "stomachache",
+    "stomach ache"
+   ],
+   "name": "stomachache",
+   "topics": [
+    "health"
+   ],
+   "tips": [
+    "eat something light",
+    "drink some ginger tea"
+   ]
+  },
+  {
+   "id": "backache",
+   "c": "illness",
+   "forms": [
+    "backache",
+    "back pain",
+    "sore back"
+   ],
+   "name": "backache",
+   "topics": [
+    "health"
+   ],
+   "tips": [
+    "do some gentle stretching",
+    "take a short walk",
+    "check how you sit at your desk"
+   ]
+  },
+  {
+   "id": "allergies",
+   "c": "illness",
+   "forms": [
+    "allergies",
+    "allergy",
+    "hay fever"
+   ],
+   "name": "allergies",
+   "pl": true,
+   "topics": [
+    "health"
+   ],
+   "tips": [
+    "take some allergy medicine",
+    "keep your windows closed"
+   ]
+  },
+  {
+   "id": "party",
+   "c": "occasion",
+   "forms": [
+    "party",
+    "parties",
+    "birthday party"
+   ],
+   "name": "party",
+   "topics": [
+    "friends",
+    "entertainment"
+   ]
+  },
+  {
+   "id": "wedding",
+   "c": "occasion",
+   "forms": [
+    "wedding",
+    "weddings"
+   ],
+   "name": "wedding",
+   "topics": [
+    "family",
+    "relationships"
+   ]
+  },
+  {
+   "id": "concert",
+   "c": "occasion",
+   "forms": [
+    "concert",
+    "concerts",
+    "live show",
+    "gig"
+   ],
+   "name": "concert",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "festival",
+   "c": "occasion",
+   "forms": [
+    "festival",
+    "festivals",
+    "music festival"
+   ],
+   "name": "festival",
+   "topics": [
+    "entertainment",
+    "travel"
+   ]
+  },
+  {
+   "id": "picnic",
+   "c": "occasion",
+   "forms": [
+    "picnic"
+   ],
+   "name": "picnic",
+   "topics": [
+    "friends",
+    "family"
+   ]
+  },
+  {
+   "id": "barbecue",
+   "c": "occasion",
+   "forms": [
+    "barbecue",
+    "bbq party"
+   ],
+   "name": "barbecue",
+   "topics": [
+    "friends",
+    "family"
+   ]
+  },
+  {
+   "id": "graduation",
+   "c": "occasion",
+   "forms": [
+    "graduation",
+    "graduation ceremony"
+   ],
+   "name": "graduation",
+   "topics": [
+    "education",
+    "family"
+   ]
+  },
+  {
+   "id": "reunion",
+   "c": "occasion",
+   "forms": [
+    "reunion",
+    "family reunion",
+    "class reunion"
+   ],
+   "name": "reunion",
+   "topics": [
+    "family",
+    "friends"
+   ]
+  },
+  {
+   "id": "date",
+   "c": "occasion",
+   "forms": [
+    "first date",
+    "a date",
+    "on a date"
+   ],
+   "name": "date",
+   "topics": [
+    "relationships"
+   ]
+  },
+  {
+   "id": "exam",
+   "c": "task",
+   "forms": [
+    "exam",
+    "exams",
+    "test",
+    "tests",
+    "final exam",
+    "ielts",
+    "toeic"
+   ],
+   "name": "exam",
+   "topics": [
+    "education"
+   ],
+   "fq": [
+    {
+     "t": "When will you get the results?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "What subject is it?",
+     "lv": "A2-C2",
+     "tense": "future"
+    }
+   ],
+   "tips": [
+    "review a little every day",
+    "get a good night's sleep before the exam",
+    "do some practice tests"
+   ]
+  },
+  {
+   "id": "job_interview",
+   "c": "task",
+   "forms": [
+    "job interview",
+    "interview",
+    "interviews"
+   ],
+   "name": "interview",
+   "topics": [
+    "job_interviews",
+    "work"
+   ],
+   "fq": [
+    {
+     "t": "What job is it for?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Do you think you got the job?",
+     "lv": "B1-C2",
+     "tense": "past"
+    }
+   ],
+   "tips": [
+    "practice answering common questions out loud",
+    "research the company",
+    "prepare a few questions to ask them"
+   ]
+  },
+  {
+   "id": "presentation",
+   "c": "task",
+   "forms": [
+    "presentation",
+    "presentations",
+    "speech"
+   ],
+   "name": "presentation",
+   "topics": [
+    "work",
+    "education",
+    "business"
+   ],
+   "fq": [
+    {
+     "t": "What is it about?",
+     "lv": "A2-C2",
+     "tense": "future"
+    }
+   ],
+   "tips": [
+    "practice in front of a mirror",
+    "keep your slides simple",
+    "practice with a friend"
+   ]
+  },
+  {
+   "id": "meeting",
+   "c": "task",
+   "forms": [
+    "meeting",
+    "meetings"
+   ],
+   "name": "meeting",
+   "topics": [
+    "work",
+    "business"
+   ],
+   "fq": [
+    {
+     "t": "What was it about?",
+     "lv": "A2-C2",
+     "tense": "past"
+    }
+   ]
+  },
+  {
+   "id": "project",
+   "c": "task",
+   "forms": [
+    "project",
+    "projects"
+   ],
+   "name": "project",
+   "topics": [
+    "work",
+    "education"
+   ],
+   "fq": [
+    {
+     "t": "What is the project about?",
+     "lv": "A2-C2",
+     "tense": "present"
+    }
+   ]
+  },
+  {
+   "id": "trip",
+   "c": "journey",
+   "forms": [
+    "trip",
+    "trips",
+    "journey",
+    "business trip",
+    "road trip"
+   ],
+   "name": "trip",
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "vacation",
+   "c": "journey",
+   "forms": [
+    "vacation",
+    "holiday",
+    "holidays",
+    "vacations"
+   ],
+   "name": "vacation",
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "birthday",
+   "c": "event",
+   "forms": [
+    "birthday",
+    "birthdays"
+   ],
+   "name": "birthday",
+   "topics": [
+    "family",
+    "friends"
+   ],
+   "fq": [
+    {
+     "t": "How do you usually celebrate your birthday?",
+     "lv": "A2-C2",
+     "tense": "present"
+    },
+    {
+     "t": "How did you celebrate your birthday?",
+     "lv": "A2-C2",
+     "tense": "past"
+    },
+    {
+     "t": "When is your birthday?",
+     "lv": "A1-C2",
+     "tense": "future"
+    },
+    {
+     "t": "How are you going to celebrate?",
+     "lv": "A2-C2",
+     "tense": "future"
+    },
+    {
+     "t": "Did you get any nice presents?",
+     "lv": "B1-C2",
+     "tense": "past"
+    },
+    {
+     "t": "Did you have a good time?",
+     "lv": "A1-B1",
+     "tense": "past"
+    },
+    {
+     "t": "Are you excited?",
+     "lv": "A1-B1",
+     "tense": "future"
+    },
+    {
+     "t": "Are you looking forward to it?",
+     "lv": "A2-C2",
+     "tense": "future"
+    }
+   ]
+  },
+  {
+   "id": "tet",
+   "c": "holiday",
+   "forms": [
+    "tet",
+    "lunar new year",
+    "chinese new year",
+    "tet holiday"
+   ],
+   "name": "Tet",
+   "proper": true,
+   "topics": [
+    "family",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "christmas",
+   "c": "holiday",
+   "forms": [
+    "christmas",
+    "xmas"
+   ],
+   "name": "Christmas",
+   "proper": true,
+   "topics": [
+    "family",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "new_year",
+   "c": "holiday",
+   "forms": [
+    "new year"
+   ],
+   "name": "New Year",
+   "proper": true,
+   "topics": [
+    "family",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "halloween",
+   "c": "holiday",
+   "forms": [
+    "halloween"
+   ],
+   "name": "Halloween",
+   "proper": true,
+   "topics": [
+    "family",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "easter",
+   "c": "holiday",
+   "forms": [
+    "easter"
+   ],
+   "name": "Easter",
+   "proper": true,
+   "topics": [
+    "family",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "thanksgiving",
+   "c": "holiday",
+   "forms": [
+    "thanksgiving"
+   ],
+   "name": "Thanksgiving",
+   "proper": true,
+   "topics": [
+    "family",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "valentines_day",
+   "c": "holiday",
+   "forms": [
+    "valentine 's day",
+    "valentines day",
+    "valentine"
+   ],
+   "name": "Valentine's Day",
+   "proper": true,
+   "topics": [
+    "family",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "mid_autumn",
+   "c": "holiday",
+   "forms": [
+    "mid-autumn festival",
+    "mid autumn festival",
+    "moon festival"
+   ],
+   "name": "the Mid-Autumn Festival",
+   "proper": true,
+   "topics": [
+    "family",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "dog",
+   "c": "pet",
+   "forms": [
+    "dog",
+    "dogs",
+    "puppy",
+    "puppies"
+   ],
+   "name": "dog",
+   "topics": [
+    "family",
+    "hobbies"
+   ],
+   "notes": [
+    {
+     "t": "Dogs are so loyal!",
+     "lv": "A1-C2"
+    }
+   ],
+   "fq": [
+    {
+     "t": "How often do you take your {x} for a walk?",
+     "lv": "A2-C2",
+     "tense": "present",
+     "verb": "have"
+    }
+   ]
+  },
+  {
+   "id": "cat",
+   "c": "pet",
+   "forms": [
+    "cat",
+    "cats",
+    "kitten",
+    "kittens"
+   ],
+   "name": "cat",
+   "topics": [
+    "family",
+    "hobbies"
+   ],
+   "notes": [
+    {
+     "t": "Cats are so independent.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "pet_fish",
+   "c": "pet",
+   "forms": [
+    "goldfish",
+    "pet fish",
+    "aquarium"
+   ],
+   "name": "goldfish",
+   "topics": [
+    "family",
+    "hobbies"
+   ]
+  },
+  {
+   "id": "bird",
+   "c": "pet",
+   "forms": [
+    "bird",
+    "birds",
+    "parrot",
+    "parrots"
+   ],
+   "name": "bird",
+   "topics": [
+    "family",
+    "hobbies"
+   ],
+   "fq": [
+    {
+     "t": "Can your {x_sg} talk?",
+     "lv": "A2-C2",
+     "tense": "present",
+     "verb": "have"
+    }
+   ]
+  },
+  {
+   "id": "hamster",
+   "c": "pet",
+   "forms": [
+    "hamster",
+    "hamsters"
+   ],
+   "name": "hamster",
+   "topics": [
+    "family",
+    "hobbies"
+   ]
+  },
+  {
+   "id": "rabbit",
+   "c": "pet",
+   "forms": [
+    "rabbit",
+    "rabbits",
+    "bunny"
+   ],
+   "name": "rabbit",
+   "topics": [
+    "family",
+    "hobbies"
+   ]
+  },
+  {
+   "id": "turtle",
+   "c": "pet",
+   "forms": [
+    "turtle",
+    "turtles"
+   ],
+   "name": "turtle",
+   "topics": [
+    "family",
+    "hobbies"
+   ]
+  },
+  {
+   "id": "math",
+   "c": "subject",
+   "forms": [
+    "math",
+    "maths",
+    "mathematics"
+   ],
+   "name": "math",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "history",
+   "c": "subject",
+   "forms": [
+    "history"
+   ],
+   "name": "history",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "science",
+   "c": "subject",
+   "forms": [
+    "science"
+   ],
+   "name": "science",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "physics",
+   "c": "subject",
+   "forms": [
+    "physics"
+   ],
+   "name": "physics",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "chemistry",
+   "c": "subject",
+   "forms": [
+    "chemistry"
+   ],
+   "name": "chemistry",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "biology",
+   "c": "subject",
+   "forms": [
+    "biology"
+   ],
+   "name": "biology",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "geography",
+   "c": "subject",
+   "forms": [
+    "geography"
+   ],
+   "name": "geography",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "literature",
+   "c": "subject",
+   "forms": [
+    "literature"
+   ],
+   "name": "literature",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "computer_science",
+   "c": "subject",
+   "forms": [
+    "computer science",
+    "information technology",
+    "coding",
+    "programming"
+   ],
+   "name": "computer science",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "economics",
+   "c": "subject",
+   "forms": [
+    "economics"
+   ],
+   "name": "economics",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "business_studies",
+   "c": "subject",
+   "forms": [
+    "business studies",
+    "business administration"
+   ],
+   "name": "business",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "art_class",
+   "c": "subject",
+   "forms": [
+    "art class",
+    "fine arts"
+   ],
+   "name": "art",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "english",
+   "c": "language",
+   "forms": [
+    "english"
+   ],
+   "name": "English",
+   "proper": true,
+   "topics": [
+    "education",
+    "personal_development",
+    "travel"
+   ]
+  },
+  {
+   "id": "vietnamese",
+   "c": "language",
+   "forms": [
+    "vietnamese"
+   ],
+   "name": "Vietnamese",
+   "proper": true,
+   "topics": [
+    "education",
+    "personal_development",
+    "travel"
+   ]
+  },
+  {
+   "id": "chinese",
+   "c": "language",
+   "forms": [
+    "chinese",
+    "mandarin"
+   ],
+   "name": "Chinese",
+   "proper": true,
+   "topics": [
+    "education",
+    "personal_development",
+    "travel"
+   ]
+  },
+  {
+   "id": "japanese",
+   "c": "language",
+   "forms": [
+    "japanese"
+   ],
+   "name": "Japanese",
+   "proper": true,
+   "topics": [
+    "education",
+    "personal_development",
+    "travel"
+   ]
+  },
+  {
+   "id": "korean",
+   "c": "language",
+   "forms": [
+    "korean"
+   ],
+   "name": "Korean",
+   "proper": true,
+   "topics": [
+    "education",
+    "personal_development",
+    "travel"
+   ]
+  },
+  {
+   "id": "french",
+   "c": "language",
+   "forms": [
+    "french"
+   ],
+   "name": "French",
+   "proper": true,
+   "topics": [
+    "education",
+    "personal_development",
+    "travel"
+   ]
+  },
+  {
+   "id": "spanish",
+   "c": "language",
+   "forms": [
+    "spanish"
+   ],
+   "name": "Spanish",
+   "proper": true,
+   "topics": [
+    "education",
+    "personal_development",
+    "travel"
+   ]
+  },
+  {
+   "id": "german",
+   "c": "language",
+   "forms": [
+    "german"
+   ],
+   "name": "German",
+   "proper": true,
+   "topics": [
+    "education",
+    "personal_development",
+    "travel"
+   ]
+  },
+  {
+   "id": "thai",
+   "c": "language",
+   "forms": [
+    "thai"
+   ],
+   "name": "Thai",
+   "proper": true,
+   "topics": [
+    "education",
+    "personal_development",
+    "travel"
+   ]
+  },
+  {
+   "id": "rain",
+   "c": "weather",
+   "forms": [
+    "rain",
+    "rainy",
+    "raining",
+    "rained",
+    "rainy season"
+   ],
+   "name": "rainy weather",
+   "topics": [
+    "weather"
+   ],
+   "notes": [
+    {
+     "t": "Rainy days are perfect for staying in with a good book.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "snow",
+   "c": "weather",
+   "forms": [
+    "snow",
+    "snowy",
+    "snowing"
+   ],
+   "name": "snow",
+   "topics": [
+    "weather"
+   ],
+   "notes": [
+    {
+     "t": "Snow is so beautiful.",
+     "lv": "A2-C2"
+    }
+   ]
+  },
+  {
+   "id": "sunny",
+   "c": "weather",
+   "forms": [
+    "sunny",
+    "sunshine",
+    "sunny weather",
+    "sunny day"
+   ],
+   "name": "sunny weather",
+   "topics": [
+    "weather"
+   ],
+   "notes": [
+    {
+     "t": "Sunny days make everyone happy.",
+     "lv": "A1-C2"
+    }
+   ]
+  },
+  {
+   "id": "hot_weather",
+   "c": "weather",
+   "forms": [
+    "hot weather",
+    "heat",
+    "heatwave",
+    "heat wave",
+    "hot day",
+    "hot days"
+   ],
+   "name": "hot weather",
+   "topics": [
+    "weather"
+   ]
+  },
+  {
+   "id": "cold_weather",
+   "c": "weather",
+   "forms": [
+    "cold weather",
+    "freezing",
+    "cold day",
+    "cold days",
+    "chilly"
+   ],
+   "name": "cold weather",
+   "topics": [
+    "weather"
+   ]
+  },
+  {
+   "id": "wind",
+   "c": "weather",
+   "forms": [
+    "wind",
+    "windy"
+   ],
+   "name": "windy weather",
+   "topics": [
+    "weather"
+   ]
+  },
+  {
+   "id": "storm",
+   "c": "weather",
+   "forms": [
+    "storm",
+    "storms",
+    "typhoon",
+    "thunderstorm",
+    "hurricane"
+   ],
+   "name": "storms",
+   "pl": true,
+   "topics": [
+    "weather"
+   ]
+  },
+  {
+   "id": "fog",
+   "c": "weather",
+   "forms": [
+    "fog",
+    "foggy"
+   ],
+   "name": "foggy weather",
+   "topics": [
+    "weather"
+   ]
+  },
+  {
+   "id": "car",
+   "c": "transport",
+   "forms": [
+    "car",
+    "cars"
+   ],
+   "name": "car",
+   "topics": [
+    "travel",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "bus",
+   "c": "transport",
+   "forms": [
+    "bus",
+    "buses"
+   ],
+   "name": "bus",
+   "topics": [
+    "travel",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "train",
+   "c": "transport",
+   "forms": [
+    "train",
+    "trains"
+   ],
+   "name": "train",
+   "topics": [
+    "travel",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "bike",
+   "c": "transport",
+   "forms": [
+    "bike",
+    "bicycle"
+   ],
+   "name": "bike",
+   "topics": [
+    "travel",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "motorbike",
+   "c": "transport",
+   "forms": [
+    "motorbike",
+    "motorbikes",
+    "motorcycle",
+    "scooter"
+   ],
+   "name": "motorbike",
+   "topics": [
+    "travel",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "subway",
+   "c": "transport",
+   "forms": [
+    "subway",
+    "metro",
+    "underground"
+   ],
+   "name": "subway",
+   "topics": [
+    "travel",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "taxi",
+   "c": "transport",
+   "forms": [
+    "taxi",
+    "uber",
+    "cab"
+   ],
+   "name": "taxi",
+   "topics": [
+    "travel",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "plane",
+   "c": "transport",
+   "forms": [
+    "plane",
+    "airplane",
+    "flight",
+    "flights"
+   ],
+   "name": "plane",
+   "topics": [
+    "travel",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "boat",
+   "c": "transport",
+   "forms": [
+    "boat",
+    "ferry"
+   ],
+   "name": "boat",
+   "topics": [
+    "travel",
+    "daily_life"
+   ]
+  }
+ ]
+}

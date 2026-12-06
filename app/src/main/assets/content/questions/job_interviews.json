@@ -1,0 +1,337 @@
+{
+ "topic": "job_interviews",
+ "scenarios": [
+  {
+   "id": "job_interviews.intro",
+   "title": "Introducing yourself",
+   "lv": "A2-C2",
+   "entry": [
+    "job_interviews.nervous",
+    "job_interviews.about_you",
+    "job_interviews.experience"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "job_interviews.strengths",
+   "title": "Strengths and weaknesses",
+   "lv": "A2-C2",
+   "entry": [
+    "job_interviews.strength",
+    "job_interviews.weakness",
+    "job_interviews.team",
+    "job_interviews.challenge"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "job_interviews.goals",
+   "title": "Goals and questions",
+   "lv": "B1-C2",
+   "entry": [
+    "job_interviews.five_years",
+    "job_interviews.questions_us",
+    "job_interviews.salary",
+    "job_interviews.conflict_c",
+    "job_interviews.leader_c"
+   ],
+   "w": 1.0
+  }
+ ],
+ "questions": [
+  {
+   "id": "job_interviews.about_you",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Let's practice. Can you tell me a little about yourself?",
+    "First question: tell me about yourself."
+   ],
+   "s": [
+    "I'm a nurse with five years of experience.",
+    "I recently graduated in marketing."
+   ],
+   "b": [
+    "A good answer is short: your background, your experience and why you're interested in the job."
+   ],
+   "n": {
+    "any": [
+     "job_interviews.why_job"
+    ]
+   },
+   "kw": [
+    "experience"
+   ]
+  },
+  {
+   "id": "job_interviews.why_job",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Why do you want this job?",
+    "Why are you interested in this position?"
+   ],
+   "s": [
+    "I love working with people.",
+    "It's a great chance to grow."
+   ],
+   "n": {
+    "any": [
+     "job_interviews.strength"
+    ]
+   },
+   "kw": [
+    "job"
+   ]
+  },
+  {
+   "id": "job_interviews.strength",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What is your greatest strength?",
+    "What are you really good at?"
+   ],
+   "s": [
+    "I'm very organized.",
+    "I'm a good team player.",
+    "I learn quickly."
+   ],
+   "n": {
+    "any": [
+     "job_interviews.strength_example"
+    ]
+   },
+   "kw": [
+    "strength"
+   ]
+  },
+  {
+   "id": "job_interviews.strength_example",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Can you give me an example of that?",
+    "When did that strength help you at work?"
+   ],
+   "s": [
+    "I organized a big event for my company.",
+    "I helped a new colleague learn quickly."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "job_interviews.weakness",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What is your greatest weakness?",
+    "What's something you're working to improve?"
+   ],
+   "s": [
+    "Sometimes I work too much.",
+    "Public speaking, but I'm practicing."
+   ],
+   "n": {
+    "any": [
+     "job_interviews.weakness_improve"
+    ]
+   },
+   "kw": [
+    "weakness"
+   ]
+  },
+  {
+   "id": "job_interviews.weakness_improve",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What are you doing to improve it?",
+    "How has it affected your work?"
+   ],
+   "s": [
+    "I'm taking a course.",
+    "I ask for feedback."
+   ]
+  },
+  {
+   "id": "job_interviews.experience",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "What was your last job?",
+    "What experience do you have?"
+   ],
+   "s": [
+    "I worked in a hotel.",
+    "I was a sales assistant."
+   ],
+   "n": {
+    "any": [
+     "job_interviews.experience_learn"
+    ]
+   },
+   "kw": [
+    "experience",
+    "job"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "job_interviews.experience_learn",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What did you learn there?",
+    "What did you do every day?"
+   ],
+   "s": [
+    "I learned to talk to customers.",
+    "I answered phones and emails."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "job_interviews.five_years",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Where do you see yourself in five years?",
+    "What are your career goals?"
+   ],
+   "s": [
+    "I'd like to be a team leader.",
+    "I want to keep learning and grow in this company."
+   ],
+   "kw": [
+    "future",
+    "career"
+   ],
+   "tense": "future"
+  },
+  {
+   "id": "job_interviews.challenge",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Tell me about a challenge you faced at work and how you solved it.",
+    "Describe a difficult situation at work. What did you do?"
+   ],
+   "s": [
+    "We had a tight deadline, so I made a clear plan.",
+    "A customer was angry, so I listened and found a solution."
+   ],
+   "kw": [
+    "challenge"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "job_interviews.team",
+   "lv": "A2-B2",
+   "type": "choice",
+   "t": [
+    "Do you prefer to work alone or in a team?",
+    "Would you rather work alone or with a team?"
+   ],
+   "s": [
+    "In a team.",
+    "Alone.",
+    "Both are fine."
+   ],
+   "kw": [
+    "team"
+   ],
+   "opts": [
+    "alone",
+    "team"
+   ]
+  },
+  {
+   "id": "job_interviews.questions_us",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Do you have any questions for us?",
+    "Is there anything you'd like to ask about the company?"
+   ],
+   "s": [
+    "What does a typical day look like?",
+    "What are the next steps?"
+   ],
+   "kw": [
+    "question"
+   ]
+  },
+  {
+   "id": "job_interviews.salary",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "What are your salary expectations?",
+    "How would you answer a question about salary?"
+   ],
+   "s": [
+    "I'm looking for something around the market rate.",
+    "I'd like to know more about the role first."
+   ],
+   "kw": [
+    "salary"
+   ]
+  },
+  {
+   "id": "job_interviews.conflict_c",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "Tell me about a time you disagreed with a manager. How did you handle it?",
+    "How do you respond to criticism you believe is unfair?"
+   ],
+   "s": [
+    "I explained my view with data and listened to theirs.",
+    "I ask questions to understand the reason."
+   ],
+   "kw": [
+    "conflict"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "job_interviews.leader_c",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "How would your colleagues describe your leadership style?",
+    "Describe a time you had to motivate a team under pressure."
+   ],
+   "s": [
+    "Supportive but clear about goals.",
+    "During a product launch, I divided the work clearly."
+   ],
+   "kw": [
+    "leadership"
+   ]
+  },
+  {
+   "id": "job_interviews.nervous",
+   "lv": "A2-B1",
+   "type": "yes_no",
+   "t": [
+    "Do you get nervous in job interviews?",
+    "Have you ever had a job interview in English?"
+   ],
+   "s": [
+    "Yes, very nervous.",
+    "No, never."
+   ],
+   "n": {
+    "any": [
+     "job_interviews.about_you"
+    ]
+   },
+   "kw": [
+    "interview"
+   ]
+  }
+ ]
+}

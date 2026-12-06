@@ -1,0 +1,458 @@
+{
+ "topic": "travel",
+ "scenarios": [
+  {
+   "id": "travel.dreams",
+   "title": "Dream destinations",
+   "lv": "A1-C2",
+   "entry": [
+    "travel.enjoy",
+    "travel.where_go",
+    "travel.dream_c",
+    "travel.tourism_c"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "travel.past",
+   "title": "Past trips",
+   "lv": "A1-C2",
+   "entry": [
+    "travel.last_trip",
+    "travel.long_trip",
+    "travel.travel_change"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "travel.prefs",
+   "title": "Travel preferences",
+   "lv": "A1-C2",
+   "entry": [
+    "travel.alone_friends",
+    "travel.beach_mountains",
+    "travel.plan_trip"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "travel.journey",
+   "title": "Airports and packing",
+   "lv": "A2-C2",
+   "entry": [
+    "travel.airport",
+    "travel.packing"
+   ],
+   "w": 0.7
+  }
+ ],
+ "questions": [
+  {
+   "id": "travel.enjoy",
+   "lv": "A1-A2",
+   "type": "yes_no",
+   "t": [
+    "Do you like to travel?",
+    "Do you enjoy traveling?"
+   ],
+   "s": [
+    "Yes, I love traveling.",
+    "Not really.",
+    "Sometimes."
+   ],
+   "b": [
+    "I love traveling! I especially like small towns."
+   ],
+   "n": {
+    "yes": [
+     "travel.where_go",
+     "travel.last_trip"
+    ],
+    "no": [
+     "travel.why_not"
+    ],
+    "int:ans.never_traveled": [
+     "travel.why_not"
+    ],
+    "int:ans.love_travel": [
+     "travel.where_go"
+    ]
+   },
+   "kw": [
+    "travel"
+   ]
+  },
+  {
+   "id": "travel.why_not",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Why don't you like traveling?",
+    "What don't you like about traveling?"
+   ],
+   "s": [
+    "It's expensive.",
+    "I don't like flying.",
+    "I like staying home."
+   ]
+  },
+  {
+   "id": "travel.where_go",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "Where would you like to go?",
+    "What country do you want to visit?"
+   ],
+   "s": [
+    "I want to go to Japan.",
+    "I'd like to visit Italy.",
+    "Maybe Canada."
+   ],
+   "b": [
+    "I'd love to see Iceland one day."
+   ],
+   "n": {
+    "cat:country": [
+     "travel.place_why"
+    ],
+    "cat:city": [
+     "travel.place_why"
+    ],
+    "any": [
+     "travel.place_why"
+    ]
+   },
+   "kw": [
+    "country",
+    "visit"
+   ]
+  },
+  {
+   "id": "travel.place_why",
+   "lv": "A1-C2",
+   "type": "open",
+   "t": [
+    "Why do you want to go there?",
+    "What interests you about that place?"
+   ],
+   "s": [
+    "The food looks amazing.",
+    "I want to see the mountains.",
+    "I love the culture."
+   ]
+  },
+  {
+   "id": "travel.last_trip",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "Where did you go on your last trip?",
+    "Where was your last vacation?"
+   ],
+   "s": [
+    "I went to the beach.",
+    "I visited my grandparents.",
+    "I went to Paris."
+   ],
+   "b": [
+    "My last trip was to the mountains. It was very relaxing."
+   ],
+   "n": {
+    "any": [
+     "travel.trip_with",
+     "travel.trip_best"
+    ],
+    "int:ans.beach_holiday": [
+     "travel.trip_with"
+    ],
+    "int:ans.mountain_holiday": [
+     "travel.trip_with"
+    ],
+    "int:ans.traveled_abroad": [
+     "travel.trip_with"
+    ],
+    "int:ans.visit_hometown": [
+     "travel.trip_with"
+    ]
+   },
+   "slot": "last_trip",
+   "kw": [
+    "trip",
+    "vacation"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "travel.trip_with",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "Who did you go with?",
+    "Did you travel alone?"
+   ],
+   "s": [
+    "With my family.",
+    "With my friends.",
+    "I went alone."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "travel.trip_best",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What was the best part of the trip?",
+    "What do you remember most about it?"
+   ],
+   "s": [
+    "The food!",
+    "Swimming in the sea.",
+    "The people were very friendly."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "travel.dream_c",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "If you could visit any country, where would you choose?",
+    "If money were no object, where would you travel?"
+   ],
+   "s": [
+    "I'd go to New Zealand.",
+    "I'd travel around South America."
+   ],
+   "n": {
+    "any": [
+     "travel.place_why",
+     "travel.plan_trip"
+    ]
+   },
+   "kw": [
+    "dream"
+   ]
+  },
+  {
+   "id": "travel.long_trip",
+   "lv": "B1-C2",
+   "type": "yes_no",
+   "t": [
+    "Have you ever taken a long trip?",
+    "Have you ever traveled for more than two weeks?"
+   ],
+   "s": [
+    "Yes, I traveled for a month.",
+    "No, never."
+   ],
+   "n": {
+    "yes": [
+     "travel.long_memorable"
+    ],
+    "no": [
+     "travel.long_want"
+    ]
+   },
+   "kw": [
+    "trip"
+   ]
+  },
+  {
+   "id": "travel.long_memorable",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What was the most memorable part?",
+    "What surprised you the most on that trip?"
+   ],
+   "s": [
+    "Meeting local people.",
+    "The landscapes."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "travel.long_want",
+   "lv": "B1-C2",
+   "type": "yes_no",
+   "t": [
+    "Would you like to take a long trip one day?",
+    "Would you ever travel for a few months?"
+   ],
+   "s": [
+    "Yes, after I retire.",
+    "Maybe one day."
+   ]
+  },
+  {
+   "id": "travel.alone_friends",
+   "lv": "A2-C2",
+   "type": "choice",
+   "t": [
+    "Would you prefer traveling alone or with friends?",
+    "Do you prefer to travel alone or with friends?"
+   ],
+   "s": [
+    "Alone.",
+    "With friends.",
+    "It depends."
+   ],
+   "n": {
+    "any": [
+     "travel.alone_why"
+    ]
+   },
+   "kw": [
+    "alone",
+    "friends"
+   ],
+   "opts": [
+    "alone",
+    "with friends"
+   ]
+  },
+  {
+   "id": "travel.alone_why",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Why do you prefer that?",
+    "What's the main reason?"
+   ],
+   "s": [
+    "I can do what I want.",
+    "It's more fun together."
+   ]
+  },
+  {
+   "id": "travel.beach_mountains",
+   "lv": "A1-B1",
+   "type": "choice",
+   "t": [
+    "Do you like the beach or the mountains more?",
+    "Beach or mountains – which do you prefer?"
+   ],
+   "s": [
+    "The beach.",
+    "The mountains.",
+    "Both!"
+   ],
+   "kw": [
+    "beach",
+    "mountains"
+   ],
+   "opts": [
+    "beach",
+    "mountains"
+   ]
+  },
+  {
+   "id": "travel.plan_trip",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "How do you usually plan a trip?",
+    "Do you plan every detail or just go?"
+   ],
+   "s": [
+    "I book everything online.",
+    "I just go and see what happens."
+   ],
+   "n": {
+    "any": [
+     "travel.packing"
+    ]
+   },
+   "kw": [
+    "plan"
+   ]
+  },
+  {
+   "id": "travel.packing",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What do you always pack when you travel?",
+    "What's one thing you never travel without?"
+   ],
+   "s": [
+    "My phone charger.",
+    "A good book.",
+    "Sunscreen."
+   ],
+   "kw": [
+    "pack"
+   ]
+  },
+  {
+   "id": "travel.airport",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Do you like airports?",
+    "Do you get nervous before a flight?"
+   ],
+   "s": [
+    "Yes, they're exciting.",
+    "No, they're stressful."
+   ],
+   "n": {
+    "any": [
+     "travel.airport_story"
+    ]
+   },
+   "kw": [
+    "airport",
+    "flight"
+   ]
+  },
+  {
+   "id": "travel.airport_story",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Has anything funny or stressful ever happened to you while traveling?",
+    "Have you ever missed a flight or lost your luggage?"
+   ],
+   "s": [
+    "Yes, I missed a train once.",
+    "My bag was lost in Rome."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "travel.tourism_c",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "What impact do you think mass tourism has on local communities?",
+    "How can travelers be more responsible when they visit other countries?"
+   ],
+   "s": [
+    "It can raise prices for locals.",
+    "Respect local customs and support small businesses."
+   ],
+   "kw": [
+    "tourism"
+   ]
+  },
+  {
+   "id": "travel.travel_change",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "How has traveling changed the way you see the world?",
+    "Do you think travel really broadens the mind?"
+   ],
+   "s": [
+    "I'm more open-minded now.",
+    "Only if you talk to local people."
+   ],
+   "kw": [
+    "travel"
+   ]
+  }
+ ]
+}

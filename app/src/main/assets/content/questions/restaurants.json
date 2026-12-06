@@ -1,0 +1,380 @@
+{
+ "topic": "restaurants",
+ "scenarios": [
+  {
+   "id": "restaurants.eating_out",
+   "title": "Eating out",
+   "lv": "A1-C2",
+   "entry": [
+    "restaurants.eat_out",
+    "restaurants.last_meal_out",
+    "restaurants.good_restaurant"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "restaurants.favorites",
+   "title": "Favorite food",
+   "lv": "A1-C2",
+   "entry": [
+    "restaurants.fav_food",
+    "restaurants.new_food",
+    "restaurants.food_culture"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "restaurants.cafes",
+   "title": "Cafes and fast food",
+   "lv": "A1-C2",
+   "entry": [
+    "restaurants.cafe",
+    "restaurants.fast_food",
+    "restaurants.tipping"
+   ],
+   "w": 1.0
+  }
+ ],
+ "questions": [
+  {
+   "id": "restaurants.eat_out",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Do you often eat at restaurants?",
+    "Do you like eating out?"
+   ],
+   "s": [
+    "Yes, every week.",
+    "Not very often.",
+    "I prefer eating at home."
+   ],
+   "b": [
+    "I love eating out, especially at small family restaurants."
+   ],
+   "n": {
+    "yes": [
+     "restaurants.fav_restaurant"
+    ],
+    "no": [
+     "restaurants.home_food"
+    ],
+    "int:ans.eat_out_often": [
+     "restaurants.fav_restaurant"
+    ],
+    "int:ans.cook_at_home": [
+     "restaurants.home_food"
+    ]
+   },
+   "kw": [
+    "restaurant",
+    "eat"
+   ]
+  },
+  {
+   "id": "restaurants.fav_restaurant",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What's your favorite restaurant?",
+    "Where do you like to eat?"
+   ],
+   "s": [
+    "A small Italian restaurant near my home.",
+    "A sushi place."
+   ],
+   "n": {
+    "any": [
+     "restaurants.order_usual"
+    ]
+   },
+   "kw": [
+    "restaurant"
+   ]
+  },
+  {
+   "id": "restaurants.order_usual",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What do you usually order there?",
+    "What's your favorite dish there?"
+   ],
+   "s": [
+    "Pizza.",
+    "Noodle soup.",
+    "The chicken salad."
+   ],
+   "kw": [
+    "order",
+    "dish"
+   ]
+  },
+  {
+   "id": "restaurants.home_food",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What do you like to eat at home?",
+    "What's your favorite home-cooked meal?"
+   ],
+   "s": [
+    "My mom's soup.",
+    "Rice and vegetables."
+   ],
+   "kw": [
+    "home",
+    "food"
+   ]
+  },
+  {
+   "id": "restaurants.fav_food",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What's your favorite food?",
+    "What food do you love?"
+   ],
+   "s": [
+    "I love pizza.",
+    "Sushi.",
+    "I like chicken."
+   ],
+   "b": [
+    "My favorite food is pasta with tomato sauce."
+   ],
+   "n": {
+    "any": [
+     "restaurants.food_often"
+    ]
+   },
+   "slot": "favorite_food",
+   "kw": [
+    "food",
+    "favorite"
+   ]
+  },
+  {
+   "id": "restaurants.food_often",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "How often do you eat it?",
+    "Can you cook it yourself?"
+   ],
+   "s": [
+    "Every week!",
+    "Yes, I can.",
+    "No, I always buy it."
+   ]
+  },
+  {
+   "id": "restaurants.new_food",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Do you like trying new food?",
+    "Are you an adventurous eater?"
+   ],
+   "s": [
+    "Yes, I love it.",
+    "Not really, I like what I know."
+   ],
+   "n": {
+    "yes": [
+     "restaurants.strange_food"
+    ],
+    "no": [
+     "restaurants.food_safe"
+    ]
+   },
+   "kw": [
+    "new",
+    "food",
+    "try"
+   ]
+  },
+  {
+   "id": "restaurants.strange_food",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What's the strangest food you've ever eaten?",
+    "What's the most unusual dish you've tried?"
+   ],
+   "s": [
+    "Frog legs.",
+    "Very spicy insects!"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "restaurants.food_safe",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Is there any food you would never try?",
+    "What food don't you like at all?"
+   ],
+   "s": [
+    "Raw fish.",
+    "I don't like mushrooms."
+   ]
+  },
+  {
+   "id": "restaurants.last_meal_out",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "When was the last time you ate at a restaurant?",
+    "Tell me about the last time you ate out."
+   ],
+   "s": [
+    "Last Saturday with my friends.",
+    "Yesterday, for lunch."
+   ],
+   "n": {
+    "any": [
+     "restaurants.last_meal_how"
+    ]
+   },
+   "kw": [
+    "restaurant"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "restaurants.last_meal_how",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What did you have?",
+    "How was the food?"
+   ],
+   "s": [
+    "I had a burger.",
+    "It was delicious."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "restaurants.good_restaurant",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What makes a restaurant really good, in your opinion?",
+    "What's more important, the food or the atmosphere?"
+   ],
+   "s": [
+    "Fresh food and friendly staff.",
+    "The food, of course."
+   ],
+   "n": {
+    "any": [
+     "restaurants.review"
+    ]
+   },
+   "kw": [
+    "restaurant"
+   ]
+  },
+  {
+   "id": "restaurants.review",
+   "lv": "B1-C2",
+   "type": "yes_no",
+   "t": [
+    "Do you read online reviews before you choose a restaurant?",
+    "Have you ever written a restaurant review?"
+   ],
+   "s": [
+    "Yes, always.",
+    "No, I just walk in."
+   ]
+  },
+  {
+   "id": "restaurants.cafe",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Do you like going to cafes?",
+    "Do you have a favorite cafe?"
+   ],
+   "s": [
+    "Yes, I go every morning.",
+    "Not really."
+   ],
+   "n": {
+    "yes": [
+     "restaurants.cafe_order"
+    ]
+   },
+   "kw": [
+    "cafe",
+    "coffee"
+   ]
+  },
+  {
+   "id": "restaurants.cafe_order",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What do you usually order?",
+    "What do you like to do at a cafe?"
+   ],
+   "s": [
+    "A latte.",
+    "I read or work.",
+    "Cake and coffee."
+   ]
+  },
+  {
+   "id": "restaurants.tipping",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "What do you think about tipping in restaurants?",
+    "How does tipping work in your country?"
+   ],
+   "s": [
+    "I think it's nice to tip for good service.",
+    "We don't really tip in my country."
+   ],
+   "kw": [
+    "tip"
+   ]
+  },
+  {
+   "id": "restaurants.food_culture",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "How does food reflect the culture of a country?",
+    "In what ways has globalization changed the way people eat?"
+   ],
+   "s": [
+    "Food shows a country's history.",
+    "We can eat food from everywhere now."
+   ],
+   "kw": [
+    "culture"
+   ]
+  },
+  {
+   "id": "restaurants.fast_food",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "How often do you eat fast food?",
+    "Do you think fast food should have more health warnings?"
+   ],
+   "s": [
+    "Maybe once a week.",
+    "Yes, I think so."
+   ],
+   "kw": [
+    "fast",
+    "food"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/settings_name">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/name" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="textPersonName|textCapWords" android:maxLength="30" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView style="@style/SettingsLabel" android:text="@string/settings_level" />
+        <com.google.android.material.button.MaterialButtonToggleGroup android:id="@+id/level_group" android:layout_width="match_parent"
+            android:layout_height="wrap_content" app:selectionRequired="true" app:singleSelection="true" />
+
+        <TextView style="@style/SettingsLabel" android:text="@string/settings_corrections" />
+        <com.google.android.material.button.MaterialButtonToggleGroup android:id="@+id/correction_group" android:layout_width="match_parent"
+            android:layout_height="wrap_content" app:selectionRequired="true" app:singleSelection="true" />
+
+        <TextView style="@style/SettingsLabel" android:text="@string/settings_complexity" />
+        <com.google.android.material.button.MaterialButtonToggleGroup android:id="@+id/complexity_group" android:layout_width="match_parent"
+            android:layout_height="wrap_content" app:selectionRequired="true" app:singleSelection="true" />
+
+        <TextView style="@style/SettingsLabel" android:text="@string/settings_difficulty" />
+        <com.google.android.material.button.MaterialButtonToggleGroup android:id="@+id/difficulty_group" android:layout_width="match_parent"
+            android:layout_height="wrap_content" app:selectionRequired="true" app:singleSelection="true" />
+
+        <TextView android:id="@+id/length_label" style="@style/SettingsLabel" android:text="@string/settings_length" />
+        <com.google.android.material.slider.Slider android:id="@+id/length_slider" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:stepSize="2" android:valueFrom="8" android:valueTo="30" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/minor_switch" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/settings_minor" />
+        <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/ai_grammar_switch" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/settings_ai_grammar" />
+        <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/tts_switch" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="@string/settings_tts" />
+
+        <TextView style="@style/SettingsLabel" android:text="@string/settings_speech_rate" />
+        <com.google.android.material.slider.Slider android:id="@+id/rate_slider" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:stepSize="0.1" android:valueFrom="0.5" android:valueTo="1.5" />
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/reset_button" style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp"
+            android:text="@string/settings_reset" android:textColor="@color/error_text" />
+
+        <TextView android:id="@+id/about" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp"
+            android:gravity="center" android:textAppearance="?attr/textAppearanceBodySmall" />
+    </LinearLayout>
+</ScrollView>

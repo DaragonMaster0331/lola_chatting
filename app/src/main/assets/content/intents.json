@@ -1,0 +1,1593 @@
+{
+ "intents": [
+  {
+   "id": "act.greeting",
+   "kind": "act",
+   "examples": [
+    "Nice to meet you",
+    "Good to see you",
+    "Hi there",
+    "Hello again",
+    "Hey Lola",
+    "Morning",
+    "Long time no see",
+    "Greetings",
+    "Hello, teacher",
+    "Hi, how are things",
+    "Evening",
+    "Hey there",
+    "Greetings, Lola",
+    "Hello, my friend",
+    "Hi, teacher"
+   ]
+  },
+  {
+   "id": "act.farewell",
+   "kind": "act",
+   "examples": [
+    "I'm going to sleep now",
+    "That's enough for today",
+    "I have class now",
+    "I need to leave now",
+    "Catch you later",
+    "Have a nice day",
+    "See you next time",
+    "Talk later",
+    "Time for me to go",
+    "I'm done for today",
+    "Let's finish here",
+    "Take care",
+    "Good night, Lola",
+    "I'll come back tomorrow",
+    "I have to go now",
+    "See you later, Lola",
+    "Bye for now",
+    "I'll talk to you tomorrow",
+    "I must go to work now",
+    "It's late, I need to sleep",
+    "Goodbye and thank you",
+    "Let's stop now"
+   ]
+  },
+  {
+   "id": "act.affirm",
+   "kind": "act",
+   "examples": [
+    "That's right",
+    "I guess so",
+    "For sure",
+    "You bet",
+    "I think so",
+    "That's true",
+    "Yes, I do",
+    "Yeah, a lot",
+    "Of course I do",
+    "Totally agree",
+    "Very much",
+    "Uh-huh",
+    "Mm-hmm",
+    "Pretty much",
+    "Yes, very much",
+    "Absolutely, yes",
+    "That's correct",
+    "You're right",
+    "Yes, sometimes",
+    "Sure thing",
+    "Yeah, I think so"
+   ]
+  },
+  {
+   "id": "act.deny",
+   "kind": "act",
+   "examples": [
+    "I don't think so",
+    "I'm afraid not",
+    "Nothing really",
+    "Not anymore",
+    "Not today",
+    "Hardly ever",
+    "Not so much",
+    "No, I don't",
+    "Nope, never",
+    "Not at the moment",
+    "Not yet",
+    "Not really, no",
+    "No, never",
+    "Not very often",
+    "No, not at all",
+    "Rarely",
+    "I don't really"
+   ]
+  },
+  {
+   "id": "act.thanks",
+   "kind": "act",
+   "examples": [
+    "I appreciate it",
+    "That's very kind of you",
+    "Thanks a lot",
+    "Thank you so much",
+    "Cheers",
+    "That's helpful",
+    "Great, thanks",
+    "Much appreciated",
+    "Thanks for helping me",
+    "Thank you, Lola",
+    "Thanks for the tip",
+    "That's very helpful, thanks",
+    "Thanks for explaining",
+    "Thank you very much"
+   ]
+  },
+  {
+   "id": "act.ask_back",
+   "kind": "act",
+   "examples": [
+    "Your turn",
+    "Now you",
+    "Same question to you",
+    "Tell me about you",
+    "What about yourself",
+    "And how about Lola",
+    "I want to know about you",
+    "Your answer first",
+    "Now tell me yours",
+    "What's your answer",
+    "And yourself",
+    "What do you like",
+    "Tell me yours",
+    "How about Lola",
+    "Do you like it too"
+   ]
+  },
+  {
+   "id": "act.clarify",
+   "kind": "act",
+   "examples": [
+    "I'm lost",
+    "I don't follow",
+    "Can you say it in a simpler way",
+    "Sorry, I didn't hear you",
+    "That's too fast for me",
+    "Please use easier words",
+    "Can you give me an example",
+    "Can you ask me again",
+    "Could you say that more slowly",
+    "One more time please",
+    "Can you put it another way",
+    "Your question is not clear to me",
+    "I didn't understand the question",
+    "What do you mean by that",
+    "Can you speak more simply",
+    "Sorry, can you say it again",
+    "I don't understand this word",
+    "Too difficult for me",
+    "Can you explain that again"
+   ]
+  },
+  {
+   "id": "act.dont_know",
+   "kind": "act",
+   "examples": [
+    "I've never thought about it",
+    "Good question, I'm not sure",
+    "I have no clue",
+    "Let me think",
+    "I really can't decide",
+    "No idea at all",
+    "Hmm, maybe, I don't know",
+    "It's hard to answer",
+    "I haven't decided yet",
+    "Nothing comes to mind",
+    "I can't think of anything",
+    "I'm not sure what to say",
+    "I have never thought about that",
+    "I don't really know",
+    "Honestly, I have no idea",
+    "I can't remember",
+    "Let me think about it"
+   ]
+  },
+  {
+   "id": "act.ask_meaning",
+   "kind": "act",
+   "examples": [
+    "What is the meaning of commute",
+    "What does hobby mean",
+    "The meaning of the word schedule",
+    "What does that word mean",
+    "Define souvenir",
+    "What is the meaning of that word",
+    "What does delicious mean",
+    "What's the meaning of hometown",
+    "What does that mean"
+   ]
+  },
+  {
+   "id": "act.change_topic",
+   "kind": "act",
+   "examples": [
+    "This topic is boring",
+    "I'm tired of this topic",
+    "Let's do a different one",
+    "Can we move on",
+    "I don't want to talk about this",
+    "Something different please",
+    "Another question please",
+    "I'd prefer a new subject",
+    "Let's skip this",
+    "Next one please",
+    "Can we talk about music",
+    "I want a different topic",
+    "Let's talk about travel instead",
+    "Can we change the subject",
+    "I don't like this topic",
+    "Let's talk about food"
+   ]
+  },
+  {
+   "id": "act.ask_why",
+   "kind": "act",
+   "examples": [
+    "But why",
+    "Why so",
+    "What's the reason",
+    "Why do you ask",
+    "Why is that so",
+    "For what reason",
+    "Why do you think so",
+    "Why not",
+    "How come",
+    "Why are you asking"
+   ]
+  },
+  {
+   "id": "act.user_question",
+   "kind": "act",
+   "examples": [
+    "Tell me about yourself",
+    "Tell me about your hobbies",
+    "I want to know your favorite food",
+    "Tell me something interesting",
+    "I wonder what you like to do",
+    "Tell me about your weekend",
+    "I'd like to know where you live",
+    "Tell me a fun fact",
+    "I'm curious about your job",
+    "Do you like music",
+    "What's your favorite food",
+    "Where are you from",
+    "Do you have a family",
+    "What do you do for fun",
+    "Have you ever traveled"
+   ]
+  },
+  {
+   "id": "act.statement",
+   "kind": "act",
+   "examples": [
+    "I like playing football with my friends",
+    "I usually wake up at seven",
+    "My brother is a doctor",
+    "I went to the beach last weekend",
+    "I work at a bank",
+    "I live in Hanoi with my family",
+    "My favorite food is pizza",
+    "I watch movies in the evening",
+    "It was really fun",
+    "I think it's very interesting",
+    "I have two cats",
+    "I'm learning English for my job",
+    "The weather is nice today",
+    "I usually take the bus to work",
+    "We had dinner at a restaurant",
+    "My job is quite stressful",
+    "I want to travel to Japan",
+    "Sometimes I read books before bed",
+    "I prefer tea to coffee",
+    "My hometown is small but beautiful",
+    "I play the guitar a little",
+    "Usually on Sunday I clean my house",
+    "Because it helps me relax",
+    "Rice and fish",
+    "In the morning",
+    "With my best friend",
+    "About two hours",
+    "Last summer",
+    "My mother",
+    "My sister lives in Da Nang",
+    "I studied economics at university",
+    "I go jogging every morning",
+    "We usually eat rice for dinner",
+    "I don't like rainy days",
+    "My favorite season is autumn",
+    "I bought a new phone last week",
+    "I'm a nurse at a hospital",
+    "Every weekend",
+    "Pho with beef",
+    "Because it's cheap",
+    "My best friend Lan",
+    "Two years ago"
+   ]
+  },
+  {
+   "id": "ans.feeling_good",
+   "kind": "answer",
+   "examples": [
+    "I'm doing great",
+    "I feel really good today",
+    "I'm very happy today",
+    "Everything is going well",
+    "I'm in a good mood",
+    "Pretty good, thank you",
+    "Not bad at all",
+    "I'm great, thanks",
+    "Very well, thank you",
+    "I feel fantastic today"
+   ]
+  },
+  {
+   "id": "ans.feeling_tired",
+   "kind": "answer",
+   "examples": [
+    "I'm so tired today",
+    "I didn't sleep much last night",
+    "I feel exhausted",
+    "I'm a bit sleepy",
+    "I had a long day",
+    "I'm really sleepy today",
+    "I worked late last night",
+    "I need more sleep"
+   ],
+   "entity": "tired"
+  },
+  {
+   "id": "ans.feeling_busy",
+   "kind": "answer",
+   "examples": [
+    "I'm really busy these days",
+    "I have so much to do",
+    "I've been working a lot",
+    "I don't have much free time",
+    "I'm very busy with work",
+    "My schedule is full",
+    "I have a lot of work this week"
+   ],
+   "entity": "busy"
+  },
+  {
+   "id": "ans.feeling_sick",
+   "kind": "answer",
+   "examples": [
+    "I'm not feeling well",
+    "I feel a bit sick",
+    "I think I'm getting ill",
+    "I have a terrible headache",
+    "I have a cold",
+    "I'm a little ill today",
+    "I don't feel very well"
+   ],
+   "entity": "sick"
+  },
+  {
+   "id": "ans.feeling_stressed",
+   "kind": "answer",
+   "examples": [
+    "I'm stressed out",
+    "I have a lot of pressure at work",
+    "I feel worried about everything",
+    "Work is overwhelming me",
+    "I worry about everything",
+    "Work is very stressful right now",
+    "I feel a lot of pressure"
+   ],
+   "entity": "stress"
+  },
+  {
+   "id": "ans.feeling_bored",
+   "kind": "answer",
+   "examples": [
+    "I'm bored",
+    "There's nothing to do",
+    "Today is so boring",
+    "I don't know what to do with myself",
+    "Nothing interesting is happening",
+    "I'm a bit bored today",
+    "My day is boring"
+   ],
+   "entity": "bored"
+  },
+  {
+   "id": "ans.wake_early",
+   "kind": "answer",
+   "examples": [
+    "I get up really early",
+    "I wake up at five",
+    "Around six in the morning",
+    "Before the sun comes up",
+    "I'm an early bird",
+    "Very early, usually at half past five",
+    "I get up at six",
+    "Very early, around five thirty"
+   ],
+   "topic": "daily_life"
+  },
+  {
+   "id": "ans.wake_late",
+   "kind": "answer",
+   "examples": [
+    "I sleep until noon",
+    "I wake up late",
+    "Around ten o'clock",
+    "I'm not a morning person",
+    "I usually get up after nine",
+    "As late as possible",
+    "I sleep until nine",
+    "I wake up late on weekends"
+   ],
+   "topic": "daily_life"
+  },
+  {
+   "id": "ans.commute_walk",
+   "kind": "answer",
+   "examples": [
+    "I walk to work",
+    "I go on foot",
+    "My school is close so I walk",
+    "It's a short walk",
+    "I walk to school",
+    "My office is close, so I walk"
+   ],
+   "topic": "daily_life",
+   "entity": "walking"
+  },
+  {
+   "id": "ans.commute_bus",
+   "kind": "answer",
+   "examples": [
+    "I take the bus",
+    "By bus",
+    "I go to school by bus",
+    "I catch the bus every morning",
+    "I go by bus",
+    "I take the bus every day",
+    "The bus, usually"
+   ],
+   "topic": "daily_life",
+   "entity": "bus"
+  },
+  {
+   "id": "ans.commute_motorbike",
+   "kind": "answer",
+   "examples": [
+    "I ride my motorbike",
+    "By motorbike",
+    "I go by scooter",
+    "I drive my motorbike to work",
+    "By scooter",
+    "I go to work by motorbike"
+   ],
+   "topic": "daily_life",
+   "entity": "motorbike"
+  },
+  {
+   "id": "ans.commute_car",
+   "kind": "answer",
+   "examples": [
+    "I drive",
+    "By car",
+    "I drive to work every day",
+    "My father drives me",
+    "I drive to work",
+    "My husband drives me"
+   ],
+   "topic": "daily_life",
+   "entity": "car"
+  },
+  {
+   "id": "ans.commute_bike",
+   "kind": "answer",
+   "examples": [
+    "I ride my bike",
+    "By bicycle",
+    "I cycle to school",
+    "I go by bike",
+    "I cycle to work"
+   ],
+   "topic": "daily_life",
+   "entity": "bike"
+  },
+  {
+   "id": "ans.commute_train",
+   "kind": "answer",
+   "examples": [
+    "I take the train",
+    "By subway",
+    "I take the metro",
+    "I go by train",
+    "By metro",
+    "I use the subway"
+   ],
+   "topic": "daily_life",
+   "entity": "train"
+  },
+  {
+   "id": "ans.work_from_home",
+   "kind": "answer",
+   "examples": [
+    "I work from home",
+    "I don't need to commute",
+    "I work online",
+    "I study online at home",
+    "My office is my living room",
+    "I work at home",
+    "I work remotely"
+   ]
+  },
+  {
+   "id": "ans.evening_tv",
+   "kind": "answer",
+   "examples": [
+    "I watch TV",
+    "I usually watch TV after dinner",
+    "I relax in front of the TV",
+    "I watch my favorite shows",
+    "I watch TV shows",
+    "Usually I watch TV with my family"
+   ],
+   "topic": "daily_life",
+   "entity": "tv"
+  },
+  {
+   "id": "ans.evening_cook",
+   "kind": "answer",
+   "examples": [
+    "I cook dinner",
+    "I make dinner for my family",
+    "I usually cook in the evening",
+    "I spend the evening cooking"
+   ],
+   "topic": "daily_life",
+   "entity": "cooking"
+  },
+  {
+   "id": "ans.evening_relax",
+   "kind": "answer",
+   "examples": [
+    "I just relax",
+    "I rest at home",
+    "Nothing special, I relax",
+    "I take it easy",
+    "I chill on the sofa"
+   ],
+   "topic": "daily_life"
+  },
+  {
+   "id": "ans.evening_study",
+   "kind": "answer",
+   "examples": [
+    "I study",
+    "I do my homework",
+    "I review my lessons",
+    "I practice English in the evening",
+    "I study English in the evening"
+   ]
+  },
+  {
+   "id": "ans.stay_home",
+   "kind": "answer",
+   "examples": [
+    "I stay at home",
+    "I usually stay in",
+    "I don't go out much",
+    "I like staying home",
+    "I'm a homebody",
+    "I sleep a lot on weekends",
+    "I stayed home all weekend",
+    "I didn't go anywhere",
+    "I just relaxed at home"
+   ]
+  },
+  {
+   "id": "ans.hang_out_friends",
+   "kind": "answer",
+   "examples": [
+    "I hang out with my friends",
+    "I meet my friends",
+    "I go out with friends",
+    "I spend time with my friends",
+    "My friends and I go for coffee",
+    "I met my friends",
+    "I went out with friends",
+    "I hung out with my classmates"
+   ],
+   "entity": "friends"
+  },
+  {
+   "id": "ans.family_time",
+   "kind": "answer",
+   "examples": [
+    "I spend time with my family",
+    "I visit my parents",
+    "I have dinner with my family",
+    "I play with my kids",
+    "I stay with my family",
+    "I visited my parents",
+    "I spent time with my kids",
+    "We had a family dinner"
+   ],
+   "entity": "parents"
+  },
+  {
+   "id": "ans.go_shopping",
+   "kind": "answer",
+   "examples": [
+    "I go shopping",
+    "I go to the mall",
+    "I buy some things I need",
+    "I like to go shopping",
+    "I went shopping",
+    "I went to the mall",
+    "I bought some new clothes"
+   ],
+   "entity": "shopping"
+  },
+  {
+   "id": "ans.do_housework",
+   "kind": "answer",
+   "examples": [
+    "I clean my house",
+    "I do the housework",
+    "I do the laundry",
+    "I tidy my room",
+    "I do chores",
+    "I cleaned the house",
+    "I did the laundry",
+    "I did a lot of housework"
+   ]
+  },
+  {
+   "id": "ans.unemployed",
+   "kind": "answer",
+   "examples": [
+    "I don't have a job right now",
+    "I'm looking for a job",
+    "I'm unemployed",
+    "I lost my job",
+    "I'm between jobs"
+   ]
+  },
+  {
+   "id": "ans.retired",
+   "kind": "answer",
+   "examples": [
+    "I'm retired",
+    "I don't work anymore",
+    "I stopped working last year",
+    "I'm a pensioner"
+   ]
+  },
+  {
+   "id": "ans.is_student",
+   "kind": "answer",
+   "examples": [
+    "I'm a student",
+    "I'm still at school",
+    "I study at university",
+    "I'm in high school",
+    "I'm a college student",
+    "I'm still in high school"
+   ],
+   "entity": "student"
+  },
+  {
+   "id": "ans.office_job",
+   "kind": "answer",
+   "examples": [
+    "I work in an office",
+    "I have an office job",
+    "I do paperwork all day",
+    "I sit at a desk all day"
+   ],
+   "topic": "work",
+   "entity": "office_worker"
+  },
+  {
+   "id": "ans.own_business",
+   "kind": "answer",
+   "examples": [
+    "I have my own business",
+    "I run a small shop",
+    "I'm self-employed",
+    "I own a company"
+   ],
+   "entity": "businessman"
+  },
+  {
+   "id": "ans.work_it",
+   "kind": "answer",
+   "examples": [
+    "I work in IT",
+    "I write code",
+    "I'm in software development",
+    "I build websites and apps"
+   ],
+   "entity": "software_engineer"
+  },
+  {
+   "id": "ans.work_teaching",
+   "kind": "answer",
+   "examples": [
+    "I teach children",
+    "I teach at a school",
+    "I'm in education",
+    "I give lessons"
+   ],
+   "entity": "teacher"
+  },
+  {
+   "id": "ans.work_healthcare",
+   "kind": "answer",
+   "examples": [
+    "I work in a hospital",
+    "I take care of patients",
+    "I work in healthcare",
+    "I work at a clinic"
+   ]
+  },
+  {
+   "id": "ans.like_job",
+   "kind": "answer",
+   "examples": [
+    "I love my job",
+    "My job is really interesting",
+    "I enjoy my work a lot",
+    "I'm happy with my job",
+    "My colleagues are great",
+    "I really enjoy my work",
+    "My job is interesting",
+    "I love what I do"
+   ],
+   "topic": "work"
+  },
+  {
+   "id": "ans.dislike_job",
+   "kind": "answer",
+   "examples": [
+    "I don't like my job",
+    "My job is boring",
+    "I want to change my job",
+    "My boss is terrible",
+    "I'm not happy at work",
+    "I don't enjoy my work"
+   ],
+   "topic": "work"
+  },
+  {
+   "id": "ans.long_hours",
+   "kind": "answer",
+   "examples": [
+    "I work very long hours",
+    "I often work late",
+    "I work on weekends too",
+    "I have too much work"
+   ],
+   "topic": "work",
+   "entity": "overtime"
+  },
+  {
+   "id": "ans.only_child",
+   "kind": "answer",
+   "examples": [
+    "I'm an only child",
+    "I don't have any brothers or sisters",
+    "It's just me",
+    "No siblings",
+    "I'm the only child"
+   ],
+   "topic": "family"
+  },
+  {
+   "id": "ans.big_family",
+   "kind": "answer",
+   "examples": [
+    "I have a big family",
+    "There are seven of us",
+    "I have lots of cousins",
+    "My family is huge",
+    "My family is very big",
+    "There are eight people in my family"
+   ],
+   "topic": "family"
+  },
+  {
+   "id": "ans.small_family",
+   "kind": "answer",
+   "examples": [
+    "My family is small",
+    "There are three of us",
+    "Just my parents and me",
+    "Only four people",
+    "There are only three of us",
+    "Just me and my parents"
+   ],
+   "topic": "family"
+  },
+  {
+   "id": "ans.live_alone",
+   "kind": "answer",
+   "examples": [
+    "I live alone",
+    "I live by myself",
+    "I have my own apartment",
+    "I live on my own",
+    "Just me"
+   ]
+  },
+  {
+   "id": "ans.live_with_parents",
+   "kind": "answer",
+   "examples": [
+    "I live with my parents",
+    "I still live with my family",
+    "My parents and I live together",
+    "I still live with my parents",
+    "I live with my mom and dad",
+    "With my family"
+   ],
+   "entity": "parents"
+  },
+  {
+   "id": "ans.married",
+   "kind": "answer",
+   "examples": [
+    "I'm married",
+    "I have a wife",
+    "I have a husband",
+    "I got married last year",
+    "Yes, I'm married"
+   ]
+  },
+  {
+   "id": "ans.single",
+   "kind": "answer",
+   "examples": [
+    "I'm single",
+    "I don't have a partner",
+    "I'm not in a relationship",
+    "I'm not dating anyone",
+    "I'm not married",
+    "No boyfriend right now"
+   ],
+   "topic": "relationships"
+  },
+  {
+   "id": "ans.have_kids",
+   "kind": "answer",
+   "examples": [
+    "I have two kids",
+    "I have a son and a daughter",
+    "I'm a mother",
+    "I'm a father",
+    "I have a baby",
+    "I have a son",
+    "I have two daughters",
+    "Yes, I have children"
+   ],
+   "topic": "family",
+   "entity": "children"
+  },
+  {
+   "id": "ans.few_close_friends",
+   "kind": "answer",
+   "examples": [
+    "I have a few close friends",
+    "Only two or three good friends",
+    "I prefer a small group",
+    "Quality is more important than quantity"
+   ],
+   "topic": "friends"
+  },
+  {
+   "id": "ans.many_friends",
+   "kind": "answer",
+   "examples": [
+    "I have lots of friends",
+    "I know many people",
+    "I'm very social",
+    "I make friends easily"
+   ],
+   "topic": "friends"
+  },
+  {
+   "id": "ans.play_games",
+   "kind": "answer",
+   "examples": [
+    "I play games on my phone",
+    "I play video games",
+    "I'm a gamer",
+    "I play games online with friends",
+    "I like mobile games"
+   ],
+   "entity": "gaming"
+  },
+  {
+   "id": "ans.read_books",
+   "kind": "answer",
+   "examples": [
+    "I read books",
+    "I like reading novels",
+    "I read before bed",
+    "I'm a bookworm",
+    "I read a lot",
+    "I enjoy books"
+   ],
+   "entity": "reading"
+  },
+  {
+   "id": "ans.listen_music",
+   "kind": "answer",
+   "examples": [
+    "I listen to music",
+    "I put on my headphones and listen to songs",
+    "Music, mostly",
+    "I listen to my favorite playlist",
+    "I love music",
+    "I listen to K-pop"
+   ],
+   "entity": "music"
+  },
+  {
+   "id": "ans.watch_movies",
+   "kind": "answer",
+   "examples": [
+    "I watch movies",
+    "I watch films at home",
+    "I go to the cinema",
+    "I watch Netflix",
+    "I watch films",
+    "I love going to the cinema",
+    "I watch movies at home"
+   ],
+   "entity": "movies"
+  },
+  {
+   "id": "ans.use_social_media",
+   "kind": "answer",
+   "examples": [
+    "I scroll on my phone",
+    "I check social media",
+    "I spend too much time on Facebook",
+    "I watch short videos on TikTok"
+   ],
+   "entity": "social_media"
+  },
+  {
+   "id": "ans.sleep_a_lot",
+   "kind": "answer",
+   "examples": [
+    "I sleep",
+    "I take a nap",
+    "I catch up on sleep",
+    "I just sleep all day"
+   ]
+  },
+  {
+   "id": "ans.no_free_time",
+   "kind": "answer",
+   "examples": [
+    "I don't have free time",
+    "I'm always working",
+    "I have no time for hobbies",
+    "Free time? What's that?",
+    "I'm too busy for hobbies",
+    "I don't have time for fun",
+    "I work all the time"
+   ]
+  },
+  {
+   "id": "ans.creative_hobby",
+   "kind": "answer",
+   "examples": [
+    "I like making things",
+    "I do arts and crafts",
+    "I make things with my hands",
+    "I like DIY projects"
+   ],
+   "topic": "hobbies"
+  },
+  {
+   "id": "ans.outdoor_activities",
+   "kind": "answer",
+   "examples": [
+    "I like being outside",
+    "I go out into nature",
+    "I love outdoor activities",
+    "I spend time outdoors"
+   ],
+   "topic": "hobbies",
+   "entity": "hiking"
+  },
+  {
+   "id": "ans.exercise_regularly",
+   "kind": "answer",
+   "examples": [
+    "I go to the gym three times a week",
+    "I work out every day",
+    "I exercise regularly",
+    "I try to stay active",
+    "I do sport every morning",
+    "I go to the gym",
+    "I run every morning",
+    "I do yoga three times a week"
+   ],
+   "entity": "working_out"
+  },
+  {
+   "id": "ans.no_exercise",
+   "kind": "answer",
+   "examples": [
+    "I don't exercise",
+    "I'm too lazy to exercise",
+    "I never do sport",
+    "I don't have time to work out",
+    "I'm not very active",
+    "I don't exercise much",
+    "I'm too lazy to work out",
+    "I never go to the gym"
+   ]
+  },
+  {
+   "id": "ans.eat_healthy",
+   "kind": "answer",
+   "examples": [
+    "I eat healthy food",
+    "I eat a lot of vegetables",
+    "I try to avoid junk food",
+    "I eat a balanced diet"
+   ],
+   "topic": "health",
+   "entity": "vegetables"
+  },
+  {
+   "id": "ans.sleep_badly",
+   "kind": "answer",
+   "examples": [
+    "I can't sleep well",
+    "I wake up a lot at night",
+    "I have trouble sleeping",
+    "I sleep badly"
+   ],
+   "entity": "insomnia"
+  },
+  {
+   "id": "ans.watch_not_play",
+   "kind": "answer",
+   "examples": [
+    "I just watch sports",
+    "I like watching sports on TV",
+    "I'm a fan but I don't play",
+    "I only watch matches"
+   ],
+   "topic": "sports"
+  },
+  {
+   "id": "ans.play_team_sport",
+   "kind": "answer",
+   "examples": [
+    "I play on a team",
+    "I'm on the school team",
+    "We play every weekend in a club",
+    "I play with a team"
+   ],
+   "topic": "sports"
+  },
+  {
+   "id": "ans.eat_out_often",
+   "kind": "answer",
+   "examples": [
+    "I eat out a lot",
+    "I go to restaurants often",
+    "I rarely cook",
+    "I usually buy food outside",
+    "I often eat at restaurants"
+   ],
+   "topic": "restaurants"
+  },
+  {
+   "id": "ans.cook_at_home",
+   "kind": "answer",
+   "examples": [
+    "I cook at home",
+    "I prefer homemade food",
+    "I make my own meals",
+    "I usually cook for myself",
+    "I usually cook at home",
+    "I prefer home cooking"
+   ],
+   "topic": "restaurants",
+   "entity": "cooking"
+  },
+  {
+   "id": "ans.like_spicy",
+   "kind": "answer",
+   "examples": [
+    "I love spicy food",
+    "The spicier the better",
+    "I put chili on everything",
+    "I like hot food",
+    "The spicier, the better",
+    "I eat a lot of chili"
+   ],
+   "topic": "restaurants",
+   "entity": "spicy_food"
+  },
+  {
+   "id": "ans.vegetarian",
+   "kind": "answer",
+   "examples": [
+    "I'm vegetarian",
+    "I don't eat meat",
+    "I'm vegan",
+    "I eat only plants"
+   ],
+   "entity": "vegetables"
+  },
+  {
+   "id": "ans.sweet_tooth",
+   "kind": "answer",
+   "examples": [
+    "I love sweet things",
+    "I have a sweet tooth",
+    "I eat a lot of desserts",
+    "I can't stop eating candy"
+   ],
+   "entity": "sweets"
+  },
+  {
+   "id": "ans.never_traveled",
+   "kind": "answer",
+   "examples": [
+    "I've never traveled abroad",
+    "I haven't been anywhere",
+    "I don't travel much",
+    "I've never left my country",
+    "I've never been abroad",
+    "I haven't traveled much"
+   ],
+   "topic": "travel"
+  },
+  {
+   "id": "ans.love_travel",
+   "kind": "answer",
+   "examples": [
+    "I love traveling",
+    "I travel whenever I can",
+    "Traveling is my passion",
+    "I want to see the world",
+    "I really love traveling",
+    "Travel is my passion"
+   ],
+   "topic": "travel",
+   "entity": "traveling"
+  },
+  {
+   "id": "ans.beach_holiday",
+   "kind": "answer",
+   "examples": [
+    "I went to the beach",
+    "We stayed by the sea",
+    "I love beach holidays",
+    "Swimming in the sea",
+    "I like going to the beach",
+    "The sea, of course",
+    "I love swimming in the ocean"
+   ],
+   "topic": "travel",
+   "entity": "beach"
+  },
+  {
+   "id": "ans.mountain_holiday",
+   "kind": "answer",
+   "examples": [
+    "I went to the mountains",
+    "We went hiking in the mountains",
+    "I like cool places in the hills"
+   ],
+   "topic": "travel",
+   "entity": "mountains"
+  },
+  {
+   "id": "ans.traveled_abroad",
+   "kind": "answer",
+   "examples": [
+    "I went abroad",
+    "I traveled to another country",
+    "I took a trip overseas",
+    "I flew to another country",
+    "I've been to Thailand",
+    "I went to Japan last year",
+    "I've visited a few countries"
+   ],
+   "topic": "travel",
+   "entity": "trip"
+  },
+  {
+   "id": "ans.visit_hometown",
+   "kind": "answer",
+   "examples": [
+    "I went back to my hometown",
+    "I visited my grandparents in the countryside",
+    "I went home to see my family"
+   ],
+   "topic": "travel",
+   "entity": "countryside"
+  },
+  {
+   "id": "ans.like_summer",
+   "kind": "answer",
+   "examples": [
+    "I love summer",
+    "Summer is my favorite season",
+    "I like hot sunny days",
+    "Summer, definitely",
+    "Summer is my favorite",
+    "I love hot weather",
+    "I like sunny days"
+   ],
+   "topic": "weather",
+   "entity": "sunny"
+  },
+  {
+   "id": "ans.like_winter",
+   "kind": "answer",
+   "examples": [
+    "I like winter",
+    "Winter is the best",
+    "I love cold weather",
+    "Winter, because it's cool",
+    "I like cold weather",
+    "I love the winter"
+   ],
+   "topic": "weather",
+   "entity": "cold_weather"
+  },
+  {
+   "id": "ans.like_spring",
+   "kind": "answer",
+   "examples": [
+    "I like spring",
+    "Spring is my favorite",
+    "I love the flowers in spring",
+    "Spring, because it's warm"
+   ],
+   "topic": "weather"
+  },
+  {
+   "id": "ans.like_autumn",
+   "kind": "answer",
+   "examples": [
+    "I like autumn",
+    "Fall is my favorite season",
+    "I love autumn leaves",
+    "Autumn, it's not too hot"
+   ],
+   "topic": "weather"
+  },
+  {
+   "id": "ans.hate_rain",
+   "kind": "answer",
+   "examples": [
+    "I hate the rain",
+    "Rainy days make me sad",
+    "I don't like it when it rains"
+   ],
+   "topic": "weather",
+   "entity": "rain"
+  },
+  {
+   "id": "ans.like_school",
+   "kind": "answer",
+   "examples": [
+    "I like school",
+    "I enjoy studying",
+    "My classes are interesting",
+    "I love learning new things",
+    "I enjoyed school",
+    "School was fun",
+    "I liked my teachers"
+   ],
+   "topic": "education"
+  },
+  {
+   "id": "ans.dislike_school",
+   "kind": "answer",
+   "examples": [
+    "I don't like school",
+    "Studying is boring",
+    "I have too much homework",
+    "School is stressful",
+    "I didn't like school",
+    "School was boring",
+    "I hated exams"
+   ],
+   "topic": "education",
+   "entity": "homework"
+  },
+  {
+   "id": "ans.exam_stress",
+   "kind": "answer",
+   "examples": [
+    "My job makes me nervous",
+    "I have exams next week",
+    "I have a big test soon",
+    "I'm preparing for IELTS"
+   ],
+   "entity": "exam"
+  },
+  {
+   "id": "ans.english_for_work",
+   "kind": "answer",
+   "examples": [
+    "I need English for my job",
+    "My company uses English",
+    "I want a better job with English",
+    "English is important for my career",
+    "For my career"
+   ],
+   "entity": "english"
+  },
+  {
+   "id": "ans.english_for_travel",
+   "kind": "answer",
+   "examples": [
+    "I want to travel and speak English",
+    "English helps me when I travel",
+    "I want to talk with people from other countries"
+   ],
+   "entity": "english"
+  },
+  {
+   "id": "ans.english_for_study",
+   "kind": "answer",
+   "examples": [
+    "I want to study abroad",
+    "I need English for university",
+    "I want to get a scholarship"
+   ],
+   "entity": "english"
+  },
+  {
+   "id": "ans.goal_english",
+   "kind": "answer",
+   "examples": [
+    "I want to improve my English",
+    "My goal is to speak English fluently",
+    "I want to pass my English exam"
+   ],
+   "topic": "personal_development",
+   "entity": "english"
+  },
+  {
+   "id": "ans.goal_fitness",
+   "kind": "answer",
+   "examples": [
+    "I want to get fit",
+    "I want to lose weight",
+    "I want to be healthier",
+    "I want to exercise more"
+   ],
+   "topic": "personal_development",
+   "entity": "working_out"
+  },
+  {
+   "id": "ans.goal_save",
+   "kind": "answer",
+   "examples": [
+    "I want to save money",
+    "I want to buy a house",
+    "I want to spend less"
+   ],
+   "topic": "personal_development"
+  },
+  {
+   "id": "ans.goal_new_job",
+   "kind": "answer",
+   "examples": [
+    "I want to find a better job",
+    "I want a promotion",
+    "I want to change my career"
+   ],
+   "topic": "personal_development"
+  },
+  {
+   "id": "ans.goal_read_more",
+   "kind": "answer",
+   "examples": [
+    "I want to read more books",
+    "I want to read one book a month",
+    "I want to read every day"
+   ],
+   "topic": "personal_development",
+   "entity": "reading"
+  },
+  {
+   "id": "ans.save_money",
+   "kind": "answer",
+   "examples": [
+    "I try to save money",
+    "I put money aside every month",
+    "I'm careful with money",
+    "I don't spend much",
+    "I save some money every month"
+   ],
+   "topic": "money"
+  },
+  {
+   "id": "ans.spend_money",
+   "kind": "answer",
+   "examples": [
+    "I spend too much money",
+    "I can't save money",
+    "I love buying things",
+    "My money disappears quickly",
+    "I spend a lot"
+   ],
+   "topic": "money"
+  },
+  {
+   "id": "ans.pay_cash",
+   "kind": "answer",
+   "examples": [
+    "I usually pay in cash",
+    "Cash, always",
+    "I prefer cash"
+   ],
+   "topic": "money"
+  },
+  {
+   "id": "ans.pay_card",
+   "kind": "answer",
+   "examples": [
+    "I pay by card",
+    "I use my phone to pay",
+    "I use mobile banking",
+    "Card, it's easier"
+   ],
+   "topic": "money"
+  },
+  {
+   "id": "ans.online_shopping",
+   "kind": "answer",
+   "examples": [
+    "I buy everything online",
+    "I shop online",
+    "I order things on my phone",
+    "Online shopping is easier",
+    "I buy things on Shopee",
+    "I order everything online"
+   ],
+   "topic": "shopping"
+  },
+  {
+   "id": "ans.dislike_shopping",
+   "kind": "answer",
+   "examples": [
+    "I hate shopping",
+    "Shopping is boring",
+    "I only buy what I need",
+    "I don't like crowded shops"
+   ],
+   "topic": "shopping"
+  },
+  {
+   "id": "ans.phone_addicted",
+   "kind": "answer",
+   "examples": [
+    "I use my phone all day",
+    "I'm addicted to my phone",
+    "I can't live without my phone",
+    "I check my phone all the time",
+    "I'm always on my phone"
+   ],
+   "topic": "technology",
+   "entity": "phone"
+  },
+  {
+   "id": "ans.tech_lover",
+   "kind": "answer",
+   "examples": [
+    "I love new technology",
+    "I always buy the latest gadgets",
+    "I'm interested in AI",
+    "I like learning about computers"
+   ],
+   "topic": "technology"
+  },
+  {
+   "id": "ans.tech_basic",
+   "kind": "answer",
+   "examples": [
+    "I'm not good with technology",
+    "I only use my phone for calls",
+    "Technology is confusing for me"
+   ],
+   "topic": "technology"
+  },
+  {
+   "id": "ans.cinema_fan",
+   "kind": "answer",
+   "examples": [
+    "I go to the cinema every week",
+    "I love the big screen",
+    "I watch every new movie"
+   ],
+   "topic": "entertainment",
+   "entity": "cinema_venue"
+  },
+  {
+   "id": "ans.series_binge",
+   "kind": "answer",
+   "examples": [
+    "I watch series all night",
+    "I binge-watch shows",
+    "I just finished a great series"
+   ],
+   "topic": "entertainment",
+   "entity": "tv_shows"
+  },
+  {
+   "id": "ans.interview_nervous",
+   "kind": "answer",
+   "examples": [
+    "I get very nervous in interviews",
+    "Interviews scare me",
+    "I'm afraid of saying something wrong"
+   ],
+   "topic": "job_interviews",
+   "entity": "nervous"
+  },
+  {
+   "id": "ans.interview_prepared",
+   "kind": "answer",
+   "examples": [
+    "I prepare a lot",
+    "I research the company first",
+    "I practice my answers"
+   ],
+   "topic": "job_interviews"
+  },
+  {
+   "id": "ans.strength_teamwork",
+   "kind": "answer",
+   "examples": [
+    "I'm a good team player",
+    "I work well with others",
+    "I'm good at teamwork"
+   ],
+   "topic": "job_interviews"
+  },
+  {
+   "id": "ans.strength_hardworking",
+   "kind": "answer",
+   "examples": [
+    "I'm hard-working",
+    "I never give up",
+    "I'm very responsible",
+    "I always finish my work on time"
+   ],
+   "topic": "job_interviews"
+  },
+  {
+   "id": "ans.business_meetings",
+   "kind": "answer",
+   "examples": [
+    "I have a lot of meetings",
+    "I talk to clients every day",
+    "I give presentations"
+   ],
+   "topic": "business",
+   "entity": "meeting"
+  }
+ ]
+}

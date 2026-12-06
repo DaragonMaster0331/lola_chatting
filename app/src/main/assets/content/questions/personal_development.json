@@ -1,0 +1,343 @@
+{
+ "topic": "personal_development",
+ "scenarios": [
+  {
+   "id": "personal_development.goals",
+   "title": "Goals",
+   "lv": "A2-C2",
+   "entry": [
+    "personal_development.goal_year",
+    "personal_development.future_self",
+    "personal_development.discipline_c"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "personal_development.skills",
+   "title": "Skills",
+   "lv": "A1-C2",
+   "entry": [
+    "personal_development.good_at",
+    "personal_development.improve",
+    "personal_development.mistake"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "personal_development.habits",
+   "title": "Habits and motivation",
+   "lv": "A2-C2",
+   "entry": [
+    "personal_development.habit_good",
+    "personal_development.habit_new",
+    "personal_development.motivation",
+    "personal_development.role_model",
+    "personal_development.comfort_zone"
+   ],
+   "w": 1.0
+  }
+ ],
+ "questions": [
+  {
+   "id": "personal_development.goal_year",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "What is one goal you have for this year?",
+    "What do you want to achieve this year?"
+   ],
+   "s": [
+    "I want to improve my English.",
+    "I want to get fit.",
+    "I want to save money."
+   ],
+   "b": [
+    "My goal this year is to help one million people speak English!"
+   ],
+   "n": {
+    "any": [
+     "personal_development.goal_how"
+    ],
+    "int:ans.goal_english": [
+     "personal_development.goal_how"
+    ],
+    "int:ans.goal_fitness": [
+     "personal_development.goal_how"
+    ],
+    "int:ans.goal_save": [
+     "personal_development.goal_how"
+    ],
+    "int:ans.goal_new_job": [
+     "personal_development.goal_how"
+    ],
+    "int:ans.goal_read_more": [
+     "personal_development.goal_how"
+    ]
+   },
+   "slot": "goal",
+   "kw": [
+    "goal"
+   ]
+  },
+  {
+   "id": "personal_development.goal_how",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "How are you going to do that?",
+    "What's your plan?"
+   ],
+   "s": [
+    "I practice every day.",
+    "I made a schedule."
+   ],
+   "tense": "future"
+  },
+  {
+   "id": "personal_development.good_at",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What are you good at?",
+    "What is something you do well?"
+   ],
+   "s": [
+    "I'm good at cooking.",
+    "I can draw well.",
+    "I'm good with people."
+   ],
+   "n": {
+    "any": [
+     "personal_development.good_at_learn"
+    ]
+   },
+   "kw": [
+    "good",
+    "at",
+    "skill"
+   ]
+  },
+  {
+   "id": "personal_development.good_at_learn",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "How did you learn that?",
+    "Who taught you?"
+   ],
+   "s": [
+    "I practiced a lot.",
+    "My grandmother taught me."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "personal_development.improve",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What would you like to improve about yourself?",
+    "What skill do you want to get better at?"
+   ],
+   "s": [
+    "My English.",
+    "My cooking.",
+    "My confidence."
+   ],
+   "n": {
+    "any": [
+     "personal_development.improve_why"
+    ]
+   },
+   "kw": [
+    "improve"
+   ]
+  },
+  {
+   "id": "personal_development.improve_why",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Why is that important to you?",
+    "What is stopping you right now?"
+   ],
+   "s": [
+    "It will help my career.",
+    "I don't have time."
+   ]
+  },
+  {
+   "id": "personal_development.habit_good",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "What's a good habit you have?",
+    "What do you do every day that is good for you?"
+   ],
+   "s": [
+    "I read before bed.",
+    "I drink a lot of water.",
+    "I go for a walk."
+   ],
+   "kw": [
+    "habit"
+   ]
+  },
+  {
+   "id": "personal_development.habit_new",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Have you ever tried to build a new habit? How did it go?",
+    "What's the hardest habit you've ever tried to change?"
+   ],
+   "s": [
+    "I tried to wake up early. It was hard.",
+    "Stopping sugar was the hardest."
+   ],
+   "n": {
+    "any": [
+     "personal_development.habit_tip"
+    ]
+   },
+   "kw": [
+    "habit"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "personal_development.habit_tip",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What helps you stick to a habit?",
+    "Do you use any apps or tricks?"
+   ],
+   "s": [
+    "I start very small.",
+    "I use a habit tracker."
+   ]
+  },
+  {
+   "id": "personal_development.mistake",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What's an important lesson you learned from a mistake?",
+    "Can you tell me about a mistake that taught you something?"
+   ],
+   "s": [
+    "I learned to plan better.",
+    "I learned to ask for help."
+   ],
+   "kw": [
+    "mistake",
+    "lesson"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "personal_development.motivation",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What motivates you?",
+    "What keeps you going when things are difficult?"
+   ],
+   "s": [
+    "My family.",
+    "My dreams.",
+    "Seeing my progress."
+   ],
+   "kw": [
+    "motivation"
+   ]
+  },
+  {
+   "id": "personal_development.role_model",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "Who do you admire?",
+    "Who is your role model?"
+   ],
+   "s": [
+    "My mother.",
+    "A famous scientist.",
+    "My teacher."
+   ],
+   "n": {
+    "any": [
+     "personal_development.role_model_why"
+    ]
+   },
+   "kw": [
+    "admire"
+   ]
+  },
+  {
+   "id": "personal_development.role_model_why",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Why do you admire that person?",
+    "What have you learned from them?"
+   ],
+   "s": [
+    "She never gives up.",
+    "He is very kind to everyone."
+   ]
+  },
+  {
+   "id": "personal_development.comfort_zone",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "When was the last time you stepped out of your comfort zone?",
+    "What would you do if you knew you could not fail?"
+   ],
+   "s": [
+    "When I gave a presentation.",
+    "I'd start my own business."
+   ],
+   "kw": [
+    "comfort",
+    "zone"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "personal_development.future_self",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Where do you see yourself in five years?",
+    "What would you like your life to look like in ten years?"
+   ],
+   "s": [
+    "I want to live abroad.",
+    "I'd like to have my own company."
+   ],
+   "kw": [
+    "future"
+   ],
+   "tense": "future"
+  },
+  {
+   "id": "personal_development.discipline_c",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "Do you think success depends more on talent or on discipline?",
+    "How do you define success for yourself?"
+   ],
+   "s": [
+    "Discipline, definitely.",
+    "Being happy with what I do."
+   ],
+   "kw": [
+    "success"
+   ]
+  }
+ ]
+}

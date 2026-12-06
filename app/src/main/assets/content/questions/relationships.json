@@ -1,0 +1,307 @@
+{
+ "topic": "relationships",
+ "scenarios": [
+  {
+   "id": "relationships.love",
+   "title": "Love and dating",
+   "lv": "A1-C2",
+   "entry": [
+    "relationships.perfect_date",
+    "relationships.meet_partner",
+    "relationships.love_c"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "relationships.together",
+   "title": "Being a couple",
+   "lv": "A2-C2",
+   "entry": [
+    "relationships.important",
+    "relationships.argue",
+    "relationships.long_distance",
+    "relationships.social_media_rel"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "relationships.weddings",
+   "title": "Weddings and marriage",
+   "lv": "A1-C2",
+   "entry": [
+    "relationships.wedding",
+    "relationships.marriage_age",
+    "relationships.neighbors"
+   ],
+   "w": 1.0
+  }
+ ],
+ "questions": [
+  {
+   "id": "relationships.important",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "What is the most important thing in a relationship?",
+    "What makes a relationship work?"
+   ],
+   "s": [
+    "Trust.",
+    "Honesty.",
+    "Good communication."
+   ],
+   "b": [
+    "For me, it's kindness and good communication."
+   ],
+   "n": {
+    "any": [
+     "relationships.important_why"
+    ]
+   },
+   "kw": [
+    "relationship"
+   ]
+  },
+  {
+   "id": "relationships.important_why",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Why do you think so?",
+    "Can you give me an example?"
+   ],
+   "s": [
+    "Without trust, there's nothing.",
+    "My parents always talk about everything."
+   ]
+  },
+  {
+   "id": "relationships.perfect_date",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What is your idea of a perfect date?",
+    "Where would you go on a perfect date?"
+   ],
+   "s": [
+    "A nice dinner.",
+    "A walk on the beach.",
+    "A movie and ice cream."
+   ],
+   "b": [
+    "My perfect date is a picnic in the park."
+   ],
+   "n": {
+    "any": [
+     "relationships.date_who_pays"
+    ]
+   },
+   "kw": [
+    "date"
+   ]
+  },
+  {
+   "id": "relationships.date_who_pays",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Who do you think should pay on a first date?",
+    "What's a good first-date activity?"
+   ],
+   "s": [
+    "We should split the bill.",
+    "Coffee is perfect for a first date."
+   ]
+  },
+  {
+   "id": "relationships.meet_partner",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "Where do people usually meet their partners these days?",
+    "How did your parents meet?"
+   ],
+   "s": [
+    "Online.",
+    "At work.",
+    "At university."
+   ],
+   "n": {
+    "any": [
+     "relationships.online_dating"
+    ]
+   },
+   "kw": [
+    "meet",
+    "partner"
+   ]
+  },
+  {
+   "id": "relationships.online_dating",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What do you think about dating apps?",
+    "Do you think online dating is a good way to find love?"
+   ],
+   "s": [
+    "They're useful but superficial.",
+    "Yes, many couples meet online."
+   ],
+   "kw": [
+    "dating",
+    "app"
+   ]
+  },
+  {
+   "id": "relationships.wedding",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Have you ever been to a wedding?",
+    "Do you like weddings?"
+   ],
+   "s": [
+    "Yes, my cousin's wedding.",
+    "Yes, they're fun!"
+   ],
+   "n": {
+    "yes": [
+     "relationships.wedding_like"
+    ]
+   },
+   "kw": [
+    "wedding"
+   ]
+  },
+  {
+   "id": "relationships.wedding_like",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What was it like?",
+    "What do people usually do at weddings in your country?"
+   ],
+   "s": [
+    "There was a lot of dancing.",
+    "We eat a big meal."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "relationships.marriage_age",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What do you think is a good age to get married?",
+    "Do you think marriage is still important today?"
+   ],
+   "s": [
+    "Around thirty.",
+    "It depends on the person."
+   ],
+   "kw": [
+    "marriage"
+   ]
+  },
+  {
+   "id": "relationships.long_distance",
+   "lv": "B1-C2",
+   "type": "yes_no",
+   "t": [
+    "Could you be in a long-distance relationship?",
+    "Have you ever had a long-distance relationship?"
+   ],
+   "s": [
+    "Maybe for a short time.",
+    "No, it would be too hard."
+   ],
+   "n": {
+    "any": [
+     "relationships.long_distance_tips"
+    ]
+   },
+   "kw": [
+    "long-distance"
+   ]
+  },
+  {
+   "id": "relationships.long_distance_tips",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "What do you think makes long-distance relationships work?",
+    "What would be the biggest challenge?"
+   ],
+   "s": [
+    "Regular video calls.",
+    "Trust and patience."
+   ]
+  },
+  {
+   "id": "relationships.argue",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "How do you usually deal with disagreements with people you love?",
+    "What's the best way to solve an argument?"
+   ],
+   "s": [
+    "I try to stay calm and listen.",
+    "Take a break and talk later."
+   ],
+   "kw": [
+    "argue"
+   ]
+  },
+  {
+   "id": "relationships.social_media_rel",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "How has social media changed romantic relationships?",
+    "Should couples share their passwords with each other?"
+   ],
+   "s": [
+    "It creates more jealousy.",
+    "No, everyone needs privacy."
+   ],
+   "kw": [
+    "social",
+    "media"
+   ]
+  },
+  {
+   "id": "relationships.love_c",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "Do you believe in love at first sight, or does love grow over time?",
+    "To what extent do you think opposites really attract?"
+   ],
+   "s": [
+    "I think love grows over time.",
+    "Shared values matter more than similar hobbies."
+   ],
+   "kw": [
+    "love"
+   ]
+  },
+  {
+   "id": "relationships.neighbors",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Do you know your neighbors?",
+    "Are your neighbors friendly?"
+   ],
+   "s": [
+    "Yes, they're very nice.",
+    "Not really."
+   ],
+   "kw": [
+    "neighbor"
+   ]
+  }
+ ]
+}

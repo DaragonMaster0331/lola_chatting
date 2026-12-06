@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LolaSpeak</string>
+
+    <!-- Navigation -->
+    <string name="nav_chat">Chat</string>
+    <string name="nav_vocabulary">Words</string>
+    <string name="nav_grammar">Grammar</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">Practice English with Lola</string>
+    <string name="welcome_body">A friendly conversation partner that works completely offline. Chat about everyday topics, get gentle corrections and build your vocabulary.</string>
+    <string name="welcome_name_hint">Your first name (optional)</string>
+    <string name="welcome_start">Get started</string>
+    <string name="welcome_offline">100% offline · no account · your data stays on this phone</string>
+
+    <!-- Level -->
+    <string name="level_title">What is your English level?</string>
+    <string name="level_body">You can change it any time in Settings.</string>
+    <string name="level_continue">Continue</string>
+
+    <!-- Topics -->
+    <string name="topics_title">What do you want to talk about?</string>
+    <string name="topics_body">Pick one or more topics, or choose Free conversation.</string>
+    <string name="topics_start">Start conversation</string>
+    <string name="topics_continue_last">Continue last conversation</string>
+    <string name="topics_review_due">%1$d words to review today</string>
+
+    <!-- Conversation -->
+    <string name="chat_hint">Type your answer…</string>
+    <string name="chat_send">Send</string>
+    <string name="chat_mic">Speak</string>
+    <string name="chat_listening">Listening…</string>
+    <string name="chat_end">End</string>
+    <string name="chat_new">New conversation</string>
+    <string name="chat_loading">Lola is getting ready…</string>
+    <string name="chat_ended">Conversation finished</string>
+    <string name="chat_summary">%1$d answers · %2$d corrections · %3$d new words</string>
+    <string name="chat_correction_title">Better: %1$s</string>
+    <string name="chat_correction_natural">More natural: %1$s</string>
+    <string name="chat_speak">Listen</string>
+    <string name="chat_mic_denied">Microphone permission is needed for speaking practice.</string>
+    <string name="chat_speech_unavailable">Speech recognition is not available on this device.</string>
+    <string name="chat_word_added">"%1$s" added to your words</string>
+    <string name="chat_semantic_off">Basic understanding mode (language model not loaded)</string>
+
+    <!-- Grammar -->
+    <string name="grammar_title">Grammar</string>
+    <string name="grammar_my_mistakes">Your most frequent mistakes</string>
+    <string name="grammar_all_rules">All rules</string>
+    <string name="grammar_count">%1$d×</string>
+    <string name="grammar_empty">No mistakes recorded yet. Keep chatting!</string>
+
+    <!-- Vocabulary -->
+    <string name="vocab_title">My words</string>
+    <string name="vocab_review">Review (%1$d)</string>
+    <string name="vocab_empty">Words you meet in conversations will appear here.</string>
+    <string name="vocab_show">Show meaning</string>
+    <string name="vocab_again">Again</string>
+    <string name="vocab_hard">Hard</string>
+    <string name="vocab_good">Good</string>
+    <string name="vocab_easy">Easy</string>
+    <string name="vocab_done">All done for today! 🎉</string>
+    <string name="vocab_filter_all">All</string>
+    <string name="vocab_filter_learning">Learning</string>
+    <string name="vocab_filter_mastered">Mastered</string>
+
+    <!-- Progress -->
+    <string name="progress_title">Progress</string>
+    <string name="progress_streak">Day streak</string>
+    <string name="progress_conversations">Conversations</string>
+    <string name="progress_messages">Messages</string>
+    <string name="progress_words">Words learned</string>
+    <string name="progress_accuracy">Accuracy</string>
+    <string name="progress_minutes">Minutes</string>
+    <string name="progress_topics">Topics</string>
+    <string name="progress_chart">Messages · last 14 days</string>
+    <string name="progress_level">Current level: %1$s</string>
+
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="history_empty">Your past conversations will appear here.</string>
+    <string name="history_item_meta">%1$s · %2$d messages</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_level">English level</string>
+    <string name="settings_corrections">Corrections</string>
+    <string name="settings_complexity">Response style</string>
+    <string name="settings_difficulty">Conversation difficulty</string>
+    <string name="settings_length">Session length (answers)</string>
+    <string name="settings_minor">Show minor corrections (capitals, punctuation)</string>
+    <string name="settings_ai_grammar">AI grammar check (on-device model)</string>
+    <string name="settings_tts">Read Lola\'s messages aloud</string>
+    <string name="settings_speech_rate">Speech rate</string>
+    <string name="settings_name">Your name</string>
+    <string name="settings_reset">Reset all progress</string>
+    <string name="settings_reset_confirm">Delete all conversations, words and progress? This cannot be undone.</string>
+    <string name="settings_about">LolaSpeak %1$s · offline English tutor\nModel: all-MiniLM-L6-v2 (int8, on-device)</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+
+    <string-array name="correction_options">
+        <item>Off</item>
+        <item>Low</item>
+        <item>Medium</item>
+        <item>Always</item>
+    </string-array>
+    <string-array name="complexity_options">
+        <item>Simple</item>
+        <item>Balanced</item>
+        <item>Rich</item>
+    </string-array>
+    <string-array name="difficulty_options">
+        <item>Easy</item>
+        <item>Normal</item>
+        <item>Challenging</item>
+    </string-array>
+</resources>

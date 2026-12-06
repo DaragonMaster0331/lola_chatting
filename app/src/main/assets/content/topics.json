@@ -1,0 +1,2041 @@
+{
+ "topics": [
+  {
+   "id": "daily_life",
+   "name": "Daily Life",
+   "icon": "ic_topic_daily",
+   "description": "Talking about daily routines, home life, chores and how you spend your day.",
+   "keywords": [
+    "routine",
+    "morning",
+    "evening",
+    "breakfast",
+    "lunch",
+    "dinner",
+    "home",
+    "chores",
+    "wake up",
+    "sleep",
+    "commute",
+    "day",
+    "weekend",
+    "cook",
+    "clean"
+   ],
+   "subtopics": [
+    {
+     "id": "routine",
+     "name": "Daily routine",
+     "keywords": [
+      "wake up",
+      "morning",
+      "routine",
+      "breakfast"
+     ]
+    },
+    {
+     "id": "home",
+     "name": "Home and chores",
+     "keywords": [
+      "clean",
+      "laundry",
+      "dishes",
+      "home"
+     ]
+    },
+    {
+     "id": "evenings",
+     "name": "Evenings",
+     "keywords": [
+      "evening",
+      "dinner",
+      "relax",
+      "tv"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "waking up early",
+     "lv": "A1-B1"
+    },
+    {
+     "t": "cooking at home",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "having a daily routine",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "the work-life balance of people today",
+     "lv": "B2-C2"
+    },
+    {
+     "t": "spending time at home",
+     "lv": "A2-B2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "mornings",
+     "b": "evenings",
+     "lv": "A1-C2"
+    },
+    {
+     "a": "cooking at home",
+     "b": "eating out",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "a busy day",
+     "b": "a quiet day",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "tea",
+     "b": "coffee",
+     "lv": "A1-B2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I'm a morning person. I love a quiet cup of coffee before the day starts.",
+     "lv": "A2-C2",
+     "why": "the morning is the calmest part of the day"
+    },
+    {
+     "t": "I think small routines make a big difference.",
+     "lv": "B1-C2",
+     "why": "they save energy for the important decisions"
+    },
+    {
+     "t": "I really like quiet evenings at home.",
+     "lv": "A1-B1",
+     "why": "it's nice to relax after a long day"
+    }
+   ],
+   "grammar": [
+    "simple_past",
+    "preposition_time"
+   ]
+  },
+  {
+   "id": "family",
+   "name": "Family",
+   "icon": "ic_topic_family",
+   "description": "Talking about family members, family traditions and life at home with relatives.",
+   "keywords": [
+    "family",
+    "mother",
+    "father",
+    "mom",
+    "dad",
+    "brother",
+    "sister",
+    "parents",
+    "kids",
+    "children",
+    "grandparents",
+    "cousin",
+    "relatives",
+    "son",
+    "daughter",
+    "aunt",
+    "uncle"
+   ],
+   "subtopics": [
+    {
+     "id": "members",
+     "name": "Family members",
+     "keywords": [
+      "brother",
+      "sister",
+      "parents"
+     ]
+    },
+    {
+     "id": "traditions",
+     "name": "Family traditions",
+     "keywords": [
+      "holiday",
+      "tradition",
+      "celebrate"
+     ]
+    },
+    {
+     "id": "childhood",
+     "name": "Childhood",
+     "keywords": [
+      "child",
+      "grow up",
+      "kid"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "big families",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "family traditions",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "living with your parents as an adult",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "the role of grandparents in raising children",
+     "lv": "B2-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "a big family",
+     "b": "a small family",
+     "lv": "A1-C2"
+    },
+    {
+     "a": "living near family",
+     "b": "living far away",
+     "lv": "B1-C2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I think family dinners are really special.",
+     "lv": "A2-C2",
+     "why": "it's one of the few times everyone puts their phones down"
+    },
+    {
+     "t": "Family traditions are lovely, even the silly ones.",
+     "lv": "B1-C2",
+     "why": "they connect different generations"
+    }
+   ],
+   "grammar": [
+    "sv_agreement",
+    "be_agreement"
+   ]
+  },
+  {
+   "id": "friends",
+   "name": "Friends",
+   "icon": "ic_topic_friends",
+   "description": "Talking about friends, friendship, meeting people and spending time together.",
+   "keywords": [
+    "friend",
+    "friends",
+    "best friend",
+    "friendship",
+    "hang out",
+    "meet",
+    "party",
+    "together",
+    "classmate",
+    "buddy"
+   ],
+   "subtopics": [
+    {
+     "id": "best",
+     "name": "Best friends",
+     "keywords": [
+      "best friend"
+     ]
+    },
+    {
+     "id": "activities",
+     "name": "Things to do with friends",
+     "keywords": [
+      "hang out",
+      "party",
+      "movie"
+     ]
+    },
+    {
+     "id": "making",
+     "name": "Making new friends",
+     "keywords": [
+      "meet",
+      "new people"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "having a few close friends",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "making friends as an adult",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "online friendships",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "what makes a friendship last",
+     "lv": "B2-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "a few close friends",
+     "b": "many friends",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "going out with friends",
+     "b": "staying in with friends",
+     "lv": "A2-C2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I believe a good friend is someone who listens.",
+     "lv": "A2-C2",
+     "why": "listening shows that you really care"
+    },
+    {
+     "t": "I think it gets harder to make friends as we get older.",
+     "lv": "B1-C2",
+     "why": "we have less free time and fewer chances to meet new people"
+    }
+   ],
+   "grammar": [
+    "simple_past"
+   ]
+  },
+  {
+   "id": "work",
+   "name": "Work",
+   "icon": "ic_topic_work",
+   "description": "Talking about jobs, workplaces, colleagues, tasks and working life.",
+   "keywords": [
+    "work",
+    "job",
+    "office",
+    "boss",
+    "colleague",
+    "coworker",
+    "meeting",
+    "company",
+    "salary",
+    "career",
+    "project",
+    "deadline",
+    "remote",
+    "employee",
+    "manager"
+   ],
+   "subtopics": [
+    {
+     "id": "job",
+     "name": "Your job",
+     "keywords": [
+      "job",
+      "work",
+      "office"
+     ]
+    },
+    {
+     "id": "workplace",
+     "name": "Workplace",
+     "keywords": [
+      "office",
+      "colleague",
+      "boss"
+     ]
+    },
+    {
+     "id": "remote",
+     "name": "Remote work",
+     "keywords": [
+      "remote",
+      "home office",
+      "online"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "working from home",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "having a good boss",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "a four-day work week",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "the impact of AI on jobs",
+     "lv": "B2-C2"
+    },
+    {
+     "t": "job security versus doing what you love",
+     "lv": "C1-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "working from home",
+     "b": "working in an office",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "a high salary",
+     "b": "a job you love",
+     "lv": "B1-C2"
+    },
+    {
+     "a": "working alone",
+     "b": "working in a team",
+     "lv": "A2-C2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I think working from home is great, but I'd miss chatting with colleagues.",
+     "lv": "B1-C2",
+     "why": "small conversations at work build relationships"
+    },
+    {
+     "t": "I believe a good team is more important than a fancy office.",
+     "lv": "B1-C2",
+     "why": "people make the job enjoyable"
+    },
+    {
+     "t": "I like jobs where you learn new things.",
+     "lv": "A2-B1",
+     "why": "learning keeps work interesting"
+    }
+   ],
+   "grammar": [
+    "sv_agreement",
+    "missing_article"
+   ]
+  },
+  {
+   "id": "business",
+   "name": "Business",
+   "icon": "ic_topic_business",
+   "description": "Talking about companies, starting a business, marketing, customers and the economy.",
+   "keywords": [
+    "business",
+    "company",
+    "startup",
+    "customer",
+    "client",
+    "market",
+    "marketing",
+    "product",
+    "service",
+    "profit",
+    "sales",
+    "entrepreneur",
+    "brand",
+    "meeting",
+    "negotiate"
+   ],
+   "subtopics": [
+    {
+     "id": "startups",
+     "name": "Starting a business",
+     "keywords": [
+      "startup",
+      "entrepreneur"
+     ]
+    },
+    {
+     "id": "marketing",
+     "name": "Marketing",
+     "keywords": [
+      "brand",
+      "advertising",
+      "social media"
+     ]
+    },
+    {
+     "id": "customers",
+     "name": "Customers",
+     "keywords": [
+      "customer",
+      "service",
+      "client"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "starting your own business",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "online shopping and small shops",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "advertising on social media",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "corporate social responsibility",
+     "lv": "C1-C2"
+    },
+    {
+     "t": "working for a big company",
+     "lv": "A2-B2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "a big company",
+     "b": "a small startup",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "being your own boss",
+     "b": "having a stable job",
+     "lv": "B1-C2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I admire people who start their own business. It takes a lot of courage.",
+     "lv": "B1-C2",
+     "why": "you have to accept a lot of risk"
+    },
+    {
+     "t": "I think good customer service is the best advertising.",
+     "lv": "B1-C2",
+     "why": "happy customers tell their friends"
+    }
+   ],
+   "grammar": [
+    "infinitive_after_verb"
+   ]
+  },
+  {
+   "id": "shopping",
+   "name": "Shopping",
+   "icon": "ic_topic_shopping",
+   "description": "Talking about shopping, clothes, stores, online shopping, prices and buying things.",
+   "keywords": [
+    "shopping",
+    "shop",
+    "store",
+    "mall",
+    "buy",
+    "bought",
+    "price",
+    "cheap",
+    "expensive",
+    "sale",
+    "discount",
+    "online shopping",
+    "clothes",
+    "market",
+    "pay"
+   ],
+   "subtopics": [
+    {
+     "id": "clothes",
+     "name": "Clothes shopping",
+     "keywords": [
+      "clothes",
+      "shoes",
+      "dress"
+     ]
+    },
+    {
+     "id": "online",
+     "name": "Online shopping",
+     "keywords": [
+      "online",
+      "delivery",
+      "website"
+     ]
+    },
+    {
+     "id": "groceries",
+     "name": "Groceries",
+     "keywords": [
+      "supermarket",
+      "food",
+      "market"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "online shopping",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "buying expensive brands",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "second-hand clothes",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "shopping as a hobby",
+     "lv": "A2-B2"
+    },
+    {
+     "t": "consumerism and its effect on the environment",
+     "lv": "C1-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "shopping online",
+     "b": "shopping in stores",
+     "lv": "A1-C2"
+    },
+    {
+     "a": "shopping alone",
+     "b": "shopping with friends",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "saving money",
+     "b": "buying what you want",
+     "lv": "B1-C2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I love small local shops. They feel more personal.",
+     "lv": "A2-C2",
+     "why": "you can talk to the owners and get good advice"
+    },
+    {
+     "t": "I think online shopping is convenient, but it's easy to spend too much.",
+     "lv": "B1-C2",
+     "why": "you can buy things with one click"
+    }
+   ],
+   "grammar": [
+    "simple_past",
+    "go_activity"
+   ]
+  },
+  {
+   "id": "restaurants",
+   "name": "Restaurants",
+   "icon": "ic_topic_restaurant",
+   "description": "Talking about restaurants, food, ordering meals, cafes and eating out.",
+   "keywords": [
+    "restaurant",
+    "food",
+    "menu",
+    "order",
+    "waiter",
+    "dinner",
+    "lunch",
+    "cafe",
+    "eat",
+    "meal",
+    "delicious",
+    "dish",
+    "dessert",
+    "pizza",
+    "tip",
+    "cook"
+   ],
+   "subtopics": [
+    {
+     "id": "eating_out",
+     "name": "Eating out",
+     "keywords": [
+      "restaurant",
+      "order",
+      "menu"
+     ]
+    },
+    {
+     "id": "favorite_food",
+     "name": "Favorite food",
+     "keywords": [
+      "pizza",
+      "sushi",
+      "dish"
+     ]
+    },
+    {
+     "id": "cafes",
+     "name": "Cafes",
+     "keywords": [
+      "coffee",
+      "cafe",
+      "dessert"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "trying new food",
+     "lv": "A1-C2"
+    },
+    {
+     "t": "fast food",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "tipping in restaurants",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "eating out versus cooking at home",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "food culture in different countries",
+     "lv": "B2-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "pizza",
+     "b": "pasta",
+     "lv": "A1-B2"
+    },
+    {
+     "a": "sweet food",
+     "b": "spicy food",
+     "lv": "A1-C2"
+    },
+    {
+     "a": "fancy restaurants",
+     "b": "street food",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "eating out",
+     "b": "cooking at home",
+     "lv": "A2-C2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I think street food is often more delicious than fancy restaurants.",
+     "lv": "B1-C2",
+     "why": "it's simple, fresh and full of local flavor"
+    },
+    {
+     "t": "I love trying new dishes when I travel.",
+     "lv": "A2-C2",
+     "why": "food tells you a lot about a culture"
+    },
+    {
+     "t": "Pizza is one of my favorite foods.",
+     "lv": "A1-A2",
+     "why": "it's simple and delicious"
+    }
+   ],
+   "grammar": [
+    "article_a_an"
+   ]
+  },
+  {
+   "id": "travel",
+   "name": "Travel",
+   "icon": "ic_topic_travel",
+   "description": "Talking about travel, trips, vacations, countries, airports, hotels and sightseeing.",
+   "keywords": [
+    "travel",
+    "trip",
+    "vacation",
+    "holiday",
+    "country",
+    "city",
+    "airport",
+    "hotel",
+    "flight",
+    "beach",
+    "tourist",
+    "sightseeing",
+    "abroad",
+    "passport",
+    "visit",
+    "journey"
+   ],
+   "subtopics": [
+    {
+     "id": "destinations",
+     "name": "Destinations",
+     "keywords": [
+      "country",
+      "city",
+      "beach"
+     ]
+    },
+    {
+     "id": "past_trips",
+     "name": "Past trips",
+     "keywords": [
+      "trip",
+      "visited",
+      "vacation"
+     ]
+    },
+    {
+     "id": "planning",
+     "name": "Planning a trip",
+     "keywords": [
+      "plan",
+      "book",
+      "hotel",
+      "flight"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "traveling alone",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "traveling to a new country",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "long flights",
+     "lv": "A2-B2"
+    },
+    {
+     "t": "tourism and its effect on local communities",
+     "lv": "B2-C2"
+    },
+    {
+     "t": "planning every detail of a trip",
+     "lv": "B1-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "the beach",
+     "b": "the mountains",
+     "lv": "A1-C2"
+    },
+    {
+     "a": "traveling alone",
+     "b": "traveling with friends",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "hotels",
+     "b": "camping",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "a planned trip",
+     "b": "a spontaneous trip",
+     "lv": "B1-C2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I think traveling makes people more open-minded.",
+     "lv": "B1-C2",
+     "why": "you meet people who see the world differently"
+    },
+    {
+     "t": "I love small towns more than big cities when I travel.",
+     "lv": "A2-C2",
+     "why": "they are quieter and you see real local life"
+    },
+    {
+     "t": "The beach is my favorite place for a vacation.",
+     "lv": "A1-A2",
+     "why": "I love the sun and the sea"
+    }
+   ],
+   "grammar": [
+    "simple_past",
+    "present_perfect_finished"
+   ]
+  },
+  {
+   "id": "technology",
+   "name": "Technology",
+   "icon": "ic_topic_tech",
+   "description": "Talking about phones, computers, apps, the internet, social media and new technology.",
+   "keywords": [
+    "technology",
+    "phone",
+    "smartphone",
+    "computer",
+    "laptop",
+    "app",
+    "internet",
+    "social media",
+    "online",
+    "video",
+    "game",
+    "ai",
+    "robot",
+    "gadget",
+    "screen",
+    "website"
+   ],
+   "subtopics": [
+    {
+     "id": "devices",
+     "name": "Devices",
+     "keywords": [
+      "phone",
+      "laptop",
+      "tablet"
+     ]
+    },
+    {
+     "id": "social_media",
+     "name": "Social media",
+     "keywords": [
+      "instagram",
+      "social media",
+      "post"
+     ]
+    },
+    {
+     "id": "future",
+     "name": "Future technology",
+     "keywords": [
+      "ai",
+      "robot",
+      "future"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "social media",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "using your phone before bed",
+     "lv": "A2-B2"
+    },
+    {
+     "t": "artificial intelligence",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "children using smartphones",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "privacy in the digital age",
+     "lv": "C1-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "phones",
+     "b": "laptops",
+     "lv": "A1-B2"
+    },
+    {
+     "a": "reading on paper",
+     "b": "reading on a screen",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "texting",
+     "b": "calling",
+     "lv": "A1-C2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I think technology is amazing, but it's good to take a break from screens sometimes.",
+     "lv": "B1-C2",
+     "why": "our eyes and brains need rest"
+    },
+    {
+     "t": "I love apps that help people learn.",
+     "lv": "A2-C2",
+     "why": "learning is easier when it fits into your day"
+    }
+   ],
+   "grammar": [
+    "modal_base"
+   ]
+  },
+  {
+   "id": "education",
+   "name": "Education",
+   "icon": "ic_topic_education",
+   "description": "Talking about school, university, studying, teachers, exams and learning.",
+   "keywords": [
+    "school",
+    "university",
+    "college",
+    "study",
+    "student",
+    "teacher",
+    "class",
+    "exam",
+    "test",
+    "homework",
+    "subject",
+    "learn",
+    "course",
+    "degree",
+    "lesson",
+    "grade"
+   ],
+   "subtopics": [
+    {
+     "id": "school",
+     "name": "School days",
+     "keywords": [
+      "school",
+      "teacher",
+      "class"
+     ]
+    },
+    {
+     "id": "studying",
+     "name": "Studying",
+     "keywords": [
+      "study",
+      "exam",
+      "homework"
+     ]
+    },
+    {
+     "id": "learning",
+     "name": "Learning new things",
+     "keywords": [
+      "learn",
+      "course",
+      "language"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "homework",
+     "lv": "A1-B2"
+    },
+    {
+     "t": "online classes",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "learning a second language",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "whether university is necessary for a good career",
+     "lv": "B2-C2"
+    },
+    {
+     "t": "school uniforms",
+     "lv": "B1-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "online classes",
+     "b": "classes in a classroom",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "studying alone",
+     "b": "studying in a group",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "math",
+     "b": "history",
+     "lv": "A1-B2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I think the best teachers make you curious.",
+     "lv": "B1-C2",
+     "why": "curiosity makes you keep learning on your own"
+    },
+    {
+     "t": "Learning a language takes time, but every small step counts.",
+     "lv": "A2-C2",
+     "why": "your brain keeps building connections"
+    }
+   ],
+   "grammar": [
+    "simple_past"
+   ]
+  },
+  {
+   "id": "health",
+   "name": "Health and Fitness",
+   "icon": "ic_topic_health",
+   "description": "Talking about health, exercise, sports, diet, sleep, the gym and feeling well.",
+   "keywords": [
+    "health",
+    "healthy",
+    "exercise",
+    "gym",
+    "fitness",
+    "diet",
+    "sleep",
+    "run",
+    "workout",
+    "doctor",
+    "sick",
+    "yoga",
+    "weight",
+    "vegetables",
+    "stress",
+    "walk"
+   ],
+   "subtopics": [
+    {
+     "id": "exercise",
+     "name": "Exercise",
+     "keywords": [
+      "gym",
+      "run",
+      "workout"
+     ]
+    },
+    {
+     "id": "diet",
+     "name": "Healthy eating",
+     "keywords": [
+      "diet",
+      "vegetables",
+      "healthy"
+     ]
+    },
+    {
+     "id": "wellbeing",
+     "name": "Sleep and stress",
+     "keywords": [
+      "sleep",
+      "stress",
+      "relax"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "going to the gym",
+     "lv": "A1-C2"
+    },
+    {
+     "t": "eating healthy food",
+     "lv": "A1-C2"
+    },
+    {
+     "t": "getting enough sleep",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "fitness apps and smartwatches",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "mental health at work",
+     "lv": "B2-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "running",
+     "b": "swimming",
+     "lv": "A1-B2"
+    },
+    {
+     "a": "exercising in the morning",
+     "b": "exercising in the evening",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "the gym",
+     "b": "exercising outside",
+     "lv": "A2-C2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I believe walking every day is one of the best habits.",
+     "lv": "A2-C2",
+     "why": "it's easy, free and good for your body and mind"
+    },
+    {
+     "t": "I think sleep is the most underrated part of being healthy.",
+     "lv": "B2-C2",
+     "why": "everything feels harder when you're tired"
+    }
+   ],
+   "grammar": [
+    "missing_be"
+   ]
+  },
+  {
+   "id": "entertainment",
+   "name": "Entertainment",
+   "icon": "ic_topic_entertainment",
+   "description": "Talking about movies, TV shows, music, concerts, books and fun things to do.",
+   "keywords": [
+    "movie",
+    "film",
+    "tv",
+    "show",
+    "series",
+    "music",
+    "song",
+    "concert",
+    "book",
+    "netflix",
+    "actor",
+    "singer",
+    "cinema",
+    "watch",
+    "listen",
+    "game",
+    "theater"
+   ],
+   "subtopics": [
+    {
+     "id": "movies",
+     "name": "Movies and TV",
+     "keywords": [
+      "movie",
+      "series",
+      "watch"
+     ]
+    },
+    {
+     "id": "music",
+     "name": "Music",
+     "keywords": [
+      "song",
+      "concert",
+      "band"
+     ]
+    },
+    {
+     "id": "books",
+     "name": "Books",
+     "keywords": [
+      "book",
+      "novel",
+      "read"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "watching movies at the cinema",
+     "lv": "A1-C2"
+    },
+    {
+     "t": "streaming services",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "reality TV",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "music from the past",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "whether movies are better than the books",
+     "lv": "B2-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "movies",
+     "b": "TV series",
+     "lv": "A1-C2"
+    },
+    {
+     "a": "comedies",
+     "b": "horror movies",
+     "lv": "A1-C2"
+    },
+    {
+     "a": "watching at home",
+     "b": "going to the cinema",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "books",
+     "b": "movies",
+     "lv": "A1-C2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I love a good comedy after a long day.",
+     "lv": "A2-C2",
+     "why": "laughing is the best way to relax"
+    },
+    {
+     "t": "I think a great soundtrack can make a movie unforgettable.",
+     "lv": "B2-C2",
+     "why": "music carries a lot of emotion"
+    }
+   ],
+   "grammar": [
+    "gerund_after_verb"
+   ]
+  },
+  {
+   "id": "hobbies",
+   "name": "Hobbies",
+   "icon": "ic_topic_hobbies",
+   "description": "Talking about hobbies, free time, games, sports, art, music and creative activities.",
+   "keywords": [
+    "hobby",
+    "hobbies",
+    "free time",
+    "weekend",
+    "game",
+    "games",
+    "read",
+    "draw",
+    "paint",
+    "play",
+    "music",
+    "guitar",
+    "cook",
+    "garden",
+    "photography",
+    "collect"
+   ],
+   "subtopics": [
+    {
+     "id": "free_time",
+     "name": "Free time",
+     "keywords": [
+      "free time",
+      "weekend",
+      "relax"
+     ]
+    },
+    {
+     "id": "creative",
+     "name": "Creative hobbies",
+     "keywords": [
+      "draw",
+      "paint",
+      "write",
+      "music"
+     ]
+    },
+    {
+     "id": "new_hobbies",
+     "name": "Trying new hobbies",
+     "keywords": [
+      "new",
+      "learn",
+      "try"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "having a creative hobby",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "playing video games",
+     "lv": "A1-C2"
+    },
+    {
+     "t": "collecting things",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "turning a hobby into a job",
+     "lv": "B1-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "indoor hobbies",
+     "b": "outdoor hobbies",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "reading",
+     "b": "watching movies",
+     "lv": "A1-B2"
+    },
+    {
+     "a": "hobbies you do alone",
+     "b": "hobbies you do with others",
+     "lv": "B1-C2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I think everyone needs a hobby that has nothing to do with work.",
+     "lv": "B1-C2",
+     "why": "it helps you relax and feel like yourself"
+    },
+    {
+     "t": "I like hobbies where you make something with your hands.",
+     "lv": "A2-C2",
+     "why": "it feels great to see the result"
+    }
+   ],
+   "grammar": [
+    "gerund_after_verb"
+   ]
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "icon": "ic_topic_sports",
+   "description": "Talking about sports, playing and watching games, teams, players and competitions.",
+   "keywords": [
+    "sport",
+    "sports",
+    "football",
+    "soccer",
+    "basketball",
+    "tennis",
+    "baseball",
+    "team",
+    "player",
+    "match",
+    "game",
+    "play",
+    "win",
+    "goal",
+    "olympics",
+    "fan"
+   ],
+   "subtopics": [
+    {
+     "id": "playing",
+     "name": "Playing sports",
+     "keywords": [
+      "play",
+      "team",
+      "practice"
+     ]
+    },
+    {
+     "id": "watching",
+     "name": "Watching sports",
+     "keywords": [
+      "watch",
+      "fan",
+      "match"
+     ]
+    },
+    {
+     "id": "events",
+     "name": "Big events",
+     "keywords": [
+      "olympics",
+      "world cup",
+      "final"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "team sports",
+     "lv": "A1-C2"
+    },
+    {
+     "t": "watching sports on TV",
+     "lv": "A1-C2"
+    },
+    {
+     "t": "professional athletes' salaries",
+     "lv": "B2-C2"
+    },
+    {
+     "t": "extreme sports",
+     "lv": "B1-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "playing sports",
+     "b": "watching sports",
+     "lv": "A1-C2"
+    },
+    {
+     "a": "team sports",
+     "b": "individual sports",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "football",
+     "b": "basketball",
+     "lv": "A1-B2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I love the energy in a stadium during a big game.",
+     "lv": "A2-C2",
+     "why": "thousands of people share the same feeling"
+    },
+    {
+     "t": "I think team sports teach you a lot about life.",
+     "lv": "B1-C2",
+     "why": "you learn to win, lose and work with others"
+    }
+   ],
+   "grammar": [
+    "simple_past"
+   ]
+  },
+  {
+   "id": "weather",
+   "name": "Weather",
+   "icon": "ic_topic_weather",
+   "description": "Talking about the weather, seasons, rain, sun, temperature and climate.",
+   "keywords": [
+    "weather",
+    "rain",
+    "sun",
+    "sunny",
+    "snow",
+    "cold",
+    "hot",
+    "warm",
+    "wind",
+    "cloudy",
+    "season",
+    "summer",
+    "winter",
+    "spring",
+    "fall",
+    "storm",
+    "temperature"
+   ],
+   "subtopics": [
+    {
+     "id": "today",
+     "name": "Today's weather",
+     "keywords": [
+      "today",
+      "sunny",
+      "rain"
+     ]
+    },
+    {
+     "id": "seasons",
+     "name": "Seasons",
+     "keywords": [
+      "summer",
+      "winter",
+      "spring",
+      "fall"
+     ]
+    },
+    {
+     "id": "climate",
+     "name": "Climate",
+     "keywords": [
+      "climate",
+      "temperature",
+      "change"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "rainy days",
+     "lv": "A1-B2"
+    },
+    {
+     "t": "hot summers",
+     "lv": "A1-C2"
+    },
+    {
+     "t": "climate change",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "how weather affects our mood",
+     "lv": "B1-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "summer",
+     "b": "winter",
+     "lv": "A1-C2"
+    },
+    {
+     "a": "hot weather",
+     "b": "cold weather",
+     "lv": "A1-C2"
+    },
+    {
+     "a": "rainy days",
+     "b": "snowy days",
+     "lv": "A1-B2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I love rainy days when I can stay inside with a book.",
+     "lv": "A2-C2",
+     "why": "the sound of rain is so relaxing"
+    },
+    {
+     "t": "Spring is my favorite season.",
+     "lv": "A1-A2",
+     "why": "the weather is warm and everything is green"
+    }
+   ],
+   "grammar": [
+    "preposition_time"
+   ]
+  },
+  {
+   "id": "relationships",
+   "name": "Relationships",
+   "icon": "ic_topic_relationships",
+   "description": "Talking about relationships, dating, love, partners, marriage and getting along with people.",
+   "keywords": [
+    "relationship",
+    "love",
+    "partner",
+    "boyfriend",
+    "girlfriend",
+    "husband",
+    "wife",
+    "date",
+    "dating",
+    "marriage",
+    "married",
+    "wedding",
+    "couple",
+    "romantic",
+    "trust"
+   ],
+   "subtopics": [
+    {
+     "id": "dating",
+     "name": "Dating",
+     "keywords": [
+      "date",
+      "dating",
+      "app"
+     ]
+    },
+    {
+     "id": "long_term",
+     "name": "Long-term relationships",
+     "keywords": [
+      "marriage",
+      "partner",
+      "trust"
+     ]
+    },
+    {
+     "id": "communication",
+     "name": "Communication",
+     "keywords": [
+      "argue",
+      "talk",
+      "listen"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "online dating",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "long-distance relationships",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "getting married young",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "the most important thing in a relationship",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "how social media affects relationships",
+     "lv": "B2-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "a romantic dinner",
+     "b": "an adventure together",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "talking about problems",
+     "b": "giving each other space",
+     "lv": "B1-C2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I think good communication is the key to any relationship.",
+     "lv": "B1-C2",
+     "why": "most problems start with a misunderstanding"
+    },
+    {
+     "t": "I believe kindness matters more than anything else in a partner.",
+     "lv": "B1-C2",
+     "why": "kindness shows up every day, not just on special days"
+    }
+   ],
+   "grammar": [
+    "missing_article"
+   ]
+  },
+  {
+   "id": "personal_development",
+   "name": "Personal Development",
+   "icon": "ic_topic_growth",
+   "description": "Talking about goals, habits, motivation, self-improvement and learning new skills.",
+   "keywords": [
+    "goal",
+    "goals",
+    "habit",
+    "habits",
+    "motivation",
+    "improve",
+    "skill",
+    "learn",
+    "confidence",
+    "success",
+    "future",
+    "plan",
+    "challenge",
+    "growth",
+    "mindset",
+    "productive"
+   ],
+   "subtopics": [
+    {
+     "id": "goals",
+     "name": "Goals",
+     "keywords": [
+      "goal",
+      "plan",
+      "future"
+     ]
+    },
+    {
+     "id": "habits",
+     "name": "Habits",
+     "keywords": [
+      "habit",
+      "routine",
+      "daily"
+     ]
+    },
+    {
+     "id": "skills",
+     "name": "Skills",
+     "keywords": [
+      "skill",
+      "learn",
+      "practice"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "setting goals for the new year",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "learning from mistakes",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "stepping out of your comfort zone",
+     "lv": "B2-C2"
+    },
+    {
+     "t": "motivation versus discipline",
+     "lv": "B2-C2"
+    },
+    {
+     "t": "reading self-help books",
+     "lv": "B1-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "big goals",
+     "b": "small goals",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "motivation",
+     "b": "discipline",
+     "lv": "B1-C2"
+    },
+    {
+     "a": "learning alone",
+     "b": "learning with a teacher",
+     "lv": "A2-C2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I believe small daily habits are more powerful than big plans.",
+     "lv": "B1-C2",
+     "why": "you repeat them every day, so they add up"
+    },
+    {
+     "t": "I think mistakes are a normal part of learning.",
+     "lv": "A2-C2",
+     "why": "every mistake shows you what to practice next"
+    }
+   ],
+   "grammar": [
+    "infinitive_after_verb"
+   ]
+  },
+  {
+   "id": "job_interviews",
+   "name": "Job Interviews",
+   "icon": "ic_topic_interview",
+   "description": "Practicing job interview questions about experience, strengths, weaknesses and goals.",
+   "keywords": [
+    "interview",
+    "job",
+    "resume",
+    "cv",
+    "experience",
+    "strength",
+    "weakness",
+    "position",
+    "salary",
+    "hire",
+    "company",
+    "skills",
+    "manager",
+    "apply",
+    "career"
+   ],
+   "subtopics": [
+    {
+     "id": "about_you",
+     "name": "Tell me about yourself",
+     "keywords": [
+      "experience",
+      "background"
+     ]
+    },
+    {
+     "id": "strengths",
+     "name": "Strengths and weaknesses",
+     "keywords": [
+      "strength",
+      "weakness"
+     ]
+    },
+    {
+     "id": "goals",
+     "name": "Career goals",
+     "keywords": [
+      "goal",
+      "future",
+      "career"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "preparing for interviews",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "asking about salary in an interview",
+     "lv": "B2-C2"
+    },
+    {
+     "t": "online video interviews",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "the hardest interview questions",
+     "lv": "B1-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "online interviews",
+     "b": "in-person interviews",
+     "lv": "B1-C2"
+    },
+    {
+     "a": "a big company",
+     "b": "a small company",
+     "lv": "A2-C2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I think it's important to prepare a few stories about your experience before an interview.",
+     "lv": "B2-C2",
+     "why": "stories are more convincing than general statements"
+    },
+    {
+     "t": "Being honest in an interview is always the best idea.",
+     "lv": "B1-C2",
+     "why": "the company will find out the truth anyway"
+    }
+   ],
+   "grammar": [
+    "present_perfect_finished",
+    "have_participle"
+   ]
+  },
+  {
+   "id": "money",
+   "name": "Money and Finance",
+   "icon": "ic_topic_money",
+   "description": "Talking about money, saving, spending, budgets, banks and financial goals.",
+   "keywords": [
+    "money",
+    "save",
+    "saving",
+    "spend",
+    "budget",
+    "bank",
+    "pay",
+    "price",
+    "expensive",
+    "cheap",
+    "salary",
+    "invest",
+    "credit card",
+    "cash",
+    "bills",
+    "afford"
+   ],
+   "subtopics": [
+    {
+     "id": "saving",
+     "name": "Saving money",
+     "keywords": [
+      "save",
+      "budget"
+     ]
+    },
+    {
+     "id": "spending",
+     "name": "Spending",
+     "keywords": [
+      "spend",
+      "buy",
+      "shopping"
+     ]
+    },
+    {
+     "id": "investing",
+     "name": "Investing",
+     "keywords": [
+      "invest",
+      "stock",
+      "future"
+     ]
+    }
+   ],
+   "subjects": [
+    {
+     "t": "saving money",
+     "lv": "A1-C2"
+    },
+    {
+     "t": "using cash or cards",
+     "lv": "A2-C2"
+    },
+    {
+     "t": "teaching children about money",
+     "lv": "B1-C2"
+    },
+    {
+     "t": "investing at a young age",
+     "lv": "B2-C2"
+    },
+    {
+     "t": "whether money can buy happiness",
+     "lv": "B1-C2"
+    }
+   ],
+   "pairs": [
+    {
+     "a": "saving money",
+     "b": "spending money",
+     "lv": "A1-C2"
+    },
+    {
+     "a": "cash",
+     "b": "credit cards",
+     "lv": "A2-C2"
+    },
+    {
+     "a": "buying experiences",
+     "b": "buying things",
+     "lv": "B1-C2"
+    }
+   ],
+   "opinions": [
+    {
+     "t": "I think spending money on experiences makes people happier than buying things.",
+     "lv": "B1-C2",
+     "why": "memories last longer than new things"
+    },
+    {
+     "t": "I believe having a simple budget makes life less stressful.",
+     "lv": "B1-C2",
+     "why": "you always know where your money goes"
+    }
+   ],
+   "grammar": [
+    "uncountable_nouns"
+   ]
+  },
+  {
+   "id": "free",
+   "name": "Free Conversation",
+   "icon": "ic_topic_free",
+   "description": "Talk about anything you like – the tutor follows your interests.",
+   "keywords": [
+    "anything",
+    "something",
+    "talk",
+    "chat"
+   ],
+   "subtopics": [],
+   "subjects": [],
+   "pairs": [],
+   "opinions": [],
+   "grammar": []
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "topic": "health",
+ "scenarios": [
+  {
+   "id": "health.fitness",
+   "title": "Exercise and fitness",
+   "lv": "A1-C2",
+   "entry": [
+    "health.exercise",
+    "health.gym",
+    "health.wearables"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "health.food",
+   "title": "Healthy eating",
+   "lv": "A1-C2",
+   "entry": [
+    "health.healthy_food",
+    "health.habit_change",
+    "health.health_system"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "health.wellbeing",
+   "title": "Sleep and stress",
+   "lv": "A1-C2",
+   "entry": [
+    "health.sleep_hours",
+    "health.stress",
+    "health.sick_last",
+    "health.mental_c"
+   ],
+   "w": 1.0
+  }
+ ],
+ "questions": [
+  {
+   "id": "health.exercise",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Do you exercise?",
+    "Do you do any sports or exercise?"
+   ],
+   "s": [
+    "Yes, I go to the gym.",
+    "Yes, I run.",
+    "Not really."
+   ],
+   "b": [
+    "I try to walk every day."
+   ],
+   "n": {
+    "yes": [
+     "health.exercise_what"
+    ],
+    "no": [
+     "health.exercise_why_not"
+    ],
+    "int:ans.exercise_regularly": [
+     "health.exercise_what"
+    ],
+    "int:ans.no_exercise": [
+     "health.exercise_why_not"
+    ]
+   },
+   "slot": "sport",
+   "kw": [
+    "exercise",
+    "sport"
+   ]
+  },
+  {
+   "id": "health.exercise_what",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What kind of exercise do you do?",
+    "What do you do to stay fit?"
+   ],
+   "s": [
+    "I go running.",
+    "I do yoga.",
+    "I play basketball."
+   ],
+   "n": {
+    "any": [
+     "health.exercise_often"
+    ]
+   },
+   "kw": [
+    "exercise"
+   ]
+  },
+  {
+   "id": "health.exercise_often",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "How often do you exercise?",
+    "How many times a week do you work out?"
+   ],
+   "s": [
+    "Three times a week.",
+    "Every day.",
+    "Only on weekends."
+   ]
+  },
+  {
+   "id": "health.exercise_why_not",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What stops you from exercising more?",
+    "Is there a sport you'd like to try?"
+   ],
+   "s": [
+    "I don't have time.",
+    "I'm too tired after work.",
+    "I'd like to try swimming."
+   ]
+  },
+  {
+   "id": "health.healthy_food",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Do you eat healthy food?",
+    "Is your diet healthy?"
+   ],
+   "s": [
+    "Yes, mostly.",
+    "Not really. I love sweets!"
+   ],
+   "n": {
+    "any": [
+     "health.food_healthy_what"
+    ]
+   },
+   "kw": [
+    "healthy",
+    "food",
+    "diet"
+   ]
+  },
+  {
+   "id": "health.food_healthy_what",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What healthy food do you like?",
+    "What do you eat to stay healthy?"
+   ],
+   "s": [
+    "Fruit and vegetables.",
+    "Salads.",
+    "Fish."
+   ]
+  },
+  {
+   "id": "health.sleep_hours",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "How many hours do you sleep?",
+    "Do you sleep well?"
+   ],
+   "s": [
+    "About seven hours.",
+    "Not enough!",
+    "Yes, very well."
+   ],
+   "kw": [
+    "sleep"
+   ],
+   "n": {
+    "int:ans.sleep_badly": [
+     "health.stress"
+    ]
+   }
+  },
+  {
+   "id": "health.stress",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "What do you do when you feel stressed?",
+    "How do you relax when you're stressed?"
+   ],
+   "s": [
+    "I listen to music.",
+    "I go for a walk.",
+    "I talk to a friend."
+   ],
+   "b": [
+    "When I feel stressed, a short walk always helps."
+   ],
+   "n": {
+    "any": [
+     "health.stress_source"
+    ]
+   },
+   "kw": [
+    "stress",
+    "relax"
+   ]
+  },
+  {
+   "id": "health.stress_source",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What usually causes stress in your life?",
+    "Do you feel more stressed now than a few years ago?"
+   ],
+   "s": [
+    "Work.",
+    "Exams.",
+    "Money."
+   ]
+  },
+  {
+   "id": "health.sick_last",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "When were you last sick?",
+    "What do you do when you have a cold?"
+   ],
+   "s": [
+    "Last winter.",
+    "I drink tea and rest."
+   ],
+   "kw": [
+    "sick",
+    "cold"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "health.gym",
+   "lv": "A2-C2",
+   "type": "yes_no",
+   "t": [
+    "Do you go to the gym?",
+    "Have you ever had a gym membership?"
+   ],
+   "s": [
+    "Yes, three times a week.",
+    "No, I exercise at home."
+   ],
+   "n": {
+    "yes": [
+     "health.gym_routine"
+    ]
+   },
+   "kw": [
+    "gym"
+   ]
+  },
+  {
+   "id": "health.gym_routine",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What's your usual workout?",
+    "Do you prefer cardio or weights?"
+   ],
+   "s": [
+    "Cardio and some weights.",
+    "Mostly running."
+   ]
+  },
+  {
+   "id": "health.habit_change",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What's one healthy habit you'd like to start?",
+    "Is there an unhealthy habit you'd like to stop?"
+   ],
+   "s": [
+    "Drinking more water.",
+    "Eating less sugar.",
+    "Going to bed earlier."
+   ],
+   "n": {
+    "any": [
+     "health.habit_how"
+    ]
+   },
+   "kw": [
+    "habit"
+   ]
+  },
+  {
+   "id": "health.habit_how",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What could help you do that?",
+    "What has stopped you so far?"
+   ],
+   "s": [
+    "An app.",
+    "A friend to motivate me."
+   ]
+  },
+  {
+   "id": "health.wearables",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "Do fitness apps and smartwatches really help people get healthier?",
+    "Have you ever tracked your steps or sleep?"
+   ],
+   "s": [
+    "They help with motivation.",
+    "Yes, I track my steps."
+   ],
+   "kw": [
+    "app",
+    "smartwatch"
+   ]
+  },
+  {
+   "id": "health.mental_c",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "How can workplaces do more to support people's mental health?",
+    "Why do you think mental health is discussed more openly today?"
+   ],
+   "s": [
+    "Flexible hours would help.",
+    "Social media and awareness campaigns."
+   ],
+   "kw": [
+    "mental",
+    "health"
+   ]
+  },
+  {
+   "id": "health.health_system",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "Should governments do more to encourage healthy lifestyles, for example with sugar taxes?",
+    "Whose responsibility is it to keep people healthy: individuals or the state?"
+   ],
+   "s": [
+    "I think a sugar tax is a good idea.",
+    "Mostly individuals."
+   ],
+   "kw": [
+    "health"
+   ]
+  }
+ ]
+}

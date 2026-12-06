@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#3F51B5</color>
+    <color name="brand_primary_dark">#283593</color>
+    <color name="brand_secondary">#FF7043</color>
+    <color name="bubble_bot">#EEF0FB</color>
+    <color name="bubble_user">#3F51B5</color>
+    <color name="bubble_user_text">#FFFFFF</color>
+    <color name="bubble_bot_text">#1B1B1F</color>
+    <color name="correction_bg">#FFF4E5</color>
+    <color name="correction_stroke">#FFB74D</color>
+    <color name="highlight_vocab">#FFE082</color>
+    <color name="success">#2E7D32</color>
+    <color name="error_text">#C62828</color>
+</resources>

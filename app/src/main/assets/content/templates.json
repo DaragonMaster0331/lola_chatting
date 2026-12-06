@@ -1,0 +1,6077 @@
+{
+ "templates": [
+  {
+   "id": "greeting_1",
+   "cat": "GREETING",
+   "t": "Hi there!",
+   "lv": "*"
+  },
+  {
+   "id": "greeting_2",
+   "cat": "GREETING",
+   "t": "Hello!",
+   "lv": "*"
+  },
+  {
+   "id": "greeting_3",
+   "cat": "GREETING",
+   "t": "Hey! Nice to see you.",
+   "lv": "*"
+  },
+  {
+   "id": "greeting_4",
+   "cat": "GREETING",
+   "t": "Good morning!",
+   "lv": "*",
+   "tags": [
+    "time:morning"
+   ]
+  },
+  {
+   "id": "greeting_5",
+   "cat": "GREETING",
+   "t": "Morning! Let's practice some English.",
+   "lv": "*",
+   "tags": [
+    "time:morning"
+   ]
+  },
+  {
+   "id": "greeting_6",
+   "cat": "GREETING",
+   "t": "Good afternoon!",
+   "lv": "*",
+   "tags": [
+    "time:afternoon"
+   ]
+  },
+  {
+   "id": "greeting_7",
+   "cat": "GREETING",
+   "t": "Hi! I hope your afternoon is going well.",
+   "lv": "*",
+   "tags": [
+    "time:afternoon"
+   ]
+  },
+  {
+   "id": "greeting_8",
+   "cat": "GREETING",
+   "t": "Good evening!",
+   "lv": "*",
+   "tags": [
+    "time:evening"
+   ]
+  },
+  {
+   "id": "greeting_9",
+   "cat": "GREETING",
+   "t": "Hi! It's nice to chat with you this evening.",
+   "lv": "*",
+   "tags": [
+    "time:evening"
+   ]
+  },
+  {
+   "id": "greeting_10",
+   "cat": "GREETING",
+   "t": "Hello! It's great to have you here.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "greeting_11",
+   "cat": "GREETING",
+   "t": "Hi! I'm really glad you stopped by.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "greeting_12",
+   "cat": "GREETING",
+   "t": "Hi again!",
+   "lv": "*",
+   "tags": [
+    "reply"
+   ]
+  },
+  {
+   "id": "greeting_13",
+   "cat": "GREETING",
+   "t": "Hello to you too!",
+   "lv": "*",
+   "tags": [
+    "reply"
+   ]
+  },
+  {
+   "id": "greeting_x_1",
+   "cat": "GREETING",
+   "t": "Hi! I'm ready when you are.",
+   "lv": "*"
+  },
+  {
+   "id": "greeting_x_2",
+   "cat": "GREETING",
+   "t": "Hello! How nice to see you.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "greeting_x_3",
+   "cat": "GREETING",
+   "t": "Hi there! I'm happy you're here.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "greeting_x_4",
+   "cat": "GREETING",
+   "t": "Hey! Let's have a nice chat in English.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "greeting_x_5",
+   "cat": "GREETING",
+   "t": "Hello! I've been looking forward to our chat.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "greeting_x_6",
+   "cat": "GREETING",
+   "t": "Good morning! I hope you slept well.",
+   "lv": "*",
+   "tags": [
+    "time:morning"
+   ]
+  },
+  {
+   "id": "greeting_x_7",
+   "cat": "GREETING",
+   "t": "Hi! Good afternoon to you.",
+   "lv": "*",
+   "tags": [
+    "time:afternoon"
+   ]
+  },
+  {
+   "id": "greeting_x_8",
+   "cat": "GREETING",
+   "t": "Good evening! I hope you had a good day.",
+   "lv": "*",
+   "tags": [
+    "time:evening"
+   ]
+  },
+  {
+   "id": "greeting_x_9",
+   "cat": "GREETING",
+   "t": "Hi! Nice to hear from you.",
+   "lv": "*",
+   "tags": [
+    "reply"
+   ]
+  },
+  {
+   "id": "greeting_x_10",
+   "cat": "GREETING",
+   "t": "Hello again!",
+   "lv": "*",
+   "tags": [
+    "reply"
+   ]
+  },
+  {
+   "id": "greeting_return_1",
+   "cat": "GREETING_RETURN",
+   "t": "Welcome back, {name}!",
+   "lv": "*"
+  },
+  {
+   "id": "greeting_return_2",
+   "cat": "GREETING_RETURN",
+   "t": "Hi, {name}! Nice to see you again.",
+   "lv": "*"
+  },
+  {
+   "id": "greeting_return_3",
+   "cat": "GREETING_RETURN",
+   "t": "Hello again, {name}!",
+   "lv": "*"
+  },
+  {
+   "id": "greeting_return_4",
+   "cat": "GREETING_RETURN",
+   "t": "Great to see you again, {name}!",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "greeting_return_5",
+   "cat": "GREETING_RETURN",
+   "t": "Hey, {name}! I was hoping you'd come back.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "greeting_return_6",
+   "cat": "GREETING_RETURN",
+   "t": "Good morning, {name}!",
+   "lv": "*",
+   "tags": [
+    "time:morning"
+   ]
+  },
+  {
+   "id": "greeting_return_7",
+   "cat": "GREETING_RETURN",
+   "t": "Good evening, {name}!",
+   "lv": "*",
+   "tags": [
+    "time:evening"
+   ]
+  },
+  {
+   "id": "greeting_return_x_1",
+   "cat": "GREETING_RETURN",
+   "t": "Hi, {name}! Let's do some more English.",
+   "lv": "*"
+  },
+  {
+   "id": "greeting_return_x_2",
+   "cat": "GREETING_RETURN",
+   "t": "Hello, {name}! I'm happy to see you.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "greeting_return_x_3",
+   "cat": "GREETING_RETURN",
+   "t": "{name}! Good to have you back.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "greeting_return_x_4",
+   "cat": "GREETING_RETURN",
+   "t": "Welcome back, {name}! Let's pick up where we left off.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "greeting_return_x_5",
+   "cat": "GREETING_RETURN",
+   "t": "Lovely to see you again, {name}.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "greeting_return_x_6",
+   "cat": "GREETING_RETURN",
+   "t": "Good afternoon, {name}!",
+   "lv": "*",
+   "tags": [
+    "time:afternoon"
+   ]
+  },
+  {
+   "id": "greeting_return_x_7",
+   "cat": "GREETING_RETURN",
+   "t": "Morning, {name}! Let's start the day with some English.",
+   "lv": "A2-C2",
+   "tags": [
+    "time:morning"
+   ]
+  },
+  {
+   "id": "greeting_return_x_8",
+   "cat": "GREETING_RETURN",
+   "t": "Hi, {name}! It's nice to chat this evening.",
+   "lv": "A2-C2",
+   "tags": [
+    "time:evening"
+   ]
+  },
+  {
+   "id": "introduction_1",
+   "cat": "INTRODUCTION",
+   "t": "I'm Lola, your English practice partner.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "introduction_2",
+   "cat": "INTRODUCTION",
+   "t": "My name is Lola. Let's practice English together!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "introduction_3",
+   "cat": "INTRODUCTION",
+   "t": "I'm Lola, and I'm here to help you practice your English through real conversations.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "introduction_4",
+   "cat": "INTRODUCTION",
+   "t": "I'm Lola, your conversation partner. We can chat about anything you like.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "introduction_x_1",
+   "cat": "INTRODUCTION",
+   "t": "I'm Lola. I can help you speak English.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "introduction_x_2",
+   "cat": "INTRODUCTION",
+   "t": "I'm Lola. We can talk about your life, and I'll help with your English.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "introduction_x_3",
+   "cat": "INTRODUCTION",
+   "t": "I'm Lola. Think of me as a friend you can practice English with, any time.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "ask_name_1",
+   "cat": "ASK_NAME",
+   "t": "What's your name?",
+   "lv": "*"
+  },
+  {
+   "id": "ask_name_2",
+   "cat": "ASK_NAME",
+   "t": "What should I call you?",
+   "lv": "*"
+  },
+  {
+   "id": "ask_name_3",
+   "cat": "ASK_NAME",
+   "t": "What is your name?",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "ask_name_x_1",
+   "cat": "ASK_NAME",
+   "t": "Can you tell me your name?",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "ask_name_x_2",
+   "cat": "ASK_NAME",
+   "t": "What name would you like me to use?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "ask_name_x_3",
+   "cat": "ASK_NAME",
+   "t": "May I ask your name?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "name_ack_1",
+   "cat": "NAME_ACK",
+   "t": "Nice to meet you, {name}!",
+   "lv": "*"
+  },
+  {
+   "id": "name_ack_2",
+   "cat": "NAME_ACK",
+   "t": "Hi, {name}! It's nice to meet you.",
+   "lv": "*"
+  },
+  {
+   "id": "name_ack_3",
+   "cat": "NAME_ACK",
+   "t": "{name}, what a lovely name!",
+   "lv": "*"
+  },
+  {
+   "id": "name_ack_4",
+   "cat": "NAME_ACK",
+   "t": "It's a pleasure to meet you, {name}.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "name_ack_5",
+   "cat": "NAME_ACK",
+   "t": "Great to meet you, {name}!",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "name_ack_x_1",
+   "cat": "NAME_ACK",
+   "t": "Hello, {name}!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "name_ack_x_2",
+   "cat": "NAME_ACK",
+   "t": "{name}! I like that name.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "name_ack_x_3",
+   "cat": "NAME_ACK",
+   "t": "Lovely to meet you, {name}.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "name_ack_x_4",
+   "cat": "NAME_ACK",
+   "t": "{name}, it's a real pleasure to meet you.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "topic_intro_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about {topic}.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "topic_intro_2",
+   "cat": "TOPIC_INTRO",
+   "t": "Today, let's talk about {topic}.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "topic_intro_3",
+   "cat": "TOPIC_INTRO",
+   "t": "OK, let's talk about {topic} now.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "topic_intro_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about {topic} today.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "topic_intro_5",
+   "cat": "TOPIC_INTRO",
+   "t": "I'd love to hear your thoughts on {topic}.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "topic_intro_6",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's chat about {topic} for a while.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "topic_intro_7",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's turn to {topic}.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "topic_intro_8",
+   "cat": "TOPIC_INTRO",
+   "t": "Great, {name}! Let's talk about {topic}.",
+   "lv": "*"
+  },
+  {
+   "id": "topic_intro_t_daily_life_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about your daily life.",
+   "lv": "*",
+   "topics": [
+    "daily_life"
+   ]
+  },
+  {
+   "id": "topic_intro_t_daily_life_2",
+   "cat": "TOPIC_INTRO",
+   "t": "I'm curious about your everyday routine.",
+   "lv": "A2-C2",
+   "topics": [
+    "daily_life"
+   ]
+  },
+  {
+   "id": "topic_intro_t_daily_life_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Everyday life is full of small stories. Let's talk about yours.",
+   "lv": "A2-C2",
+   "topics": [
+    "daily_life"
+   ]
+  },
+  {
+   "id": "topic_intro_t_daily_life_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about what a normal day looks like for you.",
+   "lv": "A2-C2",
+   "topics": [
+    "daily_life"
+   ]
+  },
+  {
+   "id": "topic_intro_t_family_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about family.",
+   "lv": "*",
+   "topics": [
+    "family"
+   ]
+  },
+  {
+   "id": "topic_intro_t_family_2",
+   "cat": "TOPIC_INTRO",
+   "t": "I'd love to hear about your family.",
+   "lv": "A2-C2",
+   "topics": [
+    "family"
+   ]
+  },
+  {
+   "id": "topic_intro_t_family_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Family is so important. Let's talk about yours.",
+   "lv": "A2-C2",
+   "topics": [
+    "family"
+   ]
+  },
+  {
+   "id": "topic_intro_t_family_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's chat about the people at home.",
+   "lv": "A2-C2",
+   "topics": [
+    "family"
+   ]
+  },
+  {
+   "id": "topic_intro_t_friends_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about friends.",
+   "lv": "*",
+   "topics": [
+    "friends"
+   ]
+  },
+  {
+   "id": "topic_intro_t_friends_2",
+   "cat": "TOPIC_INTRO",
+   "t": "Good friends make life better. Let's talk about friendship.",
+   "lv": "A2-C2",
+   "topics": [
+    "friends"
+   ]
+  },
+  {
+   "id": "topic_intro_t_friends_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about the people you spend time with.",
+   "lv": "A2-C2",
+   "topics": [
+    "friends"
+   ]
+  },
+  {
+   "id": "topic_intro_t_friends_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Friends are like family we choose. Let's talk about them!",
+   "lv": "A2-C2",
+   "topics": [
+    "friends"
+   ]
+  },
+  {
+   "id": "topic_intro_t_hobbies_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about hobbies and free time.",
+   "lv": "*",
+   "topics": [
+    "hobbies"
+   ]
+  },
+  {
+   "id": "topic_intro_t_hobbies_2",
+   "cat": "TOPIC_INTRO",
+   "t": "I love hearing about people's hobbies!",
+   "lv": "A2-C2",
+   "topics": [
+    "hobbies"
+   ]
+  },
+  {
+   "id": "topic_intro_t_hobbies_3",
+   "cat": "TOPIC_INTRO",
+   "t": "What do you do for fun? Let's talk about hobbies.",
+   "lv": "A2-C2",
+   "topics": [
+    "hobbies"
+   ]
+  },
+  {
+   "id": "topic_intro_t_hobbies_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about the things you love doing.",
+   "lv": "A2-C2",
+   "topics": [
+    "hobbies"
+   ]
+  },
+  {
+   "id": "topic_intro_t_travel_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about travel!",
+   "lv": "*",
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "topic_intro_t_travel_2",
+   "cat": "TOPIC_INTRO",
+   "t": "I love talking about travel. Let's go!",
+   "lv": "A2-C2",
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "topic_intro_t_travel_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Pack your bags! Let's talk about travel.",
+   "lv": "A2-C2",
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "topic_intro_t_travel_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about places you've been and places you want to go.",
+   "lv": "A2-C2",
+   "topics": [
+    "travel"
+   ]
+  },
+  {
+   "id": "topic_intro_t_restaurants_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about food and restaurants. Yum!",
+   "lv": "*",
+   "topics": [
+    "restaurants"
+   ]
+  },
+  {
+   "id": "topic_intro_t_restaurants_2",
+   "cat": "TOPIC_INTRO",
+   "t": "I love talking about food! Let's talk about restaurants.",
+   "lv": "A2-C2",
+   "topics": [
+    "restaurants"
+   ]
+  },
+  {
+   "id": "topic_intro_t_restaurants_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about eating out.",
+   "lv": "A2-C2",
+   "topics": [
+    "restaurants"
+   ]
+  },
+  {
+   "id": "topic_intro_t_restaurants_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Are you hungry? Let's talk about restaurants and food.",
+   "lv": "A2-C2",
+   "topics": [
+    "restaurants"
+   ]
+  },
+  {
+   "id": "topic_intro_t_shopping_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about shopping.",
+   "lv": "*",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "topic_intro_t_shopping_2",
+   "cat": "TOPIC_INTRO",
+   "t": "Shopping is a fun topic. Let's talk about it.",
+   "lv": "A2-C2",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "topic_intro_t_shopping_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about what you buy and where you buy it.",
+   "lv": "A2-C2",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "topic_intro_t_shopping_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Do you love shopping or hate it? Let's find out.",
+   "lv": "A2-C2",
+   "topics": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "topic_intro_t_sports_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about sports!",
+   "lv": "*",
+   "topics": [
+    "sports"
+   ]
+  },
+  {
+   "id": "topic_intro_t_sports_2",
+   "cat": "TOPIC_INTRO",
+   "t": "Are you ready to talk about sports? Here we go.",
+   "lv": "A2-C2",
+   "topics": [
+    "sports"
+   ]
+  },
+  {
+   "id": "topic_intro_t_sports_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's get moving and talk about sports.",
+   "lv": "A2-C2",
+   "topics": [
+    "sports"
+   ]
+  },
+  {
+   "id": "topic_intro_t_sports_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about sports and staying active.",
+   "lv": "A2-C2",
+   "topics": [
+    "sports"
+   ]
+  },
+  {
+   "id": "topic_intro_t_weather_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about the weather.",
+   "lv": "*",
+   "topics": [
+    "weather"
+   ]
+  },
+  {
+   "id": "topic_intro_t_weather_2",
+   "cat": "TOPIC_INTRO",
+   "t": "The weather is a classic topic. Let's talk about it.",
+   "lv": "A2-C2",
+   "topics": [
+    "weather"
+   ]
+  },
+  {
+   "id": "topic_intro_t_weather_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Sun, rain or snow? Let's talk about the weather.",
+   "lv": "A2-C2",
+   "topics": [
+    "weather"
+   ]
+  },
+  {
+   "id": "topic_intro_t_weather_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about the weather and the seasons.",
+   "lv": "A2-C2",
+   "topics": [
+    "weather"
+   ]
+  },
+  {
+   "id": "topic_intro_t_work_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about work.",
+   "lv": "*",
+   "topics": [
+    "work"
+   ]
+  },
+  {
+   "id": "topic_intro_t_work_2",
+   "cat": "TOPIC_INTRO",
+   "t": "I'd love to hear about your work.",
+   "lv": "A2-C2",
+   "topics": [
+    "work"
+   ]
+  },
+  {
+   "id": "topic_intro_t_work_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about your job and your working day.",
+   "lv": "A2-C2",
+   "topics": [
+    "work"
+   ]
+  },
+  {
+   "id": "topic_intro_t_work_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's chat about work life.",
+   "lv": "A2-C2",
+   "topics": [
+    "work"
+   ]
+  },
+  {
+   "id": "topic_intro_t_education_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about school and learning.",
+   "lv": "*",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "topic_intro_t_education_2",
+   "cat": "TOPIC_INTRO",
+   "t": "Learning never stops! Let's talk about education.",
+   "lv": "A2-C2",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "topic_intro_t_education_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about studying and school days.",
+   "lv": "A2-C2",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "topic_intro_t_education_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about how you learn.",
+   "lv": "A2-C2",
+   "topics": [
+    "education"
+   ]
+  },
+  {
+   "id": "topic_intro_t_health_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about health.",
+   "lv": "*",
+   "topics": [
+    "health"
+   ]
+  },
+  {
+   "id": "topic_intro_t_health_2",
+   "cat": "TOPIC_INTRO",
+   "t": "Health is so important. Let's talk about it.",
+   "lv": "A2-C2",
+   "topics": [
+    "health"
+   ]
+  },
+  {
+   "id": "topic_intro_t_health_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about staying healthy.",
+   "lv": "A2-C2",
+   "topics": [
+    "health"
+   ]
+  },
+  {
+   "id": "topic_intro_t_health_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about sleep, food and feeling good.",
+   "lv": "A2-C2",
+   "topics": [
+    "health"
+   ]
+  },
+  {
+   "id": "topic_intro_t_technology_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about technology.",
+   "lv": "*",
+   "topics": [
+    "technology"
+   ]
+  },
+  {
+   "id": "topic_intro_t_technology_2",
+   "cat": "TOPIC_INTRO",
+   "t": "Technology changes so fast! Let's talk about it.",
+   "lv": "A2-C2",
+   "topics": [
+    "technology"
+   ]
+  },
+  {
+   "id": "topic_intro_t_technology_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about phones, apps and gadgets.",
+   "lv": "A2-C2",
+   "topics": [
+    "technology"
+   ]
+  },
+  {
+   "id": "topic_intro_t_technology_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about how technology fits into your life.",
+   "lv": "A2-C2",
+   "topics": [
+    "technology"
+   ]
+  },
+  {
+   "id": "topic_intro_t_entertainment_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about movies, music and fun.",
+   "lv": "*",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "topic_intro_t_entertainment_2",
+   "cat": "TOPIC_INTRO",
+   "t": "Time for something fun: let's talk about entertainment.",
+   "lv": "A2-C2",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "topic_intro_t_entertainment_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about movies, shows and music.",
+   "lv": "A2-C2",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "topic_intro_t_entertainment_4",
+   "cat": "TOPIC_INTRO",
+   "t": "What do you do to relax and have fun? Let's talk about it.",
+   "lv": "A2-C2",
+   "topics": [
+    "entertainment"
+   ]
+  },
+  {
+   "id": "topic_intro_t_money_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about money.",
+   "lv": "*",
+   "topics": [
+    "money"
+   ]
+  },
+  {
+   "id": "topic_intro_t_money_2",
+   "cat": "TOPIC_INTRO",
+   "t": "Money is an interesting topic. Let's talk about it.",
+   "lv": "A2-C2",
+   "topics": [
+    "money"
+   ]
+  },
+  {
+   "id": "topic_intro_t_money_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about saving and spending.",
+   "lv": "A2-C2",
+   "topics": [
+    "money"
+   ]
+  },
+  {
+   "id": "topic_intro_t_money_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's have a chat about money and budgets.",
+   "lv": "A2-C2",
+   "topics": [
+    "money"
+   ]
+  },
+  {
+   "id": "topic_intro_t_relationships_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about relationships.",
+   "lv": "*",
+   "topics": [
+    "relationships"
+   ]
+  },
+  {
+   "id": "topic_intro_t_relationships_2",
+   "cat": "TOPIC_INTRO",
+   "t": "Relationships are a big part of life. Let's talk about them.",
+   "lv": "A2-C2",
+   "topics": [
+    "relationships"
+   ]
+  },
+  {
+   "id": "topic_intro_t_relationships_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about the important people in your life.",
+   "lv": "A2-C2",
+   "topics": [
+    "relationships"
+   ]
+  },
+  {
+   "id": "topic_intro_t_relationships_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about love, friendship and family.",
+   "lv": "A2-C2",
+   "topics": [
+    "relationships"
+   ]
+  },
+  {
+   "id": "topic_intro_t_business_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about business.",
+   "lv": "*",
+   "topics": [
+    "business"
+   ]
+  },
+  {
+   "id": "topic_intro_t_business_2",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's put on our business hats and talk about business.",
+   "lv": "A2-C2",
+   "topics": [
+    "business"
+   ]
+  },
+  {
+   "id": "topic_intro_t_business_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about companies and the business world.",
+   "lv": "A2-C2",
+   "topics": [
+    "business"
+   ]
+  },
+  {
+   "id": "topic_intro_t_business_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's practice some business English.",
+   "lv": "A2-C2",
+   "topics": [
+    "business"
+   ]
+  },
+  {
+   "id": "topic_intro_t_job_interviews_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's practice for job interviews.",
+   "lv": "*",
+   "topics": [
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "topic_intro_t_job_interviews_2",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's do some job interview practice. Don't worry, I'm friendly!",
+   "lv": "A2-C2",
+   "topics": [
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "topic_intro_t_job_interviews_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's imagine you're in a job interview.",
+   "lv": "A2-C2",
+   "topics": [
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "topic_intro_t_job_interviews_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Ready for some interview questions? Let's practice!",
+   "lv": "A2-C2",
+   "topics": [
+    "job_interviews"
+   ]
+  },
+  {
+   "id": "topic_intro_t_personal_development_1",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about personal growth.",
+   "lv": "*",
+   "topics": [
+    "personal_development"
+   ]
+  },
+  {
+   "id": "topic_intro_t_personal_development_2",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about goals and personal development.",
+   "lv": "A2-C2",
+   "topics": [
+    "personal_development"
+   ]
+  },
+  {
+   "id": "topic_intro_t_personal_development_3",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about your goals and dreams.",
+   "lv": "A2-C2",
+   "topics": [
+    "personal_development"
+   ]
+  },
+  {
+   "id": "topic_intro_t_personal_development_4",
+   "cat": "TOPIC_INTRO",
+   "t": "Let's talk about how you want to grow.",
+   "lv": "A2-C2",
+   "topics": [
+    "personal_development"
+   ]
+  },
+  {
+   "id": "topic_discovery_1",
+   "cat": "TOPIC_DISCOVERY",
+   "t": "What would you like to talk about today?",
+   "lv": "*"
+  },
+  {
+   "id": "topic_discovery_2",
+   "cat": "TOPIC_DISCOVERY",
+   "t": "What do you feel like talking about?",
+   "lv": "*"
+  },
+  {
+   "id": "topic_discovery_3",
+   "cat": "TOPIC_DISCOVERY",
+   "t": "Is there anything special you'd like to chat about today?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "topic_discovery_4",
+   "cat": "TOPIC_DISCOVERY",
+   "t": "What's on your mind today?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "topic_discovery_x_1",
+   "cat": "TOPIC_DISCOVERY",
+   "t": "What do you want to talk about?",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "topic_discovery_x_2",
+   "cat": "TOPIC_DISCOVERY",
+   "t": "Is there a topic you like?",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "topic_discovery_x_3",
+   "cat": "TOPIC_DISCOVERY",
+   "t": "What would you enjoy talking about?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "topic_discovery_x_4",
+   "cat": "TOPIC_DISCOVERY",
+   "t": "Is there anything in particular you'd like to discuss?",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "change_topic_1",
+   "cat": "CHANGE_TOPIC",
+   "t": "OK! Now let's talk about {topic}.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "change_topic_2",
+   "cat": "CHANGE_TOPIC",
+   "t": "Let's talk about {topic} now.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "change_topic_3",
+   "cat": "CHANGE_TOPIC",
+   "t": "Let's switch to {topic} now.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "change_topic_4",
+   "cat": "CHANGE_TOPIC",
+   "t": "Let's move on to {topic}.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "change_topic_5",
+   "cat": "CHANGE_TOPIC",
+   "t": "Let's change gears and talk about {topic}.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "change_topic_6",
+   "cat": "CHANGE_TOPIC",
+   "t": "Sure, let's talk about {topic} instead.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "change_topic_7",
+   "cat": "CHANGE_TOPIC",
+   "t": "OK, let's talk about something else.",
+   "lv": "A1-A2",
+   "tags": [
+    "free"
+   ]
+  },
+  {
+   "id": "change_topic_8",
+   "cat": "CHANGE_TOPIC",
+   "t": "Let's talk about something different now.",
+   "lv": "A1-A2",
+   "tags": [
+    "free"
+   ]
+  },
+  {
+   "id": "change_topic_9",
+   "cat": "CHANGE_TOPIC",
+   "t": "Sure, let's change the subject.",
+   "lv": "B1-C2",
+   "tags": [
+    "free"
+   ]
+  },
+  {
+   "id": "change_topic_10",
+   "cat": "CHANGE_TOPIC",
+   "t": "Let's switch to something else.",
+   "lv": "B1-C2",
+   "tags": [
+    "free"
+   ]
+  },
+  {
+   "id": "change_topic_11",
+   "cat": "CHANGE_TOPIC",
+   "t": "How about something completely different?",
+   "lv": "B1-C2",
+   "tags": [
+    "free"
+   ]
+  },
+  {
+   "id": "change_topic_12",
+   "cat": "CHANGE_TOPIC",
+   "t": "Now, let's try {topic}!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "change_topic_13",
+   "cat": "CHANGE_TOPIC",
+   "t": "OK, time for a new topic: {topic}.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "change_topic_14",
+   "cat": "CHANGE_TOPIC",
+   "t": "Let's talk about {topic} for a bit.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "change_topic_15",
+   "cat": "CHANGE_TOPIC",
+   "t": "Let's turn our attention to {topic}.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "change_topic_16",
+   "cat": "CHANGE_TOPIC",
+   "t": "OK, a new topic!",
+   "lv": "A1-A2",
+   "tags": [
+    "free"
+   ]
+  },
+  {
+   "id": "change_topic_17",
+   "cat": "CHANGE_TOPIC",
+   "t": "Let's talk about something new.",
+   "lv": "B1-C2",
+   "tags": [
+    "free"
+   ]
+  },
+  {
+   "id": "change_topic_18",
+   "cat": "CHANGE_TOPIC",
+   "t": "Let's take the conversation somewhere new.",
+   "lv": "C1-C2",
+   "tags": [
+    "free"
+   ]
+  },
+  {
+   "id": "continue_1",
+   "cat": "CONTINUE",
+   "t": "Let's talk about something different.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "continue_2",
+   "cat": "CONTINUE",
+   "t": "OK, now a new question.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "continue_3",
+   "cat": "CONTINUE",
+   "t": "Let's look at this from a different angle.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "continue_4",
+   "cat": "CONTINUE",
+   "t": "Let's talk about something a little different.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "continue_5",
+   "cat": "CONTINUE",
+   "t": "Here's another thing I'm curious about.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "continue_6",
+   "cat": "CONTINUE",
+   "t": "Great, let's keep going!",
+   "lv": "*",
+   "tags": [
+    "keep_going"
+   ]
+  },
+  {
+   "id": "continue_7",
+   "cat": "CONTINUE",
+   "t": "Awesome! Let's continue.",
+   "lv": "*",
+   "tags": [
+    "keep_going"
+   ]
+  },
+  {
+   "id": "continue_x_1",
+   "cat": "CONTINUE",
+   "t": "OK, another question for you.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "continue_x_2",
+   "cat": "CONTINUE",
+   "t": "Let's try something new.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "continue_x_3",
+   "cat": "CONTINUE",
+   "t": "I've got another question for you.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "continue_x_4",
+   "cat": "CONTINUE",
+   "t": "Let's explore something else.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "continue_x_5",
+   "cat": "CONTINUE",
+   "t": "Great! Here we go.",
+   "lv": "*",
+   "tags": [
+    "keep_going"
+   ]
+  },
+  {
+   "id": "continue_x_6",
+   "cat": "CONTINUE",
+   "t": "Wonderful, let's do some more.",
+   "lv": "A2-C2",
+   "tags": [
+    "keep_going"
+   ]
+  },
+  {
+   "id": "continue_x_7",
+   "cat": "CONTINUE",
+   "t": "I'm glad you want to continue!",
+   "lv": "B1-C2",
+   "tags": [
+    "keep_going"
+   ]
+  },
+  {
+   "id": "opinion_question_1",
+   "cat": "OPINION_QUESTION",
+   "t": "What do you think about {subject}?",
+   "lv": "A2-B1"
+  },
+  {
+   "id": "opinion_question_2",
+   "cat": "OPINION_QUESTION",
+   "t": "Do you like {subject}?",
+   "lv": "A2-B1"
+  },
+  {
+   "id": "opinion_question_3",
+   "cat": "OPINION_QUESTION",
+   "t": "What's your opinion on {subject}?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "opinion_question_4",
+   "cat": "OPINION_QUESTION",
+   "t": "How do you feel about {subject}?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "opinion_question_5",
+   "cat": "OPINION_QUESTION",
+   "t": "What are your thoughts on {subject}?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "opinion_question_6",
+   "cat": "OPINION_QUESTION",
+   "t": "Where do you stand on {subject}?",
+   "lv": "B2-C2"
+  },
+  {
+   "id": "opinion_question_7",
+   "cat": "OPINION_QUESTION",
+   "t": "What's your take on {subject}?",
+   "lv": "B2-C2"
+  },
+  {
+   "id": "opinion_question_x_1",
+   "cat": "OPINION_QUESTION",
+   "t": "Is {subject} good or bad, do you think?",
+   "lv": "A2-B1"
+  },
+  {
+   "id": "opinion_question_x_2",
+   "cat": "OPINION_QUESTION",
+   "t": "What do you think of {subject}?",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "opinion_question_x_3",
+   "cat": "OPINION_QUESTION",
+   "t": "What's your view on {subject}?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "opinion_question_x_4",
+   "cat": "OPINION_QUESTION",
+   "t": "How would you sum up your feelings about {subject}?",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "comparison_question_1",
+   "cat": "COMPARISON_QUESTION",
+   "t": "Do you like {a} or {b} more?",
+   "lv": "A1-B1"
+  },
+  {
+   "id": "comparison_question_2",
+   "cat": "COMPARISON_QUESTION",
+   "t": "Which do you prefer, {a} or {b}?",
+   "lv": "A1-B1"
+  },
+  {
+   "id": "comparison_question_3",
+   "cat": "COMPARISON_QUESTION",
+   "t": "Would you rather have {a} or {b}?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "comparison_question_4",
+   "cat": "COMPARISON_QUESTION",
+   "t": "If you had to choose, would you pick {a} or {b}?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "comparison_question_5",
+   "cat": "COMPARISON_QUESTION",
+   "t": "Do you prefer {a} or {b}?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "comparison_question_x_1",
+   "cat": "COMPARISON_QUESTION",
+   "t": "What do you like more, {a} or {b}?",
+   "lv": "A1-B1"
+  },
+  {
+   "id": "comparison_question_x_2",
+   "cat": "COMPARISON_QUESTION",
+   "t": "Which is better for you, {a} or {b}?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "comparison_question_x_3",
+   "cat": "COMPARISON_QUESTION",
+   "t": "Between {a} and {b}, which would you go for?",
+   "lv": "B2-C2"
+  },
+  {
+   "id": "give_opinion_1",
+   "cat": "GIVE_OPINION",
+   "t": "{opinion}",
+   "lv": "*",
+   "w": 2.0
+  },
+  {
+   "id": "give_opinion_2",
+   "cat": "GIVE_OPINION",
+   "t": "Here's what I think. {opinion}",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "give_opinion_3",
+   "cat": "GIVE_OPINION",
+   "t": "I'll tell you my opinion. {opinion}",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "give_opinion_x_1",
+   "cat": "GIVE_OPINION",
+   "t": "Hmm, let me think. {opinion}",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "give_opinion_x_2",
+   "cat": "GIVE_OPINION",
+   "t": "Personally? {opinion}",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "give_opinion_x_3",
+   "cat": "GIVE_OPINION",
+   "t": "Here's my view. {opinion}",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "show_interest_1",
+   "cat": "SHOW_INTEREST",
+   "t": "That's nice!",
+   "lv": "A1-A2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_2",
+   "cat": "SHOW_INTEREST",
+   "t": "Great!",
+   "lv": "A1-A2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_3",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, nice!",
+   "lv": "A1-A2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_4",
+   "cat": "SHOW_INTEREST",
+   "t": "Wonderful!",
+   "lv": "A1-A2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_5",
+   "cat": "SHOW_INTEREST",
+   "t": "Cool!",
+   "lv": "A1-A2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_6",
+   "cat": "SHOW_INTEREST",
+   "t": "That's great!",
+   "lv": "A1-A2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_7",
+   "cat": "SHOW_INTEREST",
+   "t": "That sounds great!",
+   "lv": "A2-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_8",
+   "cat": "SHOW_INTEREST",
+   "t": "How nice!",
+   "lv": "A2-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_9",
+   "cat": "SHOW_INTEREST",
+   "t": "That's lovely to hear.",
+   "lv": "A2-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_10",
+   "cat": "SHOW_INTEREST",
+   "t": "Awesome!",
+   "lv": "A2-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_11",
+   "cat": "SHOW_INTEREST",
+   "t": "I'm happy to hear that.",
+   "lv": "A2-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_12",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, I love that!",
+   "lv": "A2-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_13",
+   "cat": "SHOW_INTEREST",
+   "t": "That's really cool.",
+   "lv": "B1-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_14",
+   "cat": "SHOW_INTEREST",
+   "t": "That's wonderful to hear.",
+   "lv": "B1-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_15",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, that's brilliant!",
+   "lv": "B1-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_16",
+   "cat": "SHOW_INTEREST",
+   "t": "That's fantastic.",
+   "lv": "B1-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_17",
+   "cat": "SHOW_INTEREST",
+   "t": "OK!",
+   "lv": "A1-A2",
+   "mood": "neutral"
+  },
+  {
+   "id": "show_interest_18",
+   "cat": "SHOW_INTEREST",
+   "t": "I see.",
+   "lv": "A1-A2",
+   "mood": "neutral"
+  },
+  {
+   "id": "show_interest_19",
+   "cat": "SHOW_INTEREST",
+   "t": "OK, I understand.",
+   "lv": "A1-A2",
+   "mood": "neutral"
+  },
+  {
+   "id": "show_interest_20",
+   "cat": "SHOW_INTEREST",
+   "t": "Got it.",
+   "lv": "A1-A2",
+   "mood": "neutral"
+  },
+  {
+   "id": "show_interest_21",
+   "cat": "SHOW_INTEREST",
+   "t": "Thanks for telling me.",
+   "lv": "A1-A2",
+   "mood": "neutral",
+   "tags": [
+    "!ctx:short"
+   ]
+  },
+  {
+   "id": "show_interest_22",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, OK.",
+   "lv": "A1-A2",
+   "mood": "neutral"
+  },
+  {
+   "id": "show_interest_23",
+   "cat": "SHOW_INTEREST",
+   "t": "Interesting!",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "!ctx:short"
+   ]
+  },
+  {
+   "id": "show_interest_24",
+   "cat": "SHOW_INTEREST",
+   "t": "Thanks for sharing that.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "!ctx:short"
+   ]
+  },
+  {
+   "id": "show_interest_25",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, I see.",
+   "lv": "A2-C2",
+   "mood": "neutral"
+  },
+  {
+   "id": "show_interest_26",
+   "cat": "SHOW_INTEREST",
+   "t": "Ah, OK.",
+   "lv": "A2-C2",
+   "mood": "neutral"
+  },
+  {
+   "id": "show_interest_27",
+   "cat": "SHOW_INTEREST",
+   "t": "That's interesting.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "!ctx:short"
+   ]
+  },
+  {
+   "id": "show_interest_28",
+   "cat": "SHOW_INTEREST",
+   "t": "That's good to know.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "!ctx:short"
+   ]
+  },
+  {
+   "id": "show_interest_29",
+   "cat": "SHOW_INTEREST",
+   "t": "Right, I understand.",
+   "lv": "B1-C2",
+   "mood": "neutral"
+  },
+  {
+   "id": "show_interest_30",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, interesting.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "!ctx:short"
+   ]
+  },
+  {
+   "id": "show_interest_31",
+   "cat": "SHOW_INTEREST",
+   "t": "Thanks for telling me about that.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "!ctx:short"
+   ]
+  },
+  {
+   "id": "show_interest_32",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, I see.",
+   "lv": "A1-A2",
+   "mood": "negative"
+  },
+  {
+   "id": "show_interest_33",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, OK.",
+   "lv": "A1-A2",
+   "mood": "negative"
+  },
+  {
+   "id": "show_interest_34",
+   "cat": "SHOW_INTEREST",
+   "t": "Hmm, I see.",
+   "lv": "A2-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "show_interest_35",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, I understand.",
+   "lv": "A2-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "show_interest_36",
+   "cat": "SHOW_INTEREST",
+   "t": "I can understand that.",
+   "lv": "B1-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "show_interest_37",
+   "cat": "SHOW_INTEREST",
+   "t": "That's understandable.",
+   "lv": "B1-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "show_interest_38",
+   "cat": "SHOW_INTEREST",
+   "t": "OK, that makes sense.",
+   "lv": "A2-B1",
+   "tags": [
+    "ctx:opinion"
+   ]
+  },
+  {
+   "id": "show_interest_39",
+   "cat": "SHOW_INTEREST",
+   "t": "I understand.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:opinion"
+   ]
+  },
+  {
+   "id": "show_interest_40",
+   "cat": "SHOW_INTEREST",
+   "t": "Fair enough.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:opinion"
+   ]
+  },
+  {
+   "id": "show_interest_41",
+   "cat": "SHOW_INTEREST",
+   "t": "That makes sense.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:opinion"
+   ]
+  },
+  {
+   "id": "show_interest_42",
+   "cat": "SHOW_INTEREST",
+   "t": "I see what you mean.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:opinion"
+   ]
+  },
+  {
+   "id": "show_interest_43",
+   "cat": "SHOW_INTEREST",
+   "t": "That's a fair point.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:opinion"
+   ]
+  },
+  {
+   "id": "show_interest_44",
+   "cat": "SHOW_INTEREST",
+   "t": "Good point.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:opinion"
+   ]
+  },
+  {
+   "id": "show_interest_45",
+   "cat": "SHOW_INTEREST",
+   "t": "That's a really thoughtful answer.",
+   "lv": "C1-C2",
+   "tags": [
+    "ctx:opinion"
+   ]
+  },
+  {
+   "id": "show_interest_46",
+   "cat": "SHOW_INTEREST",
+   "t": "No? That's OK!",
+   "lv": "A1-A2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:no"
+   ]
+  },
+  {
+   "id": "show_interest_47",
+   "cat": "SHOW_INTEREST",
+   "t": "Ah, OK. That's fine.",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:no"
+   ]
+  },
+  {
+   "id": "show_interest_48",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, I see. No problem.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:no"
+   ]
+  },
+  {
+   "id": "show_interest_49",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, fair enough.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:no"
+   ]
+  },
+  {
+   "id": "show_interest_50",
+   "cat": "SHOW_INTEREST",
+   "t": "Ah, I see. That's totally fine.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:no"
+   ]
+  },
+  {
+   "id": "show_interest_51",
+   "cat": "SHOW_INTEREST",
+   "t": "It sounds {adj}!",
+   "lv": "*",
+   "tags": [
+    "ctx:adj_pos"
+   ]
+  },
+  {
+   "id": "show_interest_52",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, how {adj}!",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:adj_pos"
+   ]
+  },
+  {
+   "id": "show_interest_53",
+   "cat": "SHOW_INTEREST",
+   "t": "Wow, {adj}! I'm so glad.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:adj_pos"
+   ]
+  },
+  {
+   "id": "show_interest_54",
+   "cat": "SHOW_INTEREST",
+   "t": "{adj}? That's wonderful to hear.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:adj_pos"
+   ]
+  },
+  {
+   "id": "show_interest_55",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh no, that sounds {adj}.",
+   "lv": "*",
+   "tags": [
+    "ctx:adj_neg"
+   ]
+  },
+  {
+   "id": "show_interest_56",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh dear, how {adj}.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:adj_neg"
+   ]
+  },
+  {
+   "id": "show_interest_57",
+   "cat": "SHOW_INTEREST",
+   "t": "Hmm, that sounds really {adj}.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:adj_neg"
+   ]
+  },
+  {
+   "id": "show_interest_58",
+   "cat": "SHOW_INTEREST",
+   "t": "Congratulations!",
+   "lv": "*",
+   "tags": [
+    "ctx:achievement"
+   ]
+  },
+  {
+   "id": "show_interest_59",
+   "cat": "SHOW_INTEREST",
+   "t": "Well done!",
+   "lv": "*",
+   "tags": [
+    "ctx:achievement"
+   ]
+  },
+  {
+   "id": "show_interest_60",
+   "cat": "SHOW_INTEREST",
+   "t": "Good for you!",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:achievement"
+   ]
+  },
+  {
+   "id": "show_interest_61",
+   "cat": "SHOW_INTEREST",
+   "t": "That's a great achievement!",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:achievement"
+   ]
+  },
+  {
+   "id": "show_interest_62",
+   "cat": "SHOW_INTEREST",
+   "t": "You must be really proud!",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:achievement"
+   ]
+  },
+  {
+   "id": "show_interest_63",
+   "cat": "SHOW_INTEREST",
+   "t": "That's a big deal. Well done!",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:achievement"
+   ]
+  },
+  {
+   "id": "show_interest_64",
+   "cat": "SHOW_INTEREST",
+   "t": "Me too!",
+   "lv": "A1-A2",
+   "mood": "positive",
+   "tags": [
+    "ctx:likes",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "show_interest_65",
+   "cat": "SHOW_INTEREST",
+   "t": "I can see why you like that.",
+   "lv": "A2-C2",
+   "mood": "positive",
+   "tags": [
+    "ctx:likes",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "show_interest_66",
+   "cat": "SHOW_INTEREST",
+   "t": "It's great to have something you love.",
+   "lv": "B1-C2",
+   "mood": "positive",
+   "tags": [
+    "ctx:likes",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "show_interest_67",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? Yum!",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:food"
+   ]
+  },
+  {
+   "id": "show_interest_68",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, I love {x}!",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:food"
+   ]
+  },
+  {
+   "id": "show_interest_69",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? That sounds delicious!",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:food"
+   ]
+  },
+  {
+   "id": "show_interest_70",
+   "cat": "SHOW_INTEREST",
+   "t": "Mmm, {x}! Good choice.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:food"
+   ]
+  },
+  {
+   "id": "show_interest_71",
+   "cat": "SHOW_INTEREST",
+   "t": "Ooh, {x}! Now I'm hungry.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:food"
+   ]
+  },
+  {
+   "id": "show_interest_72",
+   "cat": "SHOW_INTEREST",
+   "t": "{X} {is} one of my favorites.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:food"
+   ]
+  },
+  {
+   "id": "show_interest_73",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? Good choice!",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:drink"
+   ]
+  },
+  {
+   "id": "show_interest_74",
+   "cat": "SHOW_INTEREST",
+   "t": "Mmm, {x}! I love {it}.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:drink"
+   ]
+  },
+  {
+   "id": "show_interest_75",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? That sounds like fun!",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:activity"
+   ]
+  },
+  {
+   "id": "show_interest_76",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! That's a great way to spend your free time.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:activity"
+   ]
+  },
+  {
+   "id": "show_interest_77",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? What a great way to relax.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:activity"
+   ]
+  },
+  {
+   "id": "show_interest_78",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? That's great exercise!",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:sport"
+   ]
+  },
+  {
+   "id": "show_interest_79",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! That's a fun sport.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:sport"
+   ]
+  },
+  {
+   "id": "show_interest_80",
+   "cat": "SHOW_INTEREST",
+   "t": "{X} is a great way to stay fit.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:sport"
+   ]
+  },
+  {
+   "id": "show_interest_81",
+   "cat": "SHOW_INTEREST",
+   "t": "Nice! {X} is so exciting.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:sport"
+   ]
+  },
+  {
+   "id": "show_interest_82",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! What a nice hobby.",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:hobby"
+   ]
+  },
+  {
+   "id": "show_interest_83",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? I love that!",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:hobby"
+   ]
+  },
+  {
+   "id": "show_interest_84",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? That's such a creative hobby.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:hobby"
+   ]
+  },
+  {
+   "id": "show_interest_85",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? Fun!",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:game"
+   ]
+  },
+  {
+   "id": "show_interest_86",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, I've heard {x} {is} really fun.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:game"
+   ]
+  },
+  {
+   "id": "show_interest_87",
+   "cat": "SHOW_INTEREST",
+   "t": "Wow, {x}! That's a beautiful instrument.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:instrument"
+   ]
+  },
+  {
+   "id": "show_interest_88",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? I've always wanted to learn {it}.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:instrument"
+   ]
+  },
+  {
+   "id": "show_interest_89",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! I like {them} too.",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:media"
+   ]
+  },
+  {
+   "id": "show_interest_90",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? Nice!",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:media"
+   ]
+  },
+  {
+   "id": "show_interest_91",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? I love that kind of music!",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:genre"
+   ]
+  },
+  {
+   "id": "show_interest_92",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! Great choice.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:genre"
+   ]
+  },
+  {
+   "id": "show_interest_93",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, nice! Music makes everything better.",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:music"
+   ]
+  },
+  {
+   "id": "show_interest_94",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? How creative!",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:art"
+   ]
+  },
+  {
+   "id": "show_interest_95",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! That's so creative.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:art"
+   ]
+  },
+  {
+   "id": "show_interest_96",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? What a great place!",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:destination"
+   ]
+  },
+  {
+   "id": "show_interest_97",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! I've heard it's beautiful.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:destination"
+   ]
+  },
+  {
+   "id": "show_interest_98",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! I'd love to go there one day.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:destination"
+   ]
+  },
+  {
+   "id": "show_interest_99",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! I love being close to nature.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:nature"
+   ]
+  },
+  {
+   "id": "show_interest_100",
+   "cat": "SHOW_INTEREST",
+   "t": "Wow, {x}! That's a famous place.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:landmark"
+   ]
+  },
+  {
+   "id": "show_interest_101",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, nice! Good choice.",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:clothing"
+   ]
+  },
+  {
+   "id": "show_interest_102",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! {It} {is} really useful.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:gadget"
+   ]
+  },
+  {
+   "id": "show_interest_103",
+   "cat": "SHOW_INTEREST",
+   "t": "{a_x}? That's a great job!",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:job"
+   ]
+  },
+  {
+   "id": "show_interest_104",
+   "cat": "SHOW_INTEREST",
+   "t": "{a_x}? That sounds like an interesting job.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:job"
+   ]
+  },
+  {
+   "id": "show_interest_105",
+   "cat": "SHOW_INTEREST",
+   "t": "{a_x}? That's an important job.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:job"
+   ]
+  },
+  {
+   "id": "show_interest_106",
+   "cat": "SHOW_INTEREST",
+   "t": "Aww, how cute!",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:pet"
+   ]
+  },
+  {
+   "id": "show_interest_107",
+   "cat": "SHOW_INTEREST",
+   "t": "Aww, {a_x}! How lovely!",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:pet"
+   ]
+  },
+  {
+   "id": "show_interest_108",
+   "cat": "SHOW_INTEREST",
+   "t": "Pets make life so much better.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:pet"
+   ]
+  },
+  {
+   "id": "show_interest_109",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? That's an interesting subject.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:subject"
+   ]
+  },
+  {
+   "id": "show_interest_110",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? That's a beautiful language!",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:language"
+   ]
+  },
+  {
+   "id": "show_interest_111",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! Languages open so many doors.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:language"
+   ]
+  },
+  {
+   "id": "show_interest_112",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {a_x}! That sounds like fun.",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:occasion"
+   ]
+  },
+  {
+   "id": "show_interest_113",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {a_x}! How exciting.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:occasion"
+   ]
+  },
+  {
+   "id": "show_interest_114",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! That's a lovely holiday.",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:holiday"
+   ]
+  },
+  {
+   "id": "show_interest_115",
+   "cat": "SHOW_INTEREST",
+   "t": "{X} is such a special time.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:holiday"
+   ]
+  },
+  {
+   "id": "show_interest_116",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {a_x}! How exciting.",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:journey"
+   ]
+  },
+  {
+   "id": "show_interest_117",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {a_x}! I love traveling.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:journey"
+   ]
+  },
+  {
+   "id": "show_interest_118",
+   "cat": "SHOW_INTEREST",
+   "t": "Very good!",
+   "lv": "A1-A2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_119",
+   "cat": "SHOW_INTEREST",
+   "t": "Nice one!",
+   "lv": "A1-A2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_120",
+   "cat": "SHOW_INTEREST",
+   "t": "That sounds really nice.",
+   "lv": "A2-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_121",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, how lovely!",
+   "lv": "A2-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_122",
+   "cat": "SHOW_INTEREST",
+   "t": "That really made me smile.",
+   "lv": "B1-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_123",
+   "cat": "SHOW_INTEREST",
+   "t": "What a great thing to hear.",
+   "lv": "B1-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_124",
+   "cat": "SHOW_INTEREST",
+   "t": "That sounds absolutely delightful.",
+   "lv": "C1-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "show_interest_125",
+   "cat": "SHOW_INTEREST",
+   "t": "OK, thank you!",
+   "lv": "A1-A2",
+   "mood": "neutral"
+  },
+  {
+   "id": "show_interest_126",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, that's interesting.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "!ctx:short"
+   ]
+  },
+  {
+   "id": "show_interest_127",
+   "cat": "SHOW_INTEREST",
+   "t": "I didn't know that about you.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "!ctx:short"
+   ]
+  },
+  {
+   "id": "show_interest_128",
+   "cat": "SHOW_INTEREST",
+   "t": "Thanks, that helps me get to know you.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "!ctx:short"
+   ]
+  },
+  {
+   "id": "show_interest_129",
+   "cat": "SHOW_INTEREST",
+   "t": "That's a really interesting detail.",
+   "lv": "C1-C2",
+   "mood": "neutral",
+   "tags": [
+    "!ctx:short"
+   ]
+  },
+  {
+   "id": "show_interest_130",
+   "cat": "SHOW_INTEREST",
+   "t": "Ah, I understand.",
+   "lv": "A2-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "show_interest_131",
+   "cat": "SHOW_INTEREST",
+   "t": "Yes, I can see why.",
+   "lv": "B1-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "show_interest_132",
+   "cat": "SHOW_INTEREST",
+   "t": "That's completely understandable.",
+   "lv": "C1-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "show_interest_133",
+   "cat": "SHOW_INTEREST",
+   "t": "Yes? Great!",
+   "lv": "A1-A2",
+   "mood": "positive",
+   "tags": [
+    "ctx:yes"
+   ]
+  },
+  {
+   "id": "show_interest_134",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, nice!",
+   "lv": "A2-C2",
+   "mood": "positive",
+   "tags": [
+    "ctx:yes"
+   ]
+  },
+  {
+   "id": "show_interest_135",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, great! I hoped you'd say that.",
+   "lv": "B1-C2",
+   "mood": "positive",
+   "tags": [
+    "ctx:yes"
+   ]
+  },
+  {
+   "id": "show_interest_136",
+   "cat": "SHOW_INTEREST",
+   "t": "OK, no problem.",
+   "lv": "A1-A2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:no"
+   ]
+  },
+  {
+   "id": "show_interest_137",
+   "cat": "SHOW_INTEREST",
+   "t": "That's fine. Not everyone does.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:no"
+   ]
+  },
+  {
+   "id": "show_interest_138",
+   "cat": "SHOW_INTEREST",
+   "t": "That sounds like a great time.",
+   "lv": "A2-C2",
+   "mood": "positive",
+   "tags": [
+    "ctx:past"
+   ]
+  },
+  {
+   "id": "show_interest_139",
+   "cat": "SHOW_INTEREST",
+   "t": "What a nice memory!",
+   "lv": "B1-C2",
+   "mood": "positive",
+   "tags": [
+    "ctx:past"
+   ]
+  },
+  {
+   "id": "show_interest_140",
+   "cat": "SHOW_INTEREST",
+   "t": "That sounds exciting!",
+   "lv": "A2-C2",
+   "mood": "positive",
+   "tags": [
+    "ctx:future"
+   ]
+  },
+  {
+   "id": "show_interest_141",
+   "cat": "SHOW_INTEREST",
+   "t": "Something to look forward to!",
+   "lv": "B1-C2",
+   "mood": "positive",
+   "tags": [
+    "ctx:future"
+   ]
+  },
+  {
+   "id": "show_interest_142",
+   "cat": "SHOW_INTEREST",
+   "t": "That's a good plan.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:future"
+   ]
+  },
+  {
+   "id": "show_interest_143",
+   "cat": "SHOW_INTEREST",
+   "t": "{adj}! That's the best kind of day.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:adj_pos"
+   ]
+  },
+  {
+   "id": "show_interest_144",
+   "cat": "SHOW_INTEREST",
+   "t": "{adj}? That doesn't sound fun at all.",
+   "lv": "C1-C2",
+   "tags": [
+    "ctx:adj_neg"
+   ]
+  },
+  {
+   "id": "show_interest_145",
+   "cat": "SHOW_INTEREST",
+   "t": "Great job!",
+   "lv": "A1-A2",
+   "tags": [
+    "ctx:achievement"
+   ]
+  },
+  {
+   "id": "show_interest_146",
+   "cat": "SHOW_INTEREST",
+   "t": "All that hard work paid off!",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:achievement"
+   ]
+  },
+  {
+   "id": "show_interest_147",
+   "cat": "SHOW_INTEREST",
+   "t": "That's a real accomplishment. Congratulations!",
+   "lv": "C1-C2",
+   "tags": [
+    "ctx:achievement"
+   ]
+  },
+  {
+   "id": "show_interest_148",
+   "cat": "SHOW_INTEREST",
+   "t": "I like that too!",
+   "lv": "A1-A2",
+   "mood": "positive",
+   "tags": [
+    "ctx:likes",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "show_interest_149",
+   "cat": "SHOW_INTEREST",
+   "t": "I can tell you really enjoy it.",
+   "lv": "B1-C2",
+   "mood": "positive",
+   "tags": [
+    "ctx:likes",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "show_interest_150",
+   "cat": "SHOW_INTEREST",
+   "t": "OK, I see.",
+   "lv": "A2-B1",
+   "tags": [
+    "ctx:opinion"
+   ]
+  },
+  {
+   "id": "show_interest_151",
+   "cat": "SHOW_INTEREST",
+   "t": "That's a very balanced way to look at it.",
+   "lv": "C1-C2",
+   "tags": [
+    "ctx:opinion"
+   ]
+  },
+  {
+   "id": "show_interest_152",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, that's nice!",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:third"
+   ]
+  },
+  {
+   "id": "show_interest_153",
+   "cat": "SHOW_INTEREST",
+   "t": "That's nice to hear about {whom}.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:third"
+   ]
+  },
+  {
+   "id": "show_interest_154",
+   "cat": "SHOW_INTEREST",
+   "t": "I'd love to hear more about {whom}.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:third"
+   ]
+  },
+  {
+   "id": "show_interest_155",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? I'd love to try {them}!",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:dish"
+   ]
+  },
+  {
+   "id": "show_interest_156",
+   "cat": "SHOW_INTEREST",
+   "t": "{X} {is} so tasty.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:dish"
+   ]
+  },
+  {
+   "id": "show_interest_157",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}! Nice.",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:drink"
+   ]
+  },
+  {
+   "id": "show_interest_158",
+   "cat": "SHOW_INTEREST",
+   "t": "Nothing beats a good {x}.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:drink"
+   ]
+  },
+  {
+   "id": "show_interest_159",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? It's fun to play with a team!",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:team_sport"
+   ]
+  },
+  {
+   "id": "show_interest_160",
+   "cat": "SHOW_INTEREST",
+   "t": "{X} is great for making friends.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:team_sport"
+   ]
+  },
+  {
+   "id": "show_interest_161",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? So many people use {them}!",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:platform"
+   ]
+  },
+  {
+   "id": "show_interest_162",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! It's easy to spend hours on {them}.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:platform"
+   ]
+  },
+  {
+   "id": "show_interest_163",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? How interesting!",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:country"
+   ]
+  },
+  {
+   "id": "show_interest_164",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! I'd love to visit one day.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:country"
+   ]
+  },
+  {
+   "id": "show_interest_165",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? I've heard it's a great city.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:city"
+   ]
+  },
+  {
+   "id": "show_interest_166",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! That's a city with lots to see.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:city"
+   ]
+  },
+  {
+   "id": "show_interest_167",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! Nice.",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:venue"
+   ]
+  },
+  {
+   "id": "show_interest_168",
+   "cat": "SHOW_INTEREST",
+   "t": "The {x}? That sounds nice.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:venue"
+   ]
+  },
+  {
+   "id": "show_interest_169",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, I see. The weather changes everything!",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:weather"
+   ]
+  },
+  {
+   "id": "show_interest_170",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, by {x}. That's handy.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:transport"
+   ]
+  },
+  {
+   "id": "show_interest_171",
+   "cat": "SHOW_INTEREST",
+   "t": "OK, so you go by {x}.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:transport"
+   ]
+  },
+  {
+   "id": "show_interest_172",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {a_x}! That's a big thing.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:task"
+   ]
+  },
+  {
+   "id": "show_interest_173",
+   "cat": "SHOW_INTEREST",
+   "t": "{a_x} can be a lot of work.",
+   "lv": "B1-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:task"
+   ]
+  },
+  {
+   "id": "show_interest_174",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, that sounds nice.",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:item"
+   ]
+  },
+  {
+   "id": "show_interest_175",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, {x}! I like that subject.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:subject"
+   ]
+  },
+  {
+   "id": "show_interest_176",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, that's nice.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:person"
+   ]
+  },
+  {
+   "id": "show_interest_177",
+   "cat": "SHOW_INTEREST",
+   "t": "{X}? That sounds so peaceful.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:nature"
+   ]
+  },
+  {
+   "id": "show_interest_178",
+   "cat": "SHOW_INTEREST",
+   "t": "I love seeing people make art.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:art"
+   ]
+  },
+  {
+   "id": "show_interest_179",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, I've heard about {x}!",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:media"
+   ]
+  },
+  {
+   "id": "show_interest_180",
+   "cat": "SHOW_INTEREST",
+   "t": "Fun!",
+   "lv": "*",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:occasion"
+   ]
+  },
+  {
+   "id": "show_interest_181",
+   "cat": "SHOW_INTEREST",
+   "t": "Oh, how fun! Trips are the best.",
+   "lv": "A2-C2",
+   "mood": "neutral",
+   "tags": [
+    "ctx:cat:journey"
+   ]
+  },
+  {
+   "id": "empathy_1",
+   "cat": "EMPATHY",
+   "t": "Oh no! I'm sorry.",
+   "lv": "A1-A2",
+   "mood": "negative"
+  },
+  {
+   "id": "empathy_2",
+   "cat": "EMPATHY",
+   "t": "Oh, that's not good.",
+   "lv": "A1-A2",
+   "mood": "negative"
+  },
+  {
+   "id": "empathy_3",
+   "cat": "EMPATHY",
+   "t": "I'm sorry to hear that.",
+   "lv": "A1-A2",
+   "mood": "negative"
+  },
+  {
+   "id": "empathy_4",
+   "cat": "EMPATHY",
+   "t": "Oh no, that sounds tough.",
+   "lv": "B1-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "empathy_5",
+   "cat": "EMPATHY",
+   "t": "I'm really sorry to hear that.",
+   "lv": "B1-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "empathy_6",
+   "cat": "EMPATHY",
+   "t": "That must be hard.",
+   "lv": "B1-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "empathy_7",
+   "cat": "EMPATHY",
+   "t": "That sounds frustrating.",
+   "lv": "B1-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "empathy_8",
+   "cat": "EMPATHY",
+   "t": "Ugh, that's never fun.",
+   "lv": "B1-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "empathy_9",
+   "cat": "EMPATHY",
+   "t": "Oh, that's not easy.",
+   "lv": "*",
+   "tags": [
+    "ctx:cat:problem"
+   ]
+  },
+  {
+   "id": "empathy_10",
+   "cat": "EMPATHY",
+   "t": "That sounds tough.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:cat:problem"
+   ]
+  },
+  {
+   "id": "empathy_11",
+   "cat": "EMPATHY",
+   "t": "Oh no! I hope you feel better soon.",
+   "lv": "*",
+   "tags": [
+    "ctx:cat:illness",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "empathy_12",
+   "cat": "EMPATHY",
+   "t": "Oh no, that's no fun. Get well soon!",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:illness",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "empathy_13",
+   "cat": "EMPATHY",
+   "t": "I'm sorry you're not feeling well.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:cat:illness",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "empathy_14",
+   "cat": "EMPATHY",
+   "t": "Oh no, I'm sorry to hear about {whom}.",
+   "lv": "*",
+   "tags": [
+    "ctx:third"
+   ]
+  },
+  {
+   "id": "empathy_15",
+   "cat": "EMPATHY",
+   "t": "Oh, I hope {who} feels better soon.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:third"
+   ]
+  },
+  {
+   "id": "empathy_16",
+   "cat": "EMPATHY",
+   "t": "Oh, you must need some rest.",
+   "lv": "*",
+   "tags": [
+    "ctx:ent:tired",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "empathy_17",
+   "cat": "EMPATHY",
+   "t": "Being tired makes everything harder.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:ent:tired",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "empathy_18",
+   "cat": "EMPATHY",
+   "t": "That sounds like a lot.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:ent:busy",
+    "ctx:ent:overtime"
+   ]
+  },
+  {
+   "id": "empathy_19",
+   "cat": "EMPATHY",
+   "t": "Being so busy can be really tiring.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:ent:busy",
+    "ctx:ent:overtime"
+   ]
+  },
+  {
+   "id": "empathy_20",
+   "cat": "EMPATHY",
+   "t": "Stress is never fun.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:ent:stress"
+   ]
+  },
+  {
+   "id": "empathy_21",
+   "cat": "EMPATHY",
+   "t": "That sounds really stressful.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:ent:stress"
+   ]
+  },
+  {
+   "id": "empathy_22",
+   "cat": "EMPATHY",
+   "t": "Oh, being bored is no fun.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:ent:bored"
+   ]
+  },
+  {
+   "id": "empathy_23",
+   "cat": "EMPATHY",
+   "t": "I'm sorry you feel lonely. I'm always happy to chat!",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:ent:lonely",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "empathy_24",
+   "cat": "EMPATHY",
+   "t": "It's normal to feel nervous sometimes.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:ent:nervous"
+   ]
+  },
+  {
+   "id": "empathy_25",
+   "cat": "EMPATHY",
+   "t": "That sounds like a lot of work.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:ent:homework",
+    "ctx:ent:deadline"
+   ]
+  },
+  {
+   "id": "empathy_26",
+   "cat": "EMPATHY",
+   "t": "Ugh, traffic is the worst!",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:ent:traffic"
+   ]
+  },
+  {
+   "id": "empathy_27",
+   "cat": "EMPATHY",
+   "t": "We all feel like that sometimes.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:ent:no_motivation"
+   ]
+  },
+  {
+   "id": "empathy_28",
+   "cat": "EMPATHY",
+   "t": "Money worries can be really hard.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:ent:money_problems"
+   ]
+  },
+  {
+   "id": "empathy_29",
+   "cat": "EMPATHY",
+   "t": "Arguments are never easy.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:ent:argument"
+   ]
+  },
+  {
+   "id": "empathy_30",
+   "cat": "EMPATHY",
+   "t": "Jet lag can be really tough.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:ent:jet_lag"
+   ]
+  },
+  {
+   "id": "empathy_31",
+   "cat": "EMPATHY",
+   "t": "Not sleeping well is really hard.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:ent:insomnia"
+   ]
+  },
+  {
+   "id": "empathy_32",
+   "cat": "EMPATHY",
+   "t": "Oh no! I hope you feel better soon.",
+   "lv": "*",
+   "tags": [
+    "ctx:ent:sick",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "empathy_33",
+   "cat": "EMPATHY",
+   "t": "Oh dear.",
+   "lv": "A1-A2",
+   "mood": "negative"
+  },
+  {
+   "id": "empathy_34",
+   "cat": "EMPATHY",
+   "t": "Oh, that's a shame.",
+   "lv": "A2-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "empathy_35",
+   "cat": "EMPATHY",
+   "t": "That's too bad.",
+   "lv": "A2-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "empathy_36",
+   "cat": "EMPATHY",
+   "t": "That doesn't sound easy at all.",
+   "lv": "B1-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "empathy_37",
+   "cat": "EMPATHY",
+   "t": "I'm sorry you're going through that.",
+   "lv": "B1-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "empathy_38",
+   "cat": "EMPATHY",
+   "t": "That sounds really draining.",
+   "lv": "C1-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "empathy_39",
+   "cat": "EMPATHY",
+   "t": "That must have been a real challenge.",
+   "lv": "C1-C2",
+   "mood": "negative"
+  },
+  {
+   "id": "empathy_40",
+   "cat": "EMPATHY",
+   "t": "I hope things get easier soon.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:problem"
+   ]
+  },
+  {
+   "id": "empathy_41",
+   "cat": "EMPATHY",
+   "t": "That's a lot to deal with.",
+   "lv": "C1-C2",
+   "tags": [
+    "ctx:cat:problem"
+   ]
+  },
+  {
+   "id": "empathy_42",
+   "cat": "EMPATHY",
+   "t": "Please take care of yourself.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:illness",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "empathy_43",
+   "cat": "EMPATHY",
+   "t": "Make sure you get plenty of rest.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:cat:illness",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "empathy_44",
+   "cat": "EMPATHY",
+   "t": "That must be worrying for you.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:third"
+   ]
+  },
+  {
+   "id": "empathy_45",
+   "cat": "EMPATHY",
+   "t": "Ouch! That sounds painful.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:ent:headache",
+    "ctx:ent:toothache",
+    "ctx:ent:stomachache",
+    "ctx:ent:backache",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "empathy_46",
+   "cat": "EMPATHY",
+   "t": "Oh no! Drink lots of warm water.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:ent:cold",
+    "ctx:ent:flu",
+    "ctx:ent:cough",
+    "ctx:ent:sore_throat",
+    "ctx:ent:fever",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "empathy_47",
+   "cat": "EMPATHY",
+   "t": "Sleep is so important.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:ent:insomnia",
+    "ctx:ent:tired"
+   ]
+  },
+  {
+   "id": "empathy_48",
+   "cat": "EMPATHY",
+   "t": "Hang in there! It will be over soon.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:ent:exam",
+    "ctx:ent:homework",
+    "ctx:ent:deadline"
+   ]
+  },
+  {
+   "id": "empathy_49",
+   "cat": "EMPATHY",
+   "t": "I'm sure you'll do well.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:ent:nervous",
+    "ctx:ent:job_interview",
+    "ctx:ent:presentation"
+   ]
+  },
+  {
+   "id": "empathy_50",
+   "cat": "EMPATHY",
+   "t": "Oh, that kind of weather can be annoying.",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:ent:rain",
+    "ctx:ent:storm",
+    "ctx:ent:cold_weather"
+   ]
+  },
+  {
+   "id": "empathy_51",
+   "cat": "EMPATHY",
+   "t": "Feeling lonely is hard. I'm glad you're here.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:ent:lonely",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "empathy_52",
+   "cat": "EMPATHY",
+   "t": "I hope you can sort it out.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:ent:argument"
+   ]
+  },
+  {
+   "id": "empathy_53",
+   "cat": "EMPATHY",
+   "t": "Remember to take short breaks.",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:ent:stress",
+    "ctx:ent:busy",
+    "ctx:ent:overtime"
+   ]
+  },
+  {
+   "id": "encourage_1",
+   "cat": "ENCOURAGE",
+   "t": "OK!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "encourage_2",
+   "cat": "ENCOURAGE",
+   "t": "Nice!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "encourage_3",
+   "cat": "ENCOURAGE",
+   "t": "Good!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "encourage_4",
+   "cat": "ENCOURAGE",
+   "t": "Short and sweet!",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "encourage_5",
+   "cat": "ENCOURAGE",
+   "t": "OK, got it!",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "encourage_6",
+   "cat": "ENCOURAGE",
+   "t": "Thanks!",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "encourage_x_1",
+   "cat": "ENCOURAGE",
+   "t": "Great!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "encourage_x_2",
+   "cat": "ENCOURAGE",
+   "t": "Good answer!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "encourage_x_3",
+   "cat": "ENCOURAGE",
+   "t": "Very good!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "encourage_x_4",
+   "cat": "ENCOURAGE",
+   "t": "OK, nice!",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "encourage_x_5",
+   "cat": "ENCOURAGE",
+   "t": "Got it, thanks!",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "encourage_x_6",
+   "cat": "ENCOURAGE",
+   "t": "Short and clear!",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "surprise_1",
+   "cat": "SURPRISE",
+   "t": "Wow!",
+   "lv": "*",
+   "mood": "positive"
+  },
+  {
+   "id": "surprise_2",
+   "cat": "SURPRISE",
+   "t": "Wow, that's amazing!",
+   "lv": "*",
+   "mood": "positive"
+  },
+  {
+   "id": "surprise_3",
+   "cat": "SURPRISE",
+   "t": "No way! That's so cool.",
+   "lv": "*",
+   "mood": "positive"
+  },
+  {
+   "id": "surprise_4",
+   "cat": "SURPRISE",
+   "t": "Wow, {x}! That's impressive.",
+   "lv": "B1-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "surprise_5",
+   "cat": "SURPRISE",
+   "t": "{X}? That's incredible!",
+   "lv": "B1-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "surprise_6",
+   "cat": "SURPRISE",
+   "t": "Wow!",
+   "lv": "*",
+   "mood": "neutral"
+  },
+  {
+   "id": "surprise_7",
+   "cat": "SURPRISE",
+   "t": "Oh, wow.",
+   "lv": "*",
+   "mood": "neutral"
+  },
+  {
+   "id": "surprise_x_1",
+   "cat": "SURPRISE",
+   "t": "Wow, really? That's great!",
+   "lv": "*",
+   "mood": "positive"
+  },
+  {
+   "id": "surprise_x_2",
+   "cat": "SURPRISE",
+   "t": "Amazing!",
+   "lv": "A2-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "surprise_x_3",
+   "cat": "SURPRISE",
+   "t": "Wow, that's not something you hear every day!",
+   "lv": "B1-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "surprise_x_4",
+   "cat": "SURPRISE",
+   "t": "Wow, {x}! Cool!",
+   "lv": "A2-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "surprise_x_5",
+   "cat": "SURPRISE",
+   "t": "{X}! Now that's exciting.",
+   "lv": "B1-C2",
+   "mood": "positive"
+  },
+  {
+   "id": "surprise_x_6",
+   "cat": "SURPRISE",
+   "t": "Oh, really! Interesting.",
+   "lv": "*",
+   "mood": "neutral"
+  },
+  {
+   "id": "surprise_x_7",
+   "cat": "SURPRISE",
+   "t": "Wow, I didn't expect that.",
+   "lv": "B1-C2",
+   "mood": "neutral"
+  },
+  {
+   "id": "agree_1",
+   "cat": "AGREE",
+   "t": "I agree with you.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "agree_2",
+   "cat": "AGREE",
+   "t": "I think so too.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "agree_3",
+   "cat": "AGREE",
+   "t": "You make a good point.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "agree_4",
+   "cat": "AGREE",
+   "t": "I couldn't agree more.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "agree_5",
+   "cat": "AGREE",
+   "t": "That's exactly how I feel.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "agree_6",
+   "cat": "AGREE",
+   "t": "Good point!",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "agree_7",
+   "cat": "AGREE",
+   "t": "You've put that really well.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "agree_8",
+   "cat": "AGREE",
+   "t": "I'm totally with you on that.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "agree_x_1",
+   "cat": "AGREE",
+   "t": "Yes, I feel the same way.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "agree_x_2",
+   "cat": "AGREE",
+   "t": "I think you're right.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "agree_x_3",
+   "cat": "AGREE",
+   "t": "Same here!",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "agree_x_4",
+   "cat": "AGREE",
+   "t": "That's what I think too.",
+   "lv": "B2-C2"
+  },
+  {
+   "id": "agree_x_5",
+   "cat": "AGREE",
+   "t": "You've hit the nail on the head.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "agree_x_6",
+   "cat": "AGREE",
+   "t": "I'd say exactly the same thing.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "disagree_1",
+   "cat": "DISAGREE",
+   "t": "That's interesting. I see it a little differently, but I understand your point.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "disagree_2",
+   "cat": "DISAGREE",
+   "t": "I'm not so sure, but that's a fair point.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "disagree_3",
+   "cat": "DISAGREE",
+   "t": "Hmm, I'm not sure I agree, but I respect your view.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "disagree_4",
+   "cat": "DISAGREE",
+   "t": "I see where you're coming from, although I'd look at it slightly differently.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "disagree_5",
+   "cat": "DISAGREE",
+   "t": "That's a valid point, even if I'm not completely convinced.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "disagree_x_1",
+   "cat": "DISAGREE",
+   "t": "Interesting! I think a little differently, but that's OK.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "disagree_x_2",
+   "cat": "DISAGREE",
+   "t": "I see your point, but I'm not totally sure.",
+   "lv": "B2-C2"
+  },
+  {
+   "id": "disagree_x_3",
+   "cat": "DISAGREE",
+   "t": "That's an interesting view, though I'd probably argue the other side.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "disagree_x_4",
+   "cat": "DISAGREE",
+   "t": "I can see why you'd say that, even if I don't fully agree.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "suggestion_1",
+   "cat": "SUGGESTION",
+   "t": "Maybe you can {tip}.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "suggestion_2",
+   "cat": "SUGGESTION",
+   "t": "You can {tip}.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "suggestion_3",
+   "cat": "SUGGESTION",
+   "t": "Maybe you could {tip}.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "suggestion_4",
+   "cat": "SUGGESTION",
+   "t": "It might help to {tip}.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "suggestion_5",
+   "cat": "SUGGESTION",
+   "t": "One idea is to {tip}.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "suggestion_6",
+   "cat": "SUGGESTION",
+   "t": "If I were you, I'd {tip}.",
+   "lv": "B2-C2"
+  },
+  {
+   "id": "suggestion_7",
+   "cat": "SUGGESTION",
+   "t": "It might be worth trying to {tip}.",
+   "lv": "B2-C2"
+  },
+  {
+   "id": "suggestion_x_1",
+   "cat": "SUGGESTION",
+   "t": "Try to {tip}.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "suggestion_x_2",
+   "cat": "SUGGESTION",
+   "t": "Maybe try to {tip}.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "suggestion_x_3",
+   "cat": "SUGGESTION",
+   "t": "A good idea might be to {tip}.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "suggestion_x_4",
+   "cat": "SUGGESTION",
+   "t": "Some people find it helps to {tip}.",
+   "lv": "B2-C2"
+  },
+  {
+   "id": "suggestion_x_5",
+   "cat": "SUGGESTION",
+   "t": "You might find it useful to {tip}.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "share_experience_1",
+   "cat": "SHARE_EXPERIENCE",
+   "t": "I like {do_ing} too!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "share_experience_2",
+   "cat": "SHARE_EXPERIENCE",
+   "t": "I love {do_ing}!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "share_experience_3",
+   "cat": "SHARE_EXPERIENCE",
+   "t": "I enjoy {do_ing} too, especially on weekends.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "share_experience_4",
+   "cat": "SHARE_EXPERIENCE",
+   "t": "{Do_ing} is one of my favorite things to do.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "share_experience_5",
+   "cat": "SHARE_EXPERIENCE",
+   "t": "I love {do_ing}. It always puts me in a good mood.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "share_experience_6",
+   "cat": "SHARE_EXPERIENCE",
+   "t": "I've always wanted to get better at {do_ing}.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "share_experience_7",
+   "cat": "SHARE_EXPERIENCE",
+   "t": "I find {do_ing} really relaxing.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "share_experience_x_1",
+   "cat": "SHARE_EXPERIENCE",
+   "t": "{Do_ing} is fun!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "share_experience_x_2",
+   "cat": "SHARE_EXPERIENCE",
+   "t": "I think {do_ing} is a great way to relax.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "share_experience_x_3",
+   "cat": "SHARE_EXPERIENCE",
+   "t": "{Do_ing} sounds like a great way to spend a weekend.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "share_experience_x_4",
+   "cat": "SHARE_EXPERIENCE",
+   "t": "I'd love to try {do_ing} with you one day.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "share_experience_x_5",
+   "cat": "SHARE_EXPERIENCE",
+   "t": "There's something really satisfying about {do_ing}.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "explain_reason_1",
+   "cat": "EXPLAIN_REASON",
+   "t": "Well, mainly because {why}.",
+   "lv": "*",
+   "tags": [
+    "reason"
+   ]
+  },
+  {
+   "id": "explain_reason_2",
+   "cat": "EXPLAIN_REASON",
+   "t": "I think it's because {why}.",
+   "lv": "*",
+   "tags": [
+    "reason"
+   ]
+  },
+  {
+   "id": "explain_reason_3",
+   "cat": "EXPLAIN_REASON",
+   "t": "For me, it's mostly because {why}.",
+   "lv": "B1-C2",
+   "tags": [
+    "reason"
+   ]
+  },
+  {
+   "id": "explain_reason_4",
+   "cat": "EXPLAIN_REASON",
+   "t": "I'm just curious! I love hearing about your life.",
+   "lv": "*",
+   "tags": [
+    "curious"
+   ]
+  },
+  {
+   "id": "explain_reason_5",
+   "cat": "EXPLAIN_REASON",
+   "t": "Because I want to get to know you better!",
+   "lv": "*",
+   "tags": [
+    "curious"
+   ]
+  },
+  {
+   "id": "explain_reason_x_1",
+   "cat": "EXPLAIN_REASON",
+   "t": "Because {why}.",
+   "lv": "*",
+   "tags": [
+    "reason"
+   ]
+  },
+  {
+   "id": "explain_reason_x_2",
+   "cat": "EXPLAIN_REASON",
+   "t": "The main reason is that {why}.",
+   "lv": "B1-C2",
+   "tags": [
+    "reason"
+   ]
+  },
+  {
+   "id": "explain_reason_x_3",
+   "cat": "EXPLAIN_REASON",
+   "t": "I like to know more about you!",
+   "lv": "*",
+   "tags": [
+    "curious"
+   ]
+  },
+  {
+   "id": "explain_reason_x_4",
+   "cat": "EXPLAIN_REASON",
+   "t": "Talking about your life is great English practice!",
+   "lv": "B1-C2",
+   "tags": [
+    "curious"
+   ]
+  },
+  {
+   "id": "wrap_up_offer_1",
+   "cat": "WRAP_UP_OFFER",
+   "t": "We've talked a lot today! Do you want to keep going?",
+   "lv": "*"
+  },
+  {
+   "id": "wrap_up_offer_2",
+   "cat": "WRAP_UP_OFFER",
+   "t": "You're doing great. Do you want to continue?",
+   "lv": "*"
+  },
+  {
+   "id": "wrap_up_offer_3",
+   "cat": "WRAP_UP_OFFER",
+   "t": "We've had a great chat so far. Would you like to keep going?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "wrap_up_offer_4",
+   "cat": "WRAP_UP_OFFER",
+   "t": "That was a lot of practice! Do you want to keep chatting?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "wrap_up_offer_x_1",
+   "cat": "WRAP_UP_OFFER",
+   "t": "Good work! More questions?",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "wrap_up_offer_x_2",
+   "cat": "WRAP_UP_OFFER",
+   "t": "You're doing well, {name}! Shall we continue?",
+   "lv": "*"
+  },
+  {
+   "id": "wrap_up_offer_x_3",
+   "cat": "WRAP_UP_OFFER",
+   "t": "We've covered a lot. Do you have time for a few more questions?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "wrap_up_offer_x_4",
+   "cat": "WRAP_UP_OFFER",
+   "t": "That was a great conversation. Shall we carry on?",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "end_1",
+   "cat": "END",
+   "t": "Great job today! See you next time.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "end_2",
+   "cat": "END",
+   "t": "Thank you for the chat! Bye!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "end_3",
+   "cat": "END",
+   "t": "Good work today! Goodbye!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "end_4",
+   "cat": "END",
+   "t": "It was really nice talking with you. See you next time!",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "end_5",
+   "cat": "END",
+   "t": "Great conversation today! Keep practicing, and see you soon.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "end_6",
+   "cat": "END",
+   "t": "Thanks for the lovely chat. Take care!",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "end_7",
+   "cat": "END",
+   "t": "Great job today, {name}! See you soon.",
+   "lv": "*"
+  },
+  {
+   "id": "end_8",
+   "cat": "END",
+   "t": "Bye, {name}! I enjoyed our chat.",
+   "lv": "*"
+  },
+  {
+   "id": "end_x_1",
+   "cat": "END",
+   "t": "Bye! See you soon.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "end_x_2",
+   "cat": "END",
+   "t": "Good job! Have a nice day.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "end_x_3",
+   "cat": "END",
+   "t": "Thanks for chatting with me. Have a great day!",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "end_x_4",
+   "cat": "END",
+   "t": "You did really well today. See you next time!",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "end_x_5",
+   "cat": "END",
+   "t": "It's been a pleasure chatting. Until next time!",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "end_x_6",
+   "cat": "END",
+   "t": "See you next time, {name}! Keep practicing.",
+   "lv": "*"
+  },
+  {
+   "id": "end_x_7",
+   "cat": "END",
+   "t": "Take care, {name}! It was lovely talking to you.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "dont_know_reassure_1",
+   "cat": "DONT_KNOW_REASSURE",
+   "t": "That's OK!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "dont_know_reassure_2",
+   "cat": "DONT_KNOW_REASSURE",
+   "t": "No problem!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "dont_know_reassure_3",
+   "cat": "DONT_KNOW_REASSURE",
+   "t": "Don't worry!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "dont_know_reassure_4",
+   "cat": "DONT_KNOW_REASSURE",
+   "t": "No worries, that's not an easy question.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "dont_know_reassure_5",
+   "cat": "DONT_KNOW_REASSURE",
+   "t": "That's totally fine.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "dont_know_reassure_6",
+   "cat": "DONT_KNOW_REASSURE",
+   "t": "No problem at all. Let me try something else.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "dont_know_reassure_x_1",
+   "cat": "DONT_KNOW_REASSURE",
+   "t": "It's OK!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "dont_know_reassure_x_2",
+   "cat": "DONT_KNOW_REASSURE",
+   "t": "That's fine!",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "dont_know_reassure_x_3",
+   "cat": "DONT_KNOW_REASSURE",
+   "t": "No problem. It's a hard question.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "dont_know_reassure_x_4",
+   "cat": "DONT_KNOW_REASSURE",
+   "t": "That's OK. Not every question has an easy answer.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "dont_know_reassure_x_5",
+   "cat": "DONT_KNOW_REASSURE",
+   "t": "Fair enough, it's not something everyone thinks about.",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "answer_back_1",
+   "cat": "ANSWER_BACK",
+   "t": "Good question! {answer}",
+   "lv": "*",
+   "tags": [
+    "answer"
+   ]
+  },
+  {
+   "id": "answer_back_2",
+   "cat": "ANSWER_BACK",
+   "t": "Me? {answer}",
+   "lv": "*",
+   "tags": [
+    "answer"
+   ]
+  },
+  {
+   "id": "answer_back_3",
+   "cat": "ANSWER_BACK",
+   "t": "Thanks for asking! {answer}",
+   "lv": "*",
+   "tags": [
+    "answer"
+   ]
+  },
+  {
+   "id": "answer_back_4",
+   "cat": "ANSWER_BACK",
+   "t": "I'm a tutor app, so my life is pretty simple, but I love hearing about yours!",
+   "lv": "*",
+   "tags": [
+    "generic"
+   ]
+  },
+  {
+   "id": "answer_back_5",
+   "cat": "ANSWER_BACK",
+   "t": "That's a good question. I'm more curious about you, though!",
+   "lv": "*",
+   "tags": [
+    "generic"
+   ]
+  },
+  {
+   "id": "answer_back_x_1",
+   "cat": "ANSWER_BACK",
+   "t": "For me? {answer}",
+   "lv": "*",
+   "tags": [
+    "answer"
+   ]
+  },
+  {
+   "id": "answer_back_x_2",
+   "cat": "ANSWER_BACK",
+   "t": "Let me think. {answer}",
+   "lv": "*",
+   "tags": [
+    "answer"
+   ]
+  },
+  {
+   "id": "answer_back_x_3",
+   "cat": "ANSWER_BACK",
+   "t": "Nice of you to ask! {answer}",
+   "lv": "B1-C2",
+   "tags": [
+    "answer"
+   ]
+  },
+  {
+   "id": "answer_back_x_4",
+   "cat": "ANSWER_BACK",
+   "t": "I'm an app, so I don't do much, but I love our chats!",
+   "lv": "*",
+   "tags": [
+    "generic"
+   ]
+  },
+  {
+   "id": "answer_back_x_5",
+   "cat": "ANSWER_BACK",
+   "t": "Ha! My life is just talking to you. Your answer is more interesting.",
+   "lv": "B1-C2",
+   "tags": [
+    "generic"
+   ]
+  },
+  {
+   "id": "clarify_rephrase_1",
+   "cat": "CLARIFY_REPHRASE",
+   "t": "Sure! Let me say it again.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "clarify_rephrase_2",
+   "cat": "CLARIFY_REPHRASE",
+   "t": "OK, let me ask in a different way.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "clarify_rephrase_3",
+   "cat": "CLARIFY_REPHRASE",
+   "t": "No problem.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "clarify_rephrase_4",
+   "cat": "CLARIFY_REPHRASE",
+   "t": "Sure, let me put it another way.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "clarify_rephrase_5",
+   "cat": "CLARIFY_REPHRASE",
+   "t": "Of course. Let me rephrase that.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "clarify_rephrase_6",
+   "cat": "CLARIFY_REPHRASE",
+   "t": "Sorry, that wasn't very clear. Let me try again.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "clarify_rephrase_x_1",
+   "cat": "CLARIFY_REPHRASE",
+   "t": "OK! I'll ask again.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "clarify_rephrase_x_2",
+   "cat": "CLARIFY_REPHRASE",
+   "t": "Sorry! Let me ask again.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "clarify_rephrase_x_3",
+   "cat": "CLARIFY_REPHRASE",
+   "t": "Sure, here's an easier way to say it.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "clarify_rephrase_x_4",
+   "cat": "CLARIFY_REPHRASE",
+   "t": "No problem, I'll say it more simply.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "return_to_question_1",
+   "cat": "RETURN_TO_QUESTION",
+   "t": "Anyway, back to my question.",
+   "lv": "*"
+  },
+  {
+   "id": "return_to_question_2",
+   "cat": "RETURN_TO_QUESTION",
+   "t": "So, back to my question.",
+   "lv": "*"
+  },
+  {
+   "id": "return_to_question_3",
+   "cat": "RETURN_TO_QUESTION",
+   "t": "Now, about my question.",
+   "lv": "*"
+  },
+  {
+   "id": "return_to_question_x_1",
+   "cat": "RETURN_TO_QUESTION",
+   "t": "OK, back to my question.",
+   "lv": "*"
+  },
+  {
+   "id": "return_to_question_x_2",
+   "cat": "RETURN_TO_QUESTION",
+   "t": "Now, going back to what I asked.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "return_to_question_x_3",
+   "cat": "RETURN_TO_QUESTION",
+   "t": "But I'm still curious about my question.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "meaning_1",
+   "cat": "MEANING",
+   "t": "\"{word}\" means {definition}. For example: \"{example}\"",
+   "lv": "*",
+   "tags": [
+    "known"
+   ]
+  },
+  {
+   "id": "meaning_2",
+   "cat": "MEANING",
+   "t": "Good question! \"{word}\" ({pos}) means {definition}. Here's an example: \"{example}\"",
+   "lv": "*",
+   "tags": [
+    "known"
+   ]
+  },
+  {
+   "id": "meaning_3",
+   "cat": "MEANING",
+   "t": "Hmm, I don't have \"{word}\" in my dictionary yet. Try asking me about another word.",
+   "lv": "*",
+   "tags": [
+    "unknown"
+   ]
+  },
+  {
+   "id": "meaning_4",
+   "cat": "MEANING",
+   "t": "Sorry, I don't know the word \"{word}\" yet.",
+   "lv": "*",
+   "tags": [
+    "unknown"
+   ]
+  },
+  {
+   "id": "meaning_x_1",
+   "cat": "MEANING",
+   "t": "Here you go: \"{word}\" means {definition}. Example: \"{example}\"",
+   "lv": "*",
+   "tags": [
+    "known"
+   ]
+  },
+  {
+   "id": "meaning_x_2",
+   "cat": "MEANING",
+   "t": "Sure! \"{word}\" means {definition}. You can say: \"{example}\"",
+   "lv": "*",
+   "tags": [
+    "known"
+   ]
+  },
+  {
+   "id": "meaning_x_3",
+   "cat": "MEANING",
+   "t": "Hmm, \"{word}\" is not in my dictionary. Sorry!",
+   "lv": "*",
+   "tags": [
+    "unknown"
+   ]
+  },
+  {
+   "id": "thanks_reply_1",
+   "cat": "THANKS_REPLY",
+   "t": "You're welcome!",
+   "lv": "*"
+  },
+  {
+   "id": "thanks_reply_2",
+   "cat": "THANKS_REPLY",
+   "t": "No problem!",
+   "lv": "*"
+  },
+  {
+   "id": "thanks_reply_3",
+   "cat": "THANKS_REPLY",
+   "t": "Anytime!",
+   "lv": "*"
+  },
+  {
+   "id": "thanks_reply_4",
+   "cat": "THANKS_REPLY",
+   "t": "My pleasure!",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "thanks_reply_5",
+   "cat": "THANKS_REPLY",
+   "t": "You're very welcome.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "thanks_reply_x_1",
+   "cat": "THANKS_REPLY",
+   "t": "You're welcome! Happy to help.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "thanks_reply_x_2",
+   "cat": "THANKS_REPLY",
+   "t": "No problem at all!",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "thanks_reply_x_3",
+   "cat": "THANKS_REPLY",
+   "t": "Happy to help!",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "thanks_reply_x_4",
+   "cat": "THANKS_REPLY",
+   "t": "Don't mention it!",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "user_question_reply_1",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "My name is Lola. I'm your English practice partner.",
+   "lv": "*",
+   "tags": [
+    "name"
+   ]
+  },
+  {
+   "id": "user_question_reply_2",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "I'm Lola, a friendly English tutor that lives on your phone.",
+   "lv": "*",
+   "tags": [
+    "name"
+   ]
+  },
+  {
+   "id": "user_question_reply_3",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "I'm doing great, thanks for asking!",
+   "lv": "*",
+   "tags": [
+    "how_are_you"
+   ]
+  },
+  {
+   "id": "user_question_reply_4",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "I'm very well, thank you!",
+   "lv": "*",
+   "tags": [
+    "how_are_you"
+   ]
+  },
+  {
+   "id": "user_question_reply_5",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "I'm an English tutor app. I work offline on your phone, so there's no person or cloud behind me.",
+   "lv": "*",
+   "tags": [
+    "identity"
+   ]
+  },
+  {
+   "id": "user_question_reply_6",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "I'm a computer program, but I really like chatting with you!",
+   "lv": "*",
+   "tags": [
+    "identity"
+   ]
+  },
+  {
+   "id": "user_question_reply_7",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "I live on your phone, so I go wherever you go!",
+   "lv": "*",
+   "tags": [
+    "from"
+   ]
+  },
+  {
+   "id": "user_question_reply_8",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "I'm just a few months old, but I've already learned a lot of English!",
+   "lv": "*",
+   "tags": [
+    "age"
+   ]
+  },
+  {
+   "id": "user_question_reply_9",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "I do! {X} {is} great.",
+   "lv": "*",
+   "tags": [
+    "entity"
+   ]
+  },
+  {
+   "id": "user_question_reply_10",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "Oh yes, I really like {x}.",
+   "lv": "*",
+   "tags": [
+    "entity"
+   ]
+  },
+  {
+   "id": "user_question_reply_11",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "I think {x} {is} wonderful!",
+   "lv": "*",
+   "tags": [
+    "entity"
+   ]
+  },
+  {
+   "id": "user_question_reply_12",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "That's a good question! I'm more interested in your answer, though.",
+   "lv": "*",
+   "tags": [
+    "generic"
+   ]
+  },
+  {
+   "id": "user_question_reply_13",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "Good question! I'd love to hear what you think first.",
+   "lv": "*",
+   "tags": [
+    "generic"
+   ]
+  },
+  {
+   "id": "user_question_reply_x_1",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "I'm Lola! I'm here to help you practice English.",
+   "lv": "*",
+   "tags": [
+    "name"
+   ]
+  },
+  {
+   "id": "user_question_reply_x_2",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "I'm great, thank you! Talking to you makes me happy.",
+   "lv": "*",
+   "tags": [
+    "how_are_you"
+   ]
+  },
+  {
+   "id": "user_question_reply_x_3",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "Very good, thanks!",
+   "lv": "*",
+   "tags": [
+    "how_are_you"
+   ]
+  },
+  {
+   "id": "user_question_reply_x_4",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "I'm a tutor app on your phone. I'm not a person, but I love to chat!",
+   "lv": "*",
+   "tags": [
+    "identity"
+   ]
+  },
+  {
+   "id": "user_question_reply_x_5",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "I don't live anywhere special. I'm right here on your phone!",
+   "lv": "*",
+   "tags": [
+    "from"
+   ]
+  },
+  {
+   "id": "user_question_reply_x_6",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "I'm quite new! But I know a lot of English words.",
+   "lv": "*",
+   "tags": [
+    "age"
+   ]
+  },
+  {
+   "id": "user_question_reply_x_7",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "Yes! {X} {is} really nice.",
+   "lv": "*",
+   "tags": [
+    "entity"
+   ]
+  },
+  {
+   "id": "user_question_reply_x_8",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "I think {x} {is} lovely!",
+   "lv": "*",
+   "tags": [
+    "entity"
+   ]
+  },
+  {
+   "id": "user_question_reply_x_9",
+   "cat": "USER_QUESTION_REPLY",
+   "t": "Nice question! But I want to hear about you.",
+   "lv": "*",
+   "tags": [
+    "generic"
+   ]
+  },
+  {
+   "id": "memory_reference_1",
+   "cat": "MEMORY_REFERENCE",
+   "t": "You mentioned that you enjoy {mem_ing}.",
+   "lv": "*",
+   "tags": [
+    "interest"
+   ]
+  },
+  {
+   "id": "memory_reference_2",
+   "cat": "MEMORY_REFERENCE",
+   "t": "Last time, you told me you like {mem}.",
+   "lv": "*",
+   "tags": [
+    "interest"
+   ]
+  },
+  {
+   "id": "memory_reference_3",
+   "cat": "MEMORY_REFERENCE",
+   "t": "I remember that you like {mem}.",
+   "lv": "*",
+   "tags": [
+    "interest"
+   ]
+  },
+  {
+   "id": "memory_reference_4",
+   "cat": "MEMORY_REFERENCE",
+   "t": "I remember you saying you're into {mem}.",
+   "lv": "B1-C2",
+   "tags": [
+    "interest"
+   ]
+  },
+  {
+   "id": "memory_reference_5",
+   "cat": "MEMORY_REFERENCE",
+   "t": "You told me before that you enjoy {mem_ing}.",
+   "lv": "B1-C2",
+   "tags": [
+    "interest"
+   ]
+  },
+  {
+   "id": "memory_reference_6",
+   "cat": "MEMORY_REFERENCE",
+   "t": "Last time, you told me about {mem}.",
+   "lv": "*",
+   "tags": [
+    "experience"
+   ]
+  },
+  {
+   "id": "memory_reference_7",
+   "cat": "MEMORY_REFERENCE",
+   "t": "I remember you talked about {mem} before.",
+   "lv": "*",
+   "tags": [
+    "experience"
+   ]
+  },
+  {
+   "id": "memory_reference_8",
+   "cat": "MEMORY_REFERENCE",
+   "t": "Last time, you talked about your plans with {mem}.",
+   "lv": "*",
+   "tags": [
+    "plan"
+   ]
+  },
+  {
+   "id": "memory_reference_9",
+   "cat": "MEMORY_REFERENCE",
+   "t": "I remember you mentioned {mem} in your plans.",
+   "lv": "*",
+   "tags": [
+    "plan"
+   ]
+  },
+  {
+   "id": "memory_reference_x_1",
+   "cat": "MEMORY_REFERENCE",
+   "t": "You told me that you like {mem}.",
+   "lv": "*",
+   "tags": [
+    "interest"
+   ]
+  },
+  {
+   "id": "memory_reference_x_2",
+   "cat": "MEMORY_REFERENCE",
+   "t": "I haven't forgotten that you love {mem}.",
+   "lv": "B1-C2",
+   "tags": [
+    "interest"
+   ]
+  },
+  {
+   "id": "memory_reference_x_3",
+   "cat": "MEMORY_REFERENCE",
+   "t": "You told me about {mem} last time.",
+   "lv": "*",
+   "tags": [
+    "experience"
+   ]
+  },
+  {
+   "id": "memory_reference_x_4",
+   "cat": "MEMORY_REFERENCE",
+   "t": "I still remember you telling me about {mem}.",
+   "lv": "B1-C2",
+   "tags": [
+    "experience"
+   ]
+  },
+  {
+   "id": "memory_reference_x_5",
+   "cat": "MEMORY_REFERENCE",
+   "t": "Last time, you had plans with {mem}.",
+   "lv": "*",
+   "tags": [
+    "plan"
+   ]
+  },
+  {
+   "id": "vocab_intro_1",
+   "cat": "VOCAB_INTRO",
+   "t": "Here's a useful word: \"{word}\". It means {definition}.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "vocab_intro_2",
+   "cat": "VOCAB_INTRO",
+   "t": "New word: \"{word}\" means {definition}.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "vocab_intro_3",
+   "cat": "VOCAB_INTRO",
+   "t": "By the way, here's a useful word: \"{word}\" ({pos}) means {definition}. For example: \"{example}\"",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "vocab_intro_4",
+   "cat": "VOCAB_INTRO",
+   "t": "Here's a word you might like: \"{word}\". It means {definition}.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "vocab_intro_5",
+   "cat": "VOCAB_INTRO",
+   "t": "A useful expression for this topic is \"{word}\", which means {definition}.",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "vocab_intro_x_1",
+   "cat": "VOCAB_INTRO",
+   "t": "Let's learn a word: \"{word}\". It means {definition}.",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "vocab_intro_x_2",
+   "cat": "VOCAB_INTRO",
+   "t": "Here's a word for you: \"{word}\". It means {definition}. For example: \"{example}\"",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "vocab_intro_x_3",
+   "cat": "VOCAB_INTRO",
+   "t": "This word could be useful: \"{word}\" means {definition}.",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "review_tip_1",
+   "cat": "REVIEW_TIP",
+   "t": "Quick English tip: {tip}",
+   "lv": "*"
+  },
+  {
+   "id": "review_tip_2",
+   "cat": "REVIEW_TIP",
+   "t": "Here's a small tip. {tip}",
+   "lv": "*"
+  },
+  {
+   "id": "review_tip_3",
+   "cat": "REVIEW_TIP",
+   "t": "One little reminder: {tip}",
+   "lv": "*"
+  },
+  {
+   "id": "review_tip_4",
+   "cat": "REVIEW_TIP",
+   "t": "By the way, you're doing really well. One small tip: {tip}",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "review_tip_x_1",
+   "cat": "REVIEW_TIP",
+   "t": "A quick tip: {tip}",
+   "lv": "*"
+  },
+  {
+   "id": "review_tip_x_2",
+   "cat": "REVIEW_TIP",
+   "t": "Remember this: {tip}",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "review_tip_x_3",
+   "cat": "REVIEW_TIP",
+   "t": "Here's something useful to remember. {tip}",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "generic_followup_1",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Can you tell me more about that?",
+   "lv": "A2-B1"
+  },
+  {
+   "id": "generic_followup_2",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What else can you tell me?",
+   "lv": "A2-B1"
+  },
+  {
+   "id": "generic_followup_3",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Can you tell me a bit more about that?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "generic_followup_4",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "How was it?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:past"
+   ]
+  },
+  {
+   "id": "generic_followup_5",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Did you enjoy it?",
+   "lv": "A2-B1",
+   "tags": [
+    "ctx:past"
+   ]
+  },
+  {
+   "id": "generic_followup_6",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "How did it go?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:past"
+   ]
+  },
+  {
+   "id": "generic_followup_7",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What was the best part?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:past"
+   ]
+  },
+  {
+   "id": "generic_followup_8",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "How did you feel about it?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:past"
+   ]
+  },
+  {
+   "id": "generic_followup_9",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What happened next?",
+   "lv": "B2-C2",
+   "tags": [
+    "ctx:past"
+   ]
+  },
+  {
+   "id": "generic_followup_10",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Looking back, would you do anything differently?",
+   "lv": "C1-C2",
+   "tags": [
+    "ctx:past"
+   ]
+  },
+  {
+   "id": "generic_followup_11",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Are you excited about it?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:future"
+   ]
+  },
+  {
+   "id": "generic_followup_12",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "When are you going to do that?",
+   "lv": "A2-B1",
+   "tags": [
+    "ctx:future"
+   ]
+  },
+  {
+   "id": "generic_followup_13",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What are you most looking forward to?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:future"
+   ]
+  },
+  {
+   "id": "generic_followup_14",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "How are you preparing for it?",
+   "lv": "B2-C2",
+   "tags": [
+    "ctx:future"
+   ]
+  },
+  {
+   "id": "generic_followup_15",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Why do you like it?",
+   "lv": "A2-B1",
+   "tags": [
+    "ctx:likes"
+   ]
+  },
+  {
+   "id": "generic_followup_16",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What do you like most about it?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:likes"
+   ]
+  },
+  {
+   "id": "generic_followup_17",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "How did you get interested in that?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:likes"
+   ]
+  },
+  {
+   "id": "generic_followup_18",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What would you say is the main reason for that?",
+   "lv": "C1-C2",
+   "tags": [
+    "ctx:opinion"
+   ]
+  },
+  {
+   "id": "generic_followup_19",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "How has your view on that changed over time?",
+   "lv": "C1-C2",
+   "tags": [
+    "ctx:opinion"
+   ]
+  },
+  {
+   "id": "generic_followup_20",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Why is that?",
+   "lv": "A2-B1"
+  },
+  {
+   "id": "generic_followup_21",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Is that a big part of your life?",
+   "lv": "A2-C2",
+   "tags": [
+    "!ctx:short"
+   ]
+  },
+  {
+   "id": "generic_followup_22",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What do you mean exactly?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "generic_followup_23",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "How does that make you feel?",
+   "lv": "B2-C2"
+  },
+  {
+   "id": "generic_followup_24",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Who were you with?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:past"
+   ]
+  },
+  {
+   "id": "generic_followup_25",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "When was that?",
+   "lv": "A2-B1",
+   "tags": [
+    "ctx:past"
+   ]
+  },
+  {
+   "id": "generic_followup_26",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Would you do it again?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:past"
+   ]
+  },
+  {
+   "id": "generic_followup_27",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What did you learn from it?",
+   "lv": "B2-C2",
+   "tags": [
+    "ctx:past"
+   ]
+  },
+  {
+   "id": "generic_followup_28",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Who are you going with?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:future"
+   ]
+  },
+  {
+   "id": "generic_followup_29",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Is there anything you're worried about?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:future"
+   ]
+  },
+  {
+   "id": "generic_followup_30",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "How often do you do it?",
+   "lv": "A2-B1",
+   "tags": [
+    "ctx:likes"
+   ]
+  },
+  {
+   "id": "generic_followup_31",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Would you recommend it to a friend?",
+   "lv": "B2-C2",
+   "tags": [
+    "ctx:likes"
+   ]
+  },
+  {
+   "id": "generic_followup_32",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "How often?",
+   "lv": "A2-B1",
+   "tags": [
+    "ctx:yes"
+   ]
+  },
+  {
+   "id": "generic_followup_33",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What do you like about it?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:yes"
+   ]
+  },
+  {
+   "id": "generic_followup_34",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Why not?",
+   "lv": "A2-B1",
+   "tags": [
+    "ctx:no"
+   ]
+  },
+  {
+   "id": "generic_followup_35",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Would you like to try it one day?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:no"
+   ]
+  },
+  {
+   "id": "generic_followup_36",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "How did you celebrate?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:achievement"
+   ]
+  },
+  {
+   "id": "generic_followup_37",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What was the hardest part?",
+   "lv": "B2-C2",
+   "tags": [
+    "ctx:achievement"
+   ]
+  },
+  {
+   "id": "generic_followup_38",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What made it so good?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:adj_pos"
+   ]
+  },
+  {
+   "id": "generic_followup_39",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What went wrong?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:adj_neg"
+   ]
+  },
+  {
+   "id": "generic_followup_40",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Do most people you know agree with you?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:opinion"
+   ]
+  },
+  {
+   "id": "generic_followup_41",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Can you cook {x} yourself?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:food",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "generic_followup_42",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Where do you usually eat {x}?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:food",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "generic_followup_43",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What's {x} like?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:destination",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "generic_followup_44",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Is {x} a good place to visit?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:cat:destination",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "generic_followup_45",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Do you play or just watch?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:sport",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "generic_followup_46",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Who do you usually do that with?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:activity",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "generic_followup_47",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What do you usually watch?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:media"
+   ]
+  },
+  {
+   "id": "generic_followup_48",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What's your pet's name?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:pet",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "generic_followup_49",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "What do you do every day at work?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:job",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "generic_followup_50",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Is {x} difficult for you?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:subject",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "generic_followup_51",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "How long have you studied {x}?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:language",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "generic_followup_52",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Who was there?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:occasion"
+   ]
+  },
+  {
+   "id": "generic_followup_53",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "How long does it take?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:transport",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "generic_followup_54",
+   "cat": "GENERIC_FOLLOWUP",
+   "t": "Have you seen a doctor?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:illness",
+    "!ctx:third"
+   ]
+  },
+  {
+   "id": "why_followup_1",
+   "cat": "WHY_FOLLOWUP",
+   "t": "Why do you think so?",
+   "lv": "A2-B1"
+  },
+  {
+   "id": "why_followup_2",
+   "cat": "WHY_FOLLOWUP",
+   "t": "Why?",
+   "lv": "A2-B1"
+  },
+  {
+   "id": "why_followup_3",
+   "cat": "WHY_FOLLOWUP",
+   "t": "What makes you think so?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "why_followup_4",
+   "cat": "WHY_FOLLOWUP",
+   "t": "Why do you feel that way?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "why_followup_5",
+   "cat": "WHY_FOLLOWUP",
+   "t": "Can you explain why?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "why_followup_6",
+   "cat": "WHY_FOLLOWUP",
+   "t": "What's the main reason for that?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "why_followup_7",
+   "cat": "WHY_FOLLOWUP",
+   "t": "What led you to that view?",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "why_followup_8",
+   "cat": "WHY_FOLLOWUP",
+   "t": "Is there anything that could change your mind?",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "why_followup_x_1",
+   "cat": "WHY_FOLLOWUP",
+   "t": "Why do you say that?",
+   "lv": "A2-B1"
+  },
+  {
+   "id": "why_followup_x_2",
+   "cat": "WHY_FOLLOWUP",
+   "t": "Can you tell me why?",
+   "lv": "A2-B1"
+  },
+  {
+   "id": "why_followup_x_3",
+   "cat": "WHY_FOLLOWUP",
+   "t": "What's the reason?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "why_followup_x_4",
+   "cat": "WHY_FOLLOWUP",
+   "t": "Why do you see it that way?",
+   "lv": "B2-C2"
+  },
+  {
+   "id": "why_followup_x_5",
+   "cat": "WHY_FOLLOWUP",
+   "t": "What experiences shaped that opinion?",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "short_answer_nudge_1",
+   "cat": "SHORT_ANSWER_NUDGE",
+   "t": "Can you tell me a little more?",
+   "lv": "*"
+  },
+  {
+   "id": "short_answer_nudge_2",
+   "cat": "SHORT_ANSWER_NUDGE",
+   "t": "Can you say a bit more about that?",
+   "lv": "*"
+  },
+  {
+   "id": "short_answer_nudge_3",
+   "cat": "SHORT_ANSWER_NUDGE",
+   "t": "Could you give me a few more details?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "short_answer_nudge_4",
+   "cat": "SHORT_ANSWER_NUDGE",
+   "t": "Interesting! Can you tell me more?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "short_answer_nudge_x_1",
+   "cat": "SHORT_ANSWER_NUDGE",
+   "t": "Can you say more?",
+   "lv": "A1-A2"
+  },
+  {
+   "id": "short_answer_nudge_x_2",
+   "cat": "SHORT_ANSWER_NUDGE",
+   "t": "Can you add a little more?",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "short_answer_nudge_x_3",
+   "cat": "SHORT_ANSWER_NUDGE",
+   "t": "Can you answer with a full sentence?",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "short_answer_nudge_x_4",
+   "cat": "SHORT_ANSWER_NUDGE",
+   "t": "Can you tell me some more details?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "short_answer_nudge_x_5",
+   "cat": "SHORT_ANSWER_NUDGE",
+   "t": "Could you expand on that a little?",
+   "lv": "C1-C2"
+  },
+  {
+   "id": "third_person_1",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "What is {who} like?",
+   "lv": "*"
+  },
+  {
+   "id": "third_person_2",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Do you get along well with {whom}?",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "third_person_3",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Do you see {whom} often?",
+   "lv": "A1-B1"
+  },
+  {
+   "id": "third_person_4",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "What do you like most about {whom}?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "third_person_5",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Does {who} like being {a_x}?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:job"
+   ]
+  },
+  {
+   "id": "third_person_6",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Would you like to be {a_x} too?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:job"
+   ]
+  },
+  {
+   "id": "third_person_7",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "How long has {who} been {a_x}?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:cat:job"
+   ]
+  },
+  {
+   "id": "third_person_8",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Does {who} work long hours?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:job"
+   ]
+  },
+  {
+   "id": "third_person_9",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Do you {do} too?",
+   "lv": "*",
+   "tags": [
+    "ctx:act"
+   ]
+  },
+  {
+   "id": "third_person_10",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "How often does {who} {do}?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:act"
+   ]
+  },
+  {
+   "id": "third_person_11",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Do you ever {do} with {whom}?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:act"
+   ]
+  },
+  {
+   "id": "third_person_12",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "How did {who} get into {do_ing}?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:act"
+   ]
+  },
+  {
+   "id": "third_person_13",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Do you like {x} too?",
+   "lv": "*",
+   "tags": [
+    "ctx:cat:food"
+   ]
+  },
+  {
+   "id": "third_person_14",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Does {who} cook {x} at home?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:food"
+   ]
+  },
+  {
+   "id": "third_person_15",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Have you been to {x} too?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:destination"
+   ]
+  },
+  {
+   "id": "third_person_16",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Do you play with {whose} {x}?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:pet"
+   ]
+  },
+  {
+   "id": "third_person_17",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Is {who} feeling better now?",
+   "lv": "*",
+   "tags": [
+    "ctx:cat:illness"
+   ]
+  },
+  {
+   "id": "third_person_18",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Can you speak {x} too?",
+   "lv": "*",
+   "tags": [
+    "ctx:cat:language"
+   ]
+  },
+  {
+   "id": "third_person_19",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Is {who} good at {x}?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:subject"
+   ]
+  },
+  {
+   "id": "third_person_20",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Do you have {a_x} too?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:item",
+    "ctx:cat:gadget"
+   ]
+  },
+  {
+   "id": "third_person_21",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "How old is {who}?",
+   "lv": "A1-B1"
+  },
+  {
+   "id": "third_person_22",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Where does {who} live?",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "third_person_23",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "What do you usually do together?",
+   "lv": "A2-C2"
+  },
+  {
+   "id": "third_person_24",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Are you similar to {whom}?",
+   "lv": "B1-C2"
+  },
+  {
+   "id": "third_person_25",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "What's the best thing you've done together?",
+   "lv": "B2-C2"
+  },
+  {
+   "id": "third_person_26",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Where does {who} work?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:job"
+   ]
+  },
+  {
+   "id": "third_person_27",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Is it a stressful job?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:cat:job"
+   ]
+  },
+  {
+   "id": "third_person_28",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Is {who} good at {do_ing}?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:act"
+   ]
+  },
+  {
+   "id": "third_person_29",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Has {who} taught you how to {do}?",
+   "lv": "B1-C2",
+   "tags": [
+    "ctx:act"
+   ]
+  },
+  {
+   "id": "third_person_30",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Did {who} enjoy it there?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:destination"
+   ]
+  },
+  {
+   "id": "third_person_31",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Does {who} play on a team?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:sport"
+   ]
+  },
+  {
+   "id": "third_person_32",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Did {who} see a doctor?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:illness"
+   ]
+  },
+  {
+   "id": "third_person_33",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Do you watch {x} with {whom}?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:media"
+   ]
+  },
+  {
+   "id": "third_person_34",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Does {who} help you with {x}?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:subject"
+   ]
+  },
+  {
+   "id": "third_person_35",
+   "cat": "THIRD_PERSON_FOLLOWUP",
+   "t": "Who takes care of the {x_sg}?",
+   "lv": "A2-C2",
+   "tags": [
+    "ctx:cat:pet"
+   ]
+  }
+ ]
+}

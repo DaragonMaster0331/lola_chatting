@@ -1,0 +1,354 @@
+{
+ "topic": "friends",
+ "scenarios": [
+  {
+   "id": "friends.best",
+   "title": "Best friends",
+   "lv": "A1-C2",
+   "entry": [
+    "friends.best_friend",
+    "friends.good_friend",
+    "friends.friendship_change"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "friends.social",
+   "title": "Spending time together",
+   "lv": "A1-B2",
+   "entry": [
+    "friends.friends_many",
+    "friends.friends_do"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "friends.making",
+   "title": "Making friends",
+   "lv": "A2-C2",
+   "entry": [
+    "friends.new_friends",
+    "friends.online_friends",
+    "friends.friendship_c"
+   ],
+   "w": 1.0
+  }
+ ],
+ "questions": [
+  {
+   "id": "friends.best_friend",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Do you have a best friend?",
+    "Do you have a very good friend?"
+   ],
+   "s": [
+    "Yes, I do.",
+    "Yes, her name is Anna.",
+    "Not really."
+   ],
+   "b": [
+    "My best friend is a very funny person. We laugh a lot."
+   ],
+   "n": {
+    "yes": [
+     "friends.bf_meet",
+     "friends.bf_like"
+    ],
+    "no": [
+     "friends.friends_many"
+    ]
+   },
+   "kw": [
+    "best",
+    "friend"
+   ]
+  },
+  {
+   "id": "friends.bf_meet",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "How did you meet?",
+    "Where did you meet your best friend?"
+   ],
+   "s": [
+    "At school.",
+    "At work.",
+    "We were neighbors."
+   ],
+   "kw": [
+    "meet"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "friends.bf_like",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What is your best friend like?",
+    "Can you describe your best friend?"
+   ],
+   "s": [
+    "She is kind and funny.",
+    "He is very smart."
+   ],
+   "kw": [
+    "friend"
+   ]
+  },
+  {
+   "id": "friends.friends_many",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "Do you have a lot of friends?",
+    "How many close friends do you have?"
+   ],
+   "s": [
+    "I have many friends.",
+    "Just a few close friends."
+   ],
+   "n": {
+    "any": [
+     "friends.friends_do"
+    ]
+   },
+   "kw": [
+    "friends"
+   ]
+  },
+  {
+   "id": "friends.friends_do",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What do you like to do with your friends?",
+    "What do you usually do when you hang out with friends?"
+   ],
+   "s": [
+    "We go to cafes.",
+    "We play video games.",
+    "We watch movies."
+   ],
+   "b": [
+    "When I meet friends, we usually go for coffee and talk for hours."
+   ],
+   "n": {
+    "any": [
+     "friends.last_time"
+    ]
+   },
+   "kw": [
+    "friends",
+    "hang",
+    "out"
+   ]
+  },
+  {
+   "id": "friends.last_time",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "When did you last see your friends?",
+    "What did you do the last time you met your friends?"
+   ],
+   "s": [
+    "Last weekend.",
+    "Yesterday, we had dinner."
+   ],
+   "kw": [
+    "friends"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "friends.good_friend",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What makes someone a good friend?",
+    "In your opinion, what is the most important quality in a friend?"
+   ],
+   "s": [
+    "Honesty.",
+    "A good friend listens.",
+    "Someone who is always there for you."
+   ],
+   "b": [
+    "For me, a good friend is someone who listens without judging."
+   ],
+   "n": {
+    "any": [
+     "friends.friend_disagree"
+    ]
+   },
+   "kw": [
+    "friend",
+    "quality"
+   ]
+  },
+  {
+   "id": "friends.friend_disagree",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What do you do when you disagree with a friend?",
+    "How do you deal with arguments between friends?"
+   ],
+   "s": [
+    "We talk about it.",
+    "I give them some time."
+   ],
+   "kw": [
+    "argue"
+   ]
+  },
+  {
+   "id": "friends.new_friends",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Is it easy for you to make new friends?",
+    "Do you find it easy to meet new people?"
+   ],
+   "s": [
+    "Yes, I'm very social.",
+    "No, I'm a bit shy."
+   ],
+   "n": {
+    "yes": [
+     "friends.where_meet"
+    ],
+    "no": [
+     "friends.shy_tips"
+    ]
+   },
+   "kw": [
+    "new",
+    "friends"
+   ]
+  },
+  {
+   "id": "friends.where_meet",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Where do you usually meet new people?",
+    "Where is a good place to make new friends?"
+   ],
+   "s": [
+    "At work.",
+    "At the gym.",
+    "Online."
+   ]
+  },
+  {
+   "id": "friends.shy_tips",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What do you think could help shy people make friends?",
+    "What helps you feel more comfortable with new people?"
+   ],
+   "s": [
+    "Joining a club.",
+    "Talking about hobbies."
+   ]
+  },
+  {
+   "id": "friends.online_friends",
+   "lv": "B1-C2",
+   "type": "yes_no",
+   "t": [
+    "Have you ever made a friend online?",
+    "Do you have any friends you met on the internet?"
+   ],
+   "s": [
+    "Yes, through a game.",
+    "No, never."
+   ],
+   "n": {
+    "yes": [
+     "friends.online_meet"
+    ],
+    "any": [
+     "friends.online_real"
+    ]
+   },
+   "kw": [
+    "online"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "friends.online_meet",
+   "lv": "B1-C2",
+   "type": "yes_no",
+   "t": [
+    "Have you ever met them in person?",
+    "Did you meet them face to face later?"
+   ],
+   "s": [
+    "Yes, once.",
+    "Not yet."
+   ]
+  },
+  {
+   "id": "friends.online_real",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "Do you think online friendships can be as strong as real-life ones?",
+    "Are online friends real friends, in your opinion?"
+   ],
+   "s": [
+    "Yes, if you talk a lot.",
+    "Not really, you need to meet in person."
+   ],
+   "kw": [
+    "online",
+    "friendship"
+   ]
+  },
+  {
+   "id": "friends.friendship_change",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "How have your friendships changed as you've gotten older?",
+    "Do you still keep in touch with your childhood friends?"
+   ],
+   "s": [
+    "I have fewer but closer friends.",
+    "I lost touch with many school friends."
+   ],
+   "n": {
+    "any": [
+     "friends.friendship_c"
+    ]
+   },
+   "kw": [
+    "friendship"
+   ]
+  },
+  {
+   "id": "friends.friendship_c",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "Why do you think some friendships last a lifetime while others fade?",
+    "What do you think keeps a friendship alive over many years?"
+   ],
+   "s": [
+    "Shared values and effort.",
+    "Staying in touch even when you're busy."
+   ],
+   "kw": [
+    "friendship"
+   ]
+  }
+ ]
+}

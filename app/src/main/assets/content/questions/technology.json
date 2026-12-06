@@ -1,0 +1,346 @@
+{
+ "topic": "technology",
+ "scenarios": [
+  {
+   "id": "technology.phones",
+   "title": "Phones and apps",
+   "lv": "A1-C2",
+   "entry": [
+    "technology.phone_use",
+    "technology.fav_app",
+    "technology.first_phone",
+    "technology.kids_tech"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "technology.social",
+   "title": "Social media",
+   "lv": "A2-C2",
+   "entry": [
+    "technology.social",
+    "technology.privacy"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "technology.future",
+   "title": "AI and the future",
+   "lv": "A1-C2",
+   "entry": [
+    "technology.computer",
+    "technology.ai",
+    "technology.gadget_want",
+    "technology.tech_better"
+   ],
+   "w": 1.0
+  }
+ ],
+ "questions": [
+  {
+   "id": "technology.phone_use",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What do you use your phone for the most?",
+    "What apps do you use every day?"
+   ],
+   "s": [
+    "Messages and music.",
+    "Social media.",
+    "Games."
+   ],
+   "b": [
+    "I live inside your phone, so I use it for everything!"
+   ],
+   "n": {
+    "any": [
+     "technology.phone_hours"
+    ]
+   },
+   "kw": [
+    "phone",
+    "app"
+   ]
+  },
+  {
+   "id": "technology.phone_hours",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "How many hours a day do you spend on your phone?",
+    "Do you think you use your phone too much?"
+   ],
+   "s": [
+    "About three hours.",
+    "Yes, probably.",
+    "Not too much."
+   ],
+   "n": {
+    "any": [
+     "technology.phone_break"
+    ]
+   },
+   "kw": [
+    "phone"
+   ]
+  },
+  {
+   "id": "technology.phone_break",
+   "lv": "B1-C2",
+   "type": "yes_no",
+   "t": [
+    "Have you ever tried a day without your phone?",
+    "Could you live without your phone for a week?"
+   ],
+   "s": [
+    "Yes, it was hard.",
+    "No, never!"
+   ]
+  },
+  {
+   "id": "technology.fav_app",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What's your favorite app?",
+    "Which app couldn't you live without?"
+   ],
+   "s": [
+    "My music app.",
+    "A map app.",
+    "A messaging app."
+   ],
+   "n": {
+    "any": [
+     "technology.app_why"
+    ]
+   },
+   "kw": [
+    "app"
+   ]
+  },
+  {
+   "id": "technology.app_why",
+   "lv": "A1-C2",
+   "type": "open",
+   "t": [
+    "Why do you like it?",
+    "What do you use it for?"
+   ],
+   "s": [
+    "It's very useful.",
+    "I talk to my friends.",
+    "It helps me relax."
+   ]
+  },
+  {
+   "id": "technology.social",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Do you use social media?",
+    "Do you post on social media?"
+   ],
+   "s": [
+    "Yes, every day.",
+    "Sometimes.",
+    "No, I don't."
+   ],
+   "n": {
+    "yes": [
+     "technology.social_post"
+    ],
+    "no": [
+     "technology.social_why_not"
+    ]
+   },
+   "kw": [
+    "social",
+    "media"
+   ]
+  },
+  {
+   "id": "technology.social_post",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What kind of things do you post?",
+    "Which social media do you like most?"
+   ],
+   "s": [
+    "Photos of food.",
+    "I mostly watch videos."
+   ]
+  },
+  {
+   "id": "technology.social_why_not",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Why did you decide not to use social media?",
+    "What don't you like about it?"
+   ],
+   "s": [
+    "It wastes time.",
+    "It makes people feel bad."
+   ]
+  },
+  {
+   "id": "technology.computer",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Do you have a computer?",
+    "Do you use a laptop at home?"
+   ],
+   "s": [
+    "Yes, I have a laptop.",
+    "No, I only have a phone."
+   ],
+   "n": {
+    "yes": [
+     "technology.computer_use"
+    ]
+   },
+   "kw": [
+    "computer",
+    "laptop"
+   ]
+  },
+  {
+   "id": "technology.computer_use",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What do you use it for?",
+    "Do you use it for work or for fun?"
+   ],
+   "s": [
+    "For work.",
+    "For games and movies.",
+    "For studying."
+   ]
+  },
+  {
+   "id": "technology.ai",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Have you ever used an AI tool?",
+    "What do you think about artificial intelligence?"
+   ],
+   "s": [
+    "Yes, for writing emails.",
+    "I think it's useful but a bit scary."
+   ],
+   "n": {
+    "any": [
+     "technology.ai_future"
+    ]
+   },
+   "kw": [
+    "ai"
+   ]
+  },
+  {
+   "id": "technology.ai_future",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "How do you think AI will change our daily lives?",
+    "Are you worried about AI taking people's jobs?"
+   ],
+   "s": [
+    "It will help with boring tasks.",
+    "A little, yes."
+   ],
+   "kw": [
+    "ai",
+    "future"
+   ]
+  },
+  {
+   "id": "technology.first_phone",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "When did you get your first phone?",
+    "What was your first phone like?"
+   ],
+   "s": [
+    "When I was twelve.",
+    "It was very simple."
+   ],
+   "kw": [
+    "phone"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "technology.gadget_want",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "What gadget would you like to buy next?",
+    "Is there any new technology you'd love to have?"
+   ],
+   "s": [
+    "A smartwatch.",
+    "New headphones.",
+    "A better camera."
+   ],
+   "kw": [
+    "gadget"
+   ]
+  },
+  {
+   "id": "technology.kids_tech",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "At what age should children have their own smartphone?",
+    "How can parents help kids use technology in a healthy way?"
+   ],
+   "s": [
+    "Maybe at thirteen.",
+    "They should set time limits."
+   ],
+   "kw": [
+    "children"
+   ]
+  },
+  {
+   "id": "technology.privacy",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "How concerned are you about your privacy online?",
+    "Do the benefits of free online services outweigh the cost of giving away personal data?"
+   ],
+   "s": [
+    "Quite concerned.",
+    "I think people underestimate the risks."
+   ],
+   "kw": [
+    "privacy"
+   ]
+  },
+  {
+   "id": "technology.tech_better",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "Has technology made our lives genuinely better, or just busier?",
+    "Which invention of the last fifty years has had the biggest impact on society?"
+   ],
+   "s": [
+    "Better, mostly.",
+    "The smartphone, definitely."
+   ],
+   "kw": [
+    "invention"
+   ]
+  }
+ ]
+}

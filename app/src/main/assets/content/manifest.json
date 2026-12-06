@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "topics": "topics.json",
+  "questions": [
+    "questions/business.json",
+    "questions/daily_life.json",
+    "questions/education.json",
+    "questions/entertainment.json",
+    "questions/family.json",
+    "questions/friends.json",
+    "questions/health.json",
+    "questions/hobbies.json",
+    "questions/job_interviews.json",
+    "questions/money.json",
+    "questions/personal_development.json",
+    "questions/relationships.json",
+    "questions/restaurants.json",
+    "questions/shopping.json",
+    "questions/smalltalk.json",
+    "questions/sports.json",
+    "questions/technology.json",
+    "questions/travel.json",
+    "questions/weather.json",
+    "questions/work.json"
+  ],
+  "templates": [
+    "templates.json"
+  ],
+  "intents": [
+    "intents.json"
+  ],
+  "entities": [
+    "entities.json"
+  ],
+  "vocabulary": [
+    "vocabulary.json"
+  ],
+  "grammar": "grammar.json",
+  "lexicon": "lexicon.json"
+}

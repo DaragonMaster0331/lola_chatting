@@ -1,0 +1,378 @@
+{
+ "topic": "shopping",
+ "scenarios": [
+  {
+   "id": "shopping.habits",
+   "title": "Shopping habits",
+   "lv": "A1-C2",
+   "entry": [
+    "shopping.like_shopping",
+    "shopping.impulse",
+    "shopping.consumerism"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "shopping.purchases",
+   "title": "Recent purchases",
+   "lv": "A1-C2",
+   "entry": [
+    "shopping.last_buy",
+    "shopping.bargain",
+    "shopping.brand_value"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "shopping.online",
+   "title": "Online shopping",
+   "lv": "A1-C2",
+   "entry": [
+    "shopping.online",
+    "shopping.second_hand"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "shopping.clothes",
+   "title": "Clothes",
+   "lv": "A1-B1",
+   "entry": [
+    "shopping.clothes"
+   ],
+   "w": 0.7
+  }
+ ],
+ "questions": [
+  {
+   "id": "shopping.like_shopping",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Do you like shopping?",
+    "Do you enjoy going shopping?"
+   ],
+   "s": [
+    "Yes, I love it!",
+    "No, I don't like it.",
+    "Only for food."
+   ],
+   "b": [
+    "I love window shopping, but I don't buy much!"
+   ],
+   "n": {
+    "yes": [
+     "shopping.shop_where"
+    ],
+    "no": [
+     "shopping.shop_why_not"
+    ]
+   },
+   "kw": [
+    "shopping"
+   ]
+  },
+  {
+   "id": "shopping.shop_where",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "Where do you usually go shopping?",
+    "What's your favorite store?"
+   ],
+   "s": [
+    "At the mall.",
+    "I shop online.",
+    "At a small market."
+   ],
+   "n": {
+    "any": [
+     "shopping.shop_with"
+    ]
+   },
+   "kw": [
+    "store",
+    "mall"
+   ]
+  },
+  {
+   "id": "shopping.shop_with",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "Who do you usually go shopping with?",
+    "Do you like shopping alone or with friends?"
+   ],
+   "s": [
+    "With my sister.",
+    "Alone.",
+    "With my friends."
+   ]
+  },
+  {
+   "id": "shopping.shop_why_not",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What don't you like about it?",
+    "Why not?"
+   ],
+   "s": [
+    "It's tiring.",
+    "It takes too much time.",
+    "Stores are crowded."
+   ]
+  },
+  {
+   "id": "shopping.last_buy",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What was the last thing you bought?",
+    "What did you buy recently?"
+   ],
+   "s": [
+    "I bought new shoes.",
+    "A book.",
+    "Some clothes."
+   ],
+   "b": [
+    "I bought a new notebook last week. I love stationery!"
+   ],
+   "n": {
+    "any": [
+     "shopping.last_buy_where"
+    ]
+   },
+   "kw": [
+    "buy",
+    "bought"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "shopping.last_buy_where",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Where did you buy it?",
+    "Are you happy with it?"
+   ],
+   "s": [
+    "Online.",
+    "At the mall.",
+    "Yes, very happy."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "shopping.online",
+   "lv": "A1-B2",
+   "type": "yes_no",
+   "t": [
+    "Do you shop online?",
+    "Do you often buy things on the internet?"
+   ],
+   "s": [
+    "Yes, all the time.",
+    "Sometimes.",
+    "No, I prefer stores."
+   ],
+   "n": {
+    "yes": [
+     "shopping.online_what"
+    ],
+    "no": [
+     "shopping.online_why"
+    ]
+   },
+   "kw": [
+    "online"
+   ]
+  },
+  {
+   "id": "shopping.online_what",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What do you usually buy online?",
+    "Which websites do you use?"
+   ],
+   "s": [
+    "Clothes and books.",
+    "Electronics.",
+    "Food."
+   ]
+  },
+  {
+   "id": "shopping.online_why",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Why do you prefer real stores?",
+    "What do you like about shopping in person?"
+   ],
+   "s": [
+    "I can try things on.",
+    "I like to see things first."
+   ]
+  },
+  {
+   "id": "shopping.clothes",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What kind of clothes do you like to wear?",
+    "What are you wearing today?"
+   ],
+   "s": [
+    "I like jeans and T-shirts.",
+    "Comfortable clothes.",
+    "I'm wearing a sweater."
+   ],
+   "kw": [
+    "clothes"
+   ]
+  },
+  {
+   "id": "shopping.bargain",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Do you like to look for sales and discounts?",
+    "Do you buy things on sale?"
+   ],
+   "s": [
+    "Yes, I love a good deal!",
+    "Not really."
+   ],
+   "n": {
+    "yes": [
+     "shopping.best_deal"
+    ]
+   },
+   "kw": [
+    "sale",
+    "discount",
+    "cheap"
+   ]
+  },
+  {
+   "id": "shopping.best_deal",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What's the best deal you've ever found?",
+    "What's the cheapest great thing you have bought?"
+   ],
+   "s": [
+    "Shoes at half price.",
+    "A jacket for ten dollars."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "shopping.impulse",
+   "lv": "B1-C2",
+   "type": "yes_no",
+   "t": [
+    "Do you ever buy things you don't really need?",
+    "Are you an impulse buyer?"
+   ],
+   "s": [
+    "Yes, too often!",
+    "No, I always make a list."
+   ],
+   "n": {
+    "yes": [
+     "shopping.impulse_example"
+    ]
+   },
+   "kw": [
+    "buy",
+    "need"
+   ]
+  },
+  {
+   "id": "shopping.impulse_example",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What's something you bought and later regretted?",
+    "What was your last impulse purchase?"
+   ],
+   "s": [
+    "A very expensive jacket.",
+    "A gadget I never use."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "shopping.second_hand",
+   "lv": "B1-C2",
+   "type": "yes_no",
+   "t": [
+    "Have you ever bought second-hand clothes?",
+    "Do you like shopping at thrift stores?"
+   ],
+   "s": [
+    "Yes, I love vintage clothes.",
+    "No, never."
+   ],
+   "n": {
+    "any": [
+     "shopping.second_hand_opinion"
+    ]
+   },
+   "kw": [
+    "second-hand"
+   ]
+  },
+  {
+   "id": "shopping.second_hand_opinion",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "Do you think buying second-hand is becoming more popular?",
+    "What are the advantages of buying used things?"
+   ],
+   "s": [
+    "Yes, it's better for the environment.",
+    "It's cheaper."
+   ]
+  },
+  {
+   "id": "shopping.consumerism",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "Do you think we live in a society that buys too much?",
+    "How has social media changed the way people shop?"
+   ],
+   "s": [
+    "Yes, we buy too much.",
+    "Influencers make people want new things."
+   ],
+   "kw": [
+    "consumerism"
+   ]
+  },
+  {
+   "id": "shopping.brand_value",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "Are expensive brands really worth the price?",
+    "What do people really pay for when they buy luxury goods?"
+   ],
+   "s": [
+    "Sometimes for quality.",
+    "Mostly for the status."
+   ],
+   "kw": [
+    "brand",
+    "luxury"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+{
+ "topic": "sports",
+ "scenarios": [
+  {
+   "id": "sports.playing",
+   "title": "Playing sports",
+   "lv": "A1-C2",
+   "entry": [
+    "sports.play_sport",
+    "sports.child_sport",
+    "sports.team_individual"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "sports.watching",
+   "title": "Watching sports",
+   "lv": "A1-C2",
+   "entry": [
+    "sports.watch_sport",
+    "sports.live_game",
+    "sports.olympics",
+    "sports.salaries_c"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "sports.trying",
+   "title": "New sports",
+   "lv": "A2-C2",
+   "entry": [
+    "sports.try_sport",
+    "sports.sport_society"
+   ],
+   "w": 0.7
+  }
+ ],
+ "questions": [
+  {
+   "id": "sports.play_sport",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Do you play any sports?",
+    "Do you like playing sports?"
+   ],
+   "s": [
+    "Yes, I play football.",
+    "Yes, tennis.",
+    "No, I don't."
+   ],
+   "b": [
+    "I'm not very sporty, but I love watching tennis."
+   ],
+   "n": {
+    "yes": [
+     "sports.sport_which"
+    ],
+    "no": [
+     "sports.watch_sport"
+    ],
+    "int:ans.watch_not_play": [
+     "sports.watch_sport"
+    ],
+    "int:ans.play_team_sport": [
+     "sports.sport_which"
+    ]
+   },
+   "slot": "sport",
+   "kw": [
+    "sport",
+    "play"
+   ]
+  },
+  {
+   "id": "sports.sport_which",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "Which sport do you play?",
+    "What sport do you play?"
+   ],
+   "s": [
+    "Soccer.",
+    "Basketball.",
+    "Badminton."
+   ],
+   "n": {
+    "any": [
+     "sports.sport_where"
+    ]
+   },
+   "kw": [
+    "sport"
+   ]
+  },
+  {
+   "id": "sports.sport_where",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "Where do you play?",
+    "Who do you play with?"
+   ],
+   "s": [
+    "In the park.",
+    "With my friends.",
+    "At school."
+   ]
+  },
+  {
+   "id": "sports.watch_sport",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Do you like watching sports on TV?",
+    "Do you watch any sports?"
+   ],
+   "s": [
+    "Yes, football.",
+    "Sometimes.",
+    "No, never."
+   ],
+   "n": {
+    "yes": [
+     "sports.fav_team"
+    ],
+    "no": [
+     "sports.sport_why_not"
+    ]
+   },
+   "kw": [
+    "watch",
+    "sport",
+    "tv"
+   ]
+  },
+  {
+   "id": "sports.fav_team",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "Do you have a favorite team?",
+    "Which team do you support?"
+   ],
+   "s": [
+    "Yes, Real Madrid.",
+    "I like my local team.",
+    "Not really."
+   ],
+   "n": {
+    "any": [
+     "sports.team_last"
+    ]
+   },
+   "kw": [
+    "team"
+   ]
+  },
+  {
+   "id": "sports.team_last",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "How did they do in their last game?",
+    "When did you last watch them play?"
+   ],
+   "s": [
+    "They won!",
+    "They lost, unfortunately."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "sports.sport_why_not",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Why don't you like sports?",
+    "What do you prefer to do instead?"
+   ],
+   "s": [
+    "I find them boring.",
+    "I prefer music."
+   ]
+  },
+  {
+   "id": "sports.child_sport",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "What sports did you play at school?",
+    "Did you play any sports when you were a child?"
+   ],
+   "s": [
+    "I played basketball.",
+    "I did swimming lessons."
+   ],
+   "kw": [
+    "school",
+    "sport"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "sports.live_game",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Have you ever been to a live game?",
+    "Have you ever watched a match in a stadium?"
+   ],
+   "s": [
+    "Yes, a football game.",
+    "No, never."
+   ],
+   "n": {
+    "yes": [
+     "sports.live_game_how"
+    ]
+   },
+   "kw": [
+    "stadium",
+    "match"
+   ]
+  },
+  {
+   "id": "sports.live_game_how",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What was the atmosphere like?",
+    "Who was playing?"
+   ],
+   "s": [
+    "It was amazing and loud.",
+    "My favorite team."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "sports.try_sport",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Is there a sport you'd like to try?",
+    "What sport looks fun to you?"
+   ],
+   "s": [
+    "Surfing.",
+    "Skiing.",
+    "Rock climbing."
+   ],
+   "kw": [
+    "sport",
+    "try"
+   ]
+  },
+  {
+   "id": "sports.team_individual",
+   "lv": "B1-C2",
+   "type": "choice",
+   "t": [
+    "Do you prefer team sports or individual sports?",
+    "Team sports or individual sports – which suit you better?"
+   ],
+   "s": [
+    "Team sports.",
+    "Individual sports."
+   ],
+   "n": {
+    "any": [
+     "sports.team_why"
+    ]
+   },
+   "kw": [
+    "team"
+   ],
+   "opts": [
+    "team sports",
+    "individual sports"
+   ]
+  },
+  {
+   "id": "sports.team_why",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Why do you think that suits you?",
+    "What do you like about them?"
+   ],
+   "s": [
+    "I like working with others.",
+    "I can go at my own pace."
+   ]
+  },
+  {
+   "id": "sports.olympics",
+   "lv": "B1-C2",
+   "type": "yes_no",
+   "t": [
+    "Do you watch the Olympics?",
+    "Do you follow big events like the World Cup?"
+   ],
+   "s": [
+    "Yes, I love the Olympics.",
+    "Only the World Cup."
+   ],
+   "n": {
+    "any": [
+     "sports.olympic_moment"
+    ]
+   },
+   "kw": [
+    "olympics",
+    "world",
+    "cup"
+   ]
+  },
+  {
+   "id": "sports.olympic_moment",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What's a sports moment you'll never forget?",
+    "Which event do you enjoy watching the most?"
+   ],
+   "s": [
+    "When my country won a gold medal.",
+    "The final of the World Cup."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "sports.salaries_c",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "Do you think professional athletes are paid too much?",
+    "Should famous athletes be role models for young people?"
+   ],
+   "s": [
+    "Yes, the salaries are crazy.",
+    "I think they have a responsibility."
+   ],
+   "kw": [
+    "athlete"
+   ]
+  },
+  {
+   "id": "sports.sport_society",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "What role does sport play in bringing people together?",
+    "Can sport ever be completely separate from politics?"
+   ],
+   "s": [
+    "It unites people from different backgrounds.",
+    "Not really, they're often connected."
+   ],
+   "kw": [
+    "sport"
+   ]
+  }
+ ]
+}

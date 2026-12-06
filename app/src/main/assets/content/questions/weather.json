@@ -1,0 +1,311 @@
+{
+ "topic": "weather",
+ "scenarios": [
+  {
+   "id": "weather.today",
+   "title": "Today's weather",
+   "lv": "A1-C2",
+   "entry": [
+    "weather.today",
+    "weather.forecast",
+    "weather.mood"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "weather.seasons",
+   "title": "Seasons",
+   "lv": "A1-C2",
+   "entry": [
+    "weather.season",
+    "weather.hot_cold",
+    "weather.rain_day"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "weather.climate",
+   "title": "Weather and climate",
+   "lv": "A2-C2",
+   "entry": [
+    "weather.hometown_weather",
+    "weather.extreme",
+    "weather.climate",
+    "weather.climate_c"
+   ],
+   "w": 1.0
+  }
+ ],
+ "questions": [
+  {
+   "id": "weather.today",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What's the weather like today?",
+    "How is the weather where you are?"
+   ],
+   "s": [
+    "It's sunny.",
+    "It's raining.",
+    "It's cold and cloudy."
+   ],
+   "b": [
+    "I can't see outside, but I hope it's sunny where you are!"
+   ],
+   "n": {
+    "any": [
+     "weather.weather_feel"
+    ]
+   },
+   "kw": [
+    "weather",
+    "today"
+   ]
+  },
+  {
+   "id": "weather.weather_feel",
+   "lv": "A1-B2",
+   "type": "yes_no",
+   "t": [
+    "Do you like this kind of weather?",
+    "Is it good weather for you?"
+   ],
+   "s": [
+    "Yes, I love it.",
+    "No, it's too cold."
+   ],
+   "n": {
+    "any": [
+     "weather.weather_do"
+    ]
+   }
+  },
+  {
+   "id": "weather.weather_do",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What do you like to do on a day like this?",
+    "What are you going to do today?"
+   ],
+   "s": [
+    "Go for a walk.",
+    "Stay inside.",
+    "Read a book."
+   ]
+  },
+  {
+   "id": "weather.season",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What's your favorite season?",
+    "Which season do you like best?"
+   ],
+   "s": [
+    "Summer.",
+    "I love spring.",
+    "Winter."
+   ],
+   "b": [
+    "Spring is my favorite season."
+   ],
+   "n": {
+    "any": [
+     "weather.season_why"
+    ]
+   },
+   "slot": "season",
+   "kw": [
+    "season"
+   ]
+  },
+  {
+   "id": "weather.season_why",
+   "lv": "A1-C2",
+   "type": "open",
+   "t": [
+    "Why do you like it?",
+    "What do you usually do in that season?"
+   ],
+   "s": [
+    "It's warm.",
+    "I love the colors.",
+    "I can go skiing."
+   ]
+  },
+  {
+   "id": "weather.rain_day",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What do you do on rainy days?",
+    "Do you like rainy days?"
+   ],
+   "s": [
+    "I watch movies.",
+    "I sleep a lot.",
+    "I like the sound of rain."
+   ],
+   "kw": [
+    "rain"
+   ]
+  },
+  {
+   "id": "weather.hot_cold",
+   "lv": "A1-B1",
+   "type": "choice",
+   "t": [
+    "Do you prefer hot weather or cold weather?",
+    "Hot or cold – which weather do you prefer?"
+   ],
+   "s": [
+    "Hot weather.",
+    "Cold weather."
+   ],
+   "n": {
+    "any": [
+     "weather.hot_why"
+    ]
+   },
+   "kw": [
+    "hot",
+    "cold"
+   ],
+   "opts": [
+    "hot",
+    "cold"
+   ]
+  },
+  {
+   "id": "weather.hot_why",
+   "lv": "A1-C2",
+   "type": "open",
+   "t": [
+    "Why?",
+    "What do you like about it?"
+   ],
+   "s": [
+    "I love the sun.",
+    "I like wearing sweaters."
+   ]
+  },
+  {
+   "id": "weather.hometown_weather",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "What's the weather usually like in your hometown?",
+    "Does it rain a lot where you live?"
+   ],
+   "s": [
+    "It's hot and humid.",
+    "It rains a lot in autumn."
+   ],
+   "kw": [
+    "hometown"
+   ]
+  },
+  {
+   "id": "weather.extreme",
+   "lv": "A2-C2",
+   "type": "yes_no",
+   "t": [
+    "Have you ever experienced extreme weather?",
+    "Have you ever been in a big storm?"
+   ],
+   "s": [
+    "Yes, a typhoon.",
+    "No, never."
+   ],
+   "n": {
+    "yes": [
+     "weather.extreme_what"
+    ]
+   },
+   "kw": [
+    "storm"
+   ]
+  },
+  {
+   "id": "weather.extreme_what",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What happened?",
+    "How did you feel?"
+   ],
+   "s": [
+    "The power went out.",
+    "I was scared."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "weather.forecast",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Do you check the weather forecast every day?",
+    "Do you trust the weather forecast?"
+   ],
+   "s": [
+    "Yes, every morning.",
+    "Not really."
+   ],
+   "kw": [
+    "forecast"
+   ]
+  },
+  {
+   "id": "weather.mood",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Do you think the weather affects your mood?",
+    "How do you feel on gray, cloudy days?"
+   ],
+   "s": [
+    "Yes, I feel tired when it's gray.",
+    "Not really."
+   ],
+   "kw": [
+    "mood"
+   ]
+  },
+  {
+   "id": "weather.climate",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "Have you noticed any changes in the weather where you live over the years?",
+    "What do you think individuals can do about climate change?"
+   ],
+   "s": [
+    "Summers are much hotter now.",
+    "Use less energy and travel less by plane."
+   ],
+   "kw": [
+    "climate",
+    "change"
+   ]
+  },
+  {
+   "id": "weather.climate_c",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "Who should take the most responsibility for fighting climate change: governments, companies or individuals?",
+    "Are you optimistic about our ability to slow down climate change?"
+   ],
+   "s": [
+    "Governments and big companies.",
+    "Cautiously optimistic."
+   ],
+   "kw": [
+    "climate"
+   ]
+  }
+ ]
+}

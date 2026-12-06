@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout android:id="@+id/list_panel" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:padding="12dp">
+        <com.google.android.material.button.MaterialButton android:id="@+id/review_button" android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/filters" android:layout_width="match_parent"
+            android:layout_height="wrap_content" app:selectionRequired="true" app:singleSelection="true">
+            <com.google.android.material.chip.Chip android:id="@+id/filter_all" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/vocab_filter_all" />
+            <com.google.android.material.chip.Chip android:id="@+id/filter_learning" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vocab_filter_learning" />
+            <com.google.android.material.chip.Chip android:id="@+id/filter_mastered" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vocab_filter_mastered" />
+        </com.google.android.material.chip.ChipGroup>
+        <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32dp"
+            android:gravity="center" android:text="@string/vocab_empty" android:visibility="gone" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/word_list" android:layout_width="match_parent"
+            android:layout_height="0dp" android:layout_weight="1" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/review_panel" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:padding="16dp" android:visibility="gone" android:background="?android:attr/colorBackground">
+        <ImageButton android:id="@+id/close_review" android:layout_width="48dp" android:layout_height="48dp" android:layout_gravity="end"
+            android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/cancel" android:src="@drawable/ic_close" />
+        <TextView android:id="@+id/review_counter" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" />
+        <com.google.android.material.card.MaterialCardView style="@style/Widget.LolaSpeak.Card" android:layout_width="match_parent"
+            android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center"
+                android:orientation="vertical">
+                <TextView android:id="@+id/review_word" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textAppearance="?attr/textAppearanceHeadlineMedium" android:textStyle="bold" />
+                <TextView android:id="@+id/review_pos" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textAppearance="?attr/textAppearanceBodySmall" />
+                <TextView android:id="@+id/review_definition" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp" android:gravity="center" android:textAppearance="?attr/textAppearanceBodyLarge"
+                    android:visibility="invisible" />
+                <TextView android:id="@+id/review_example" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:gravity="center" android:textStyle="italic" android:visibility="invisible" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton android:id="@+id/show_button" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/vocab_show" />
+        <LinearLayout android:id="@+id/grade_panel" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:orientation="horizontal" android:visibility="gone">
+            <com.google.android.material.button.MaterialButton android:id="@+id/grade_again" style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/vocab_again" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/grade_hard" style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="4dp" android:text="@string/vocab_hard" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/grade_good"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="4dp" android:text="@string/vocab_good" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/grade_easy" style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="4dp" android:text="@string/vocab_easy" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

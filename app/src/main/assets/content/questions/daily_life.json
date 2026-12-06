@@ -1,0 +1,602 @@
+{
+ "topic": "daily_life",
+ "scenarios": [
+  {
+   "id": "daily_life.mornings",
+   "title": "Mornings",
+   "lv": "A1-C2",
+   "entry": [
+    "daily_life.wake_up",
+    "daily_life.morning_feel",
+    "daily_life.routine_b",
+    "daily_life.routine_c"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "daily_life.evenings",
+   "title": "Evenings and sleep",
+   "lv": "A1-C2",
+   "entry": [
+    "daily_life.evening",
+    "daily_life.bedtime",
+    "daily_life.routine_b"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "daily_life.home",
+   "title": "Home and food",
+   "lv": "A1-B2",
+   "entry": [
+    "daily_life.cook_who",
+    "daily_life.chores",
+    "daily_life.breakfast"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "daily_life.weekends",
+   "title": "Weekends",
+   "lv": "A1-C2",
+   "entry": [
+    "daily_life.weekend",
+    "daily_life.routine_c"
+   ],
+   "w": 0.8
+  }
+ ],
+ "questions": [
+  {
+   "id": "daily_life.wake_up",
+   "lv": "A1-A2",
+   "type": "open",
+   "t": [
+    "What time do you wake up?",
+    "What time do you get up in the morning?"
+   ],
+   "s": [
+    "I wake up at seven.",
+    "I get up at six thirty.",
+    "I usually wake up late."
+   ],
+   "b": [
+    "I usually wake up at six. I'm an early bird!"
+   ],
+   "n": {
+    "any": [
+     "daily_life.breakfast",
+     "daily_life.morning_feel"
+    ],
+    "int:ans.wake_early": [
+     "daily_life.morning_best"
+    ],
+    "int:ans.wake_late": [
+     "daily_life.night_owl"
+    ]
+   },
+   "slot": "wake_time",
+   "kw": [
+    "morning",
+    "wake"
+   ]
+  },
+  {
+   "id": "daily_life.breakfast",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What do you usually eat for breakfast?",
+    "What do you have for breakfast?"
+   ],
+   "s": [
+    "I eat eggs and toast.",
+    "I just drink coffee.",
+    "I don't eat breakfast."
+   ],
+   "b": [
+    "I love toast with butter and a cup of tea."
+   ],
+   "n": {
+    "cat:drink": [
+     "daily_life.coffee_tea"
+    ],
+    "any": [
+     "daily_life.cook_who"
+    ]
+   },
+   "kw": [
+    "breakfast",
+    "food"
+   ]
+  },
+  {
+   "id": "daily_life.morning_feel",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Are you a morning person?",
+    "Do you feel good in the morning?"
+   ],
+   "s": [
+    "Yes, I love mornings.",
+    "No, I'm a night owl."
+   ],
+   "b": [
+    "I am! I feel very fresh in the morning."
+   ],
+   "n": {
+    "yes": [
+     "daily_life.morning_best"
+    ],
+    "no": [
+     "daily_life.night_owl"
+    ]
+   },
+   "kw": [
+    "morning"
+   ]
+  },
+  {
+   "id": "daily_life.morning_best",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What do you like most about mornings?",
+    "What's the best thing about your mornings?"
+   ],
+   "s": [
+    "It's quiet.",
+    "I like my first coffee.",
+    "I have more energy."
+   ]
+  },
+  {
+   "id": "daily_life.night_owl",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "When do you feel most awake?",
+    "What time of day do you have the most energy?"
+   ],
+   "s": [
+    "In the evening.",
+    "Late at night.",
+    "After lunch."
+   ]
+  },
+  {
+   "id": "daily_life.coffee_tea",
+   "lv": "A1-B1",
+   "type": "choice",
+   "t": [
+    "Do you prefer coffee or tea?",
+    "Which do you like more, coffee or tea?"
+   ],
+   "s": [
+    "Coffee, definitely.",
+    "I prefer tea.",
+    "Both!"
+   ],
+   "kw": [
+    "coffee",
+    "tea"
+   ],
+   "opts": [
+    "coffee",
+    "tea"
+   ]
+  },
+  {
+   "id": "daily_life.cook_who",
+   "lv": "A1-B1",
+   "type": "yes_no",
+   "t": [
+    "Do you cook at home?",
+    "Do you like to cook?"
+   ],
+   "s": [
+    "Yes, I cook every day.",
+    "No, not really.",
+    "Sometimes."
+   ],
+   "b": [
+    "I like cooking simple meals, like pasta."
+   ],
+   "n": {
+    "yes": [
+     "daily_life.cook_what"
+    ],
+    "no": [
+     "daily_life.eat_where"
+    ]
+   },
+   "kw": [
+    "cook",
+    "home"
+   ]
+  },
+  {
+   "id": "daily_life.cook_what",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What do you like to cook?",
+    "What's your favorite thing to cook?"
+   ],
+   "s": [
+    "I like to cook pasta.",
+    "I make soup.",
+    "I cook rice and vegetables."
+   ],
+   "kw": [
+    "cook"
+   ]
+  },
+  {
+   "id": "daily_life.eat_where",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "So where do you usually eat?",
+    "Who cooks in your home?"
+   ],
+   "s": [
+    "My mom cooks.",
+    "I often buy food.",
+    "My roommate cooks."
+   ]
+  },
+  {
+   "id": "daily_life.evening",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What do you usually do in the evening?",
+    "What do you do after dinner?"
+   ],
+   "s": [
+    "I watch TV.",
+    "I read a book.",
+    "I play games."
+   ],
+   "b": [
+    "In the evening, I like to read and relax."
+   ],
+   "n": {
+    "any": [
+     "daily_life.evening_relax",
+     "daily_life.bedtime"
+    ],
+    "int:ans.evening_relax": [
+     "daily_life.evening_relax"
+    ],
+    "int:ans.evening_cook": [
+     "daily_life.cook_what"
+    ],
+    "int:ans.evening_tv": [
+     "daily_life.evening_relax"
+    ]
+   },
+   "slot": "evening",
+   "kw": [
+    "evening"
+   ]
+  },
+  {
+   "id": "daily_life.evening_relax",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What helps you relax at the end of the day?",
+    "How do you like to unwind in the evening?"
+   ],
+   "s": [
+    "Music helps me relax.",
+    "A hot shower.",
+    "Talking to my family."
+   ],
+   "kw": [
+    "relax"
+   ]
+  },
+  {
+   "id": "daily_life.bedtime",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What time do you go to bed?",
+    "When do you usually go to sleep?"
+   ],
+   "s": [
+    "I go to bed at eleven.",
+    "Around midnight.",
+    "Very late!"
+   ],
+   "n": {
+    "any": [
+     "daily_life.sleep_enough"
+    ]
+   },
+   "kw": [
+    "sleep",
+    "bed"
+   ]
+  },
+  {
+   "id": "daily_life.sleep_enough",
+   "lv": "A2-C2",
+   "type": "yes_no",
+   "t": [
+    "Do you usually get enough sleep?",
+    "Do you sleep well most nights?"
+   ],
+   "s": [
+    "Yes, I sleep well.",
+    "No, not really."
+   ],
+   "n": {
+    "no": [
+     "daily_life.sleep_why"
+    ]
+   },
+   "kw": [
+    "sleep"
+   ]
+  },
+  {
+   "id": "daily_life.sleep_why",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What usually keeps you up at night?",
+    "Why do you think that is?"
+   ],
+   "s": [
+    "My phone.",
+    "Stress from work.",
+    "My neighbors are noisy."
+   ]
+  },
+  {
+   "id": "daily_life.chores",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What housework do you do at home?",
+    "Which chores do you do at home?"
+   ],
+   "s": [
+    "I wash the dishes.",
+    "I clean my room.",
+    "I do the laundry."
+   ],
+   "b": [
+    "I don't mind cleaning, but I hate ironing!"
+   ],
+   "n": {
+    "any": [
+     "daily_life.chore_hate"
+    ]
+   },
+   "kw": [
+    "clean",
+    "chores",
+    "home"
+   ]
+  },
+  {
+   "id": "daily_life.chore_hate",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Which chore do you hate the most?",
+    "What's your least favorite chore?"
+   ],
+   "s": [
+    "Ironing.",
+    "Cleaning the bathroom.",
+    "Washing the dishes."
+   ],
+   "kw": [
+    "chores"
+   ]
+  },
+  {
+   "id": "daily_life.routine_b",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What does a typical weekday look like for you?",
+    "Can you walk me through a normal day in your life?"
+   ],
+   "s": [
+    "I get up early and go to work.",
+    "I study in the morning and work in the afternoon."
+   ],
+   "b": [
+    "A typical day for me starts with coffee and ends with a good book."
+   ],
+   "n": {
+    "any": [
+     "daily_life.routine_change",
+     "daily_life.commute"
+    ]
+   },
+   "kw": [
+    "routine",
+    "day"
+   ]
+  },
+  {
+   "id": "daily_life.commute",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "How do you get to work or school?",
+    "How long does it take you to get to work or school?"
+   ],
+   "s": [
+    "I take the bus.",
+    "I drive.",
+    "I walk. It takes ten minutes."
+   ],
+   "n": {
+    "any": [
+     "daily_life.commute_do"
+    ],
+    "int:ans.commute_walk": [
+     "daily_life.commute_do"
+    ],
+    "int:ans.commute_bus": [
+     "daily_life.commute_do"
+    ],
+    "int:ans.commute_motorbike": [
+     "daily_life.commute_do"
+    ],
+    "int:ans.commute_car": [
+     "daily_life.commute_do"
+    ],
+    "int:ans.commute_bike": [
+     "daily_life.commute_do"
+    ],
+    "int:ans.commute_train": [
+     "daily_life.commute_do"
+    ]
+   },
+   "slot": "commute",
+   "kw": [
+    "bus",
+    "car",
+    "train",
+    "work",
+    "school"
+   ]
+  },
+  {
+   "id": "daily_life.commute_do",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What do you do during your commute?",
+    "How do you spend the time on your way there?"
+   ],
+   "s": [
+    "I listen to podcasts.",
+    "I read the news.",
+    "I just look out the window."
+   ]
+  },
+  {
+   "id": "daily_life.routine_change",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "If you could change one thing about your daily routine, what would it be?",
+    "Is there anything you'd like to change about your routine?"
+   ],
+   "s": [
+    "I'd like to wake up earlier.",
+    "I would exercise more.",
+    "I'd spend less time on my phone."
+   ],
+   "kw": [
+    "routine",
+    "change"
+   ]
+  },
+  {
+   "id": "daily_life.routine_c",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "To what extent do you think routines help or limit creativity?",
+    "Some people say routines kill spontaneity. How do you feel about that?"
+   ],
+   "s": [
+    "I think routines free up mental energy.",
+    "Too much routine can feel boring."
+   ],
+   "n": {
+    "any": [
+     "daily_life.balance_c"
+    ]
+   },
+   "kw": [
+    "routine",
+    "creativity"
+   ]
+  },
+  {
+   "id": "daily_life.balance_c",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "How do you strike a balance between your responsibilities and your free time?",
+    "What strategies do you use to keep a healthy work-life balance?"
+   ],
+   "s": [
+    "I try to keep my evenings free.",
+    "I schedule time for myself."
+   ],
+   "kw": [
+    "balance"
+   ]
+  },
+  {
+   "id": "daily_life.weekend",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What do you usually do on the weekend?",
+    "How do you spend your weekends?"
+   ],
+   "s": [
+    "I sleep late.",
+    "I meet my friends.",
+    "I go shopping."
+   ],
+   "b": [
+    "On weekends, I love long walks in the park."
+   ],
+   "n": {
+    "any": [
+     "daily_life.weekend_best"
+    ],
+    "int:ans.stay_home": [
+     "daily_life.weekend_best"
+    ],
+    "int:ans.hang_out_friends": [
+     "daily_life.weekend_best"
+    ],
+    "int:ans.family_time": [
+     "daily_life.weekend_best"
+    ],
+    "int:ans.do_housework": [
+     "daily_life.chore_hate"
+    ]
+   },
+   "slot": "weekend",
+   "kw": [
+    "weekend"
+   ]
+  },
+  {
+   "id": "daily_life.weekend_best",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What's your idea of a perfect weekend?",
+    "What would your perfect weekend look like?"
+   ],
+   "s": [
+    "Sleeping late and eating good food.",
+    "A trip to the beach.",
+    "Time with my family."
+   ],
+   "kw": [
+    "weekend"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "topic": "business",
+ "scenarios": [
+  {
+   "id": "business.startup",
+   "title": "Starting a business",
+   "lv": "A2-C2",
+   "entry": [
+    "business.own_business",
+    "business.small_big"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "business.brands",
+   "title": "Companies and customers",
+   "lv": "A2-C2",
+   "entry": [
+    "business.fav_company",
+    "business.customer_service",
+    "business.ethics"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "business.marketing",
+   "title": "Marketing and deals",
+   "lv": "A2-C2",
+   "entry": [
+    "business.ads",
+    "business.negotiate",
+    "business.meetings",
+    "business.economy"
+   ],
+   "w": 1.0
+  }
+ ],
+ "questions": [
+  {
+   "id": "business.own_business",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Would you like to have your own business?",
+    "Have you ever wanted to start a business?"
+   ],
+   "s": [
+    "Yes, a small cafe.",
+    "No, it's too risky."
+   ],
+   "b": [
+    "If I had a business, I'd open a little bookshop."
+   ],
+   "n": {
+    "yes": [
+     "business.what_business"
+    ],
+    "no": [
+     "business.why_not_business"
+    ]
+   },
+   "kw": [
+    "business",
+    "start"
+   ]
+  },
+  {
+   "id": "business.what_business",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What kind of business would you start?",
+    "What would you sell?"
+   ],
+   "s": [
+    "A coffee shop.",
+    "An online clothing store.",
+    "An app for students."
+   ],
+   "n": {
+    "any": [
+     "business.business_name"
+    ]
+   },
+   "kw": [
+    "business"
+   ]
+  },
+  {
+   "id": "business.business_name",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What would you call it?",
+    "Who would your customers be?"
+   ],
+   "s": [
+    "I'd call it 'Morning Cup'.",
+    "Young people."
+   ]
+  },
+  {
+   "id": "business.why_not_business",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What do you think is the hardest part of running a business?",
+    "What would worry you the most about it?"
+   ],
+   "s": [
+    "Finding customers.",
+    "Money problems.",
+    "Long working hours."
+   ]
+  },
+  {
+   "id": "business.fav_company",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "What's a company you really like?",
+    "Which brand do you buy from often?"
+   ],
+   "s": [
+    "I like a local bakery.",
+    "I often buy sports clothes from one brand."
+   ],
+   "n": {
+    "any": [
+     "business.company_why"
+    ]
+   },
+   "kw": [
+    "company",
+    "brand"
+   ]
+  },
+  {
+   "id": "business.company_why",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Why do you like it?",
+    "What makes it different from other companies?"
+   ],
+   "s": [
+    "Their products are good quality.",
+    "Their service is excellent."
+   ]
+  },
+  {
+   "id": "business.customer_service",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "Have you ever had really good customer service?",
+    "Tell me about a time a shop helped you a lot."
+   ],
+   "s": [
+    "Yes, at a phone store.",
+    "The waiter was very helpful."
+   ],
+   "n": {
+    "any": [
+     "business.bad_service"
+    ]
+   },
+   "kw": [
+    "customer",
+    "service"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "business.bad_service",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What about bad customer service? What happened?",
+    "How do you usually react when the service is bad?"
+   ],
+   "s": [
+    "The staff were rude.",
+    "I write a review."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "business.ads",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Do ads on social media make you buy things?",
+    "Do you often notice advertisements?"
+   ],
+   "s": [
+    "Sometimes.",
+    "No, I ignore them."
+   ],
+   "n": {
+    "any": [
+     "business.ad_memorable"
+    ]
+   },
+   "kw": [
+    "advertising",
+    "ads"
+   ]
+  },
+  {
+   "id": "business.ad_memorable",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Is there an advertisement that you still remember?",
+    "What makes an advertisement effective in your opinion?"
+   ],
+   "s": [
+    "A funny ad with a dog.",
+    "A good story."
+   ]
+  },
+  {
+   "id": "business.meetings",
+   "lv": "B1-B2",
+   "type": "open",
+   "t": [
+    "Do you think business meetings are useful?",
+    "How often do you have meetings?"
+   ],
+   "s": [
+    "Some are useful.",
+    "Too often!"
+   ],
+   "kw": [
+    "meeting"
+   ]
+  },
+  {
+   "id": "business.negotiate",
+   "lv": "B1-C2",
+   "type": "yes_no",
+   "t": [
+    "Are you good at negotiating?",
+    "Have you ever negotiated a price or a salary?"
+   ],
+   "s": [
+    "Not really.",
+    "Yes, I got a better price."
+   ],
+   "n": {
+    "any": [
+     "business.negotiate_tip"
+    ]
+   },
+   "kw": [
+    "negotiate"
+   ]
+  },
+  {
+   "id": "business.negotiate_tip",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "What's your best tip for a successful negotiation?",
+    "What mistakes do people make when they negotiate?"
+   ],
+   "s": [
+    "Know what you want.",
+    "Don't accept the first offer."
+   ]
+  },
+  {
+   "id": "business.small_big",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "Do you think small local businesses can compete with large corporations?",
+    "What advantages do small businesses have over big ones?"
+   ],
+   "s": [
+    "They offer personal service.",
+    "It's hard because of prices."
+   ],
+   "kw": [
+    "small",
+    "business"
+   ]
+  },
+  {
+   "id": "business.ethics",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "Should companies be responsible for solving social problems, or just for making a profit?",
+    "How much should a company's values influence where you spend your money?"
+   ],
+   "s": [
+    "I think they have a responsibility.",
+    "Profit comes first, but ethics matter."
+   ],
+   "kw": [
+    "ethics"
+   ]
+  },
+  {
+   "id": "business.economy",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "How do you think the economy will change over the next decade?",
+    "What industries do you think will grow the most in the future?"
+   ],
+   "s": [
+    "Green energy will grow.",
+    "Technology and healthcare."
+   ],
+   "kw": [
+    "economy"
+   ]
+  }
+ ]
+}

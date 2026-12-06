@@ -1,0 +1,363 @@
+{
+ "topic": "money",
+ "scenarios": [
+  {
+   "id": "money.habits",
+   "title": "Saving and spending",
+   "lv": "A1-C2",
+   "entry": [
+    "money.save_spend",
+    "money.budget",
+    "money.happiness"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "money.everyday",
+   "title": "Everyday money",
+   "lv": "A1-C2",
+   "entry": [
+    "money.cash_card",
+    "money.expensive",
+    "money.pocket_money",
+    "money.cashless_c"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "money.dreams",
+   "title": "Big money dreams",
+   "lv": "A2-C2",
+   "entry": [
+    "money.lottery",
+    "money.invest",
+    "money.kids_money"
+   ],
+   "w": 1.0
+  }
+ ],
+ "questions": [
+  {
+   "id": "money.save_spend",
+   "lv": "A1-B1",
+   "type": "choice",
+   "t": [
+    "Are you a saver or a spender?",
+    "Do you like to save money or spend it?"
+   ],
+   "s": [
+    "I'm a saver.",
+    "I'm a spender!",
+    "A bit of both."
+   ],
+   "b": [
+    "I'm a saver, but I love spending money on books."
+   ],
+   "n": {
+    "opt:0": [
+     "money.save_for"
+    ],
+    "opt:1": [
+     "money.spend_on"
+    ],
+    "any": [
+     "money.spend_on"
+    ],
+    "int:ans.save_money": [
+     "money.save_for"
+    ],
+    "int:ans.spend_money": [
+     "money.spend_on"
+    ]
+   },
+   "kw": [
+    "save",
+    "spend",
+    "money"
+   ],
+   "opts": [
+    "saver",
+    "spender"
+   ]
+  },
+  {
+   "id": "money.save_for",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What are you saving for?",
+    "What do you want to buy with your savings?"
+   ],
+   "s": [
+    "A car.",
+    "A trip to Japan.",
+    "A new laptop."
+   ],
+   "kw": [
+    "save"
+   ]
+  },
+  {
+   "id": "money.spend_on",
+   "lv": "A1-B2",
+   "type": "open",
+   "t": [
+    "What do you spend most of your money on?",
+    "What do you like to buy?"
+   ],
+   "s": [
+    "Food.",
+    "Clothes.",
+    "Going out with friends."
+   ],
+   "kw": [
+    "spend"
+   ]
+  },
+  {
+   "id": "money.cash_card",
+   "lv": "A1-B1",
+   "type": "choice",
+   "t": [
+    "Do you usually pay with cash or with a card?",
+    "Cash or card – what do you use more?"
+   ],
+   "s": [
+    "Card.",
+    "Cash.",
+    "My phone."
+   ],
+   "kw": [
+    "cash",
+    "card",
+    "pay"
+   ],
+   "opts": [
+    "cash",
+    "card"
+   ]
+  },
+  {
+   "id": "money.pocket_money",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Did you get pocket money as a child?",
+    "Did your parents give you money when you were young?"
+   ],
+   "s": [
+    "Yes, every week.",
+    "No, I didn't."
+   ],
+   "n": {
+    "any": [
+     "money.first_money"
+    ]
+   },
+   "kw": [
+    "child",
+    "money"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "money.first_money",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What did you buy with your first money?",
+    "What was your first job?"
+   ],
+   "s": [
+    "Candy and toys.",
+    "I worked in a cafe."
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "money.budget",
+   "lv": "A2-B2",
+   "type": "yes_no",
+   "t": [
+    "Do you have a budget?",
+    "Do you plan how you spend your money every month?"
+   ],
+   "s": [
+    "Yes, I use an app.",
+    "No, I should!"
+   ],
+   "n": {
+    "yes": [
+     "money.budget_how"
+    ],
+    "no": [
+     "money.budget_tip"
+    ]
+   },
+   "kw": [
+    "budget"
+   ]
+  },
+  {
+   "id": "money.budget_how",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "How do you keep track of your spending?",
+    "What is your biggest expense every month?"
+   ],
+   "s": [
+    "With a spreadsheet.",
+    "Rent."
+   ]
+  },
+  {
+   "id": "money.budget_tip",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What's one easy way to save money?",
+    "What's the best money advice you've ever received?"
+   ],
+   "s": [
+    "Cook at home more.",
+    "Don't buy things you don't need."
+   ]
+  },
+  {
+   "id": "money.expensive",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "What is expensive in your city?",
+    "What costs a lot of money where you live?"
+   ],
+   "s": [
+    "Rent.",
+    "Restaurants.",
+    "Public transport."
+   ],
+   "kw": [
+    "expensive"
+   ]
+  },
+  {
+   "id": "money.lottery",
+   "lv": "A2-B2",
+   "type": "open",
+   "t": [
+    "What would you do if you won the lottery?",
+    "If you had a million dollars, what would you buy?"
+   ],
+   "s": [
+    "I'd buy a house.",
+    "I'd travel the world.",
+    "I'd help my family."
+   ],
+   "n": {
+    "any": [
+     "money.lottery_change"
+    ]
+   },
+   "kw": [
+    "lottery"
+   ]
+  },
+  {
+   "id": "money.lottery_change",
+   "lv": "B1-C2",
+   "type": "yes_no",
+   "t": [
+    "Do you think the money would change you?",
+    "Would you keep working?"
+   ],
+   "s": [
+    "I hope not!",
+    "Yes, I would keep working."
+   ]
+  },
+  {
+   "id": "money.happiness",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "Do you think money can buy happiness?",
+    "How much money do you think you need to be happy?"
+   ],
+   "s": [
+    "Not really, but it helps.",
+    "Enough to live comfortably."
+   ],
+   "kw": [
+    "happiness"
+   ]
+  },
+  {
+   "id": "money.invest",
+   "lv": "B2-C2",
+   "type": "yes_no",
+   "t": [
+    "Have you ever invested money?",
+    "Do you think young people should start investing early?"
+   ],
+   "s": [
+    "Yes, a little in stocks.",
+    "Yes, the earlier the better."
+   ],
+   "n": {
+    "any": [
+     "money.invest_risk"
+    ]
+   },
+   "kw": [
+    "invest"
+   ]
+  },
+  {
+   "id": "money.invest_risk",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "How do you feel about taking financial risks?",
+    "What would you never invest in?"
+   ],
+   "s": [
+    "I prefer safe options.",
+    "Cryptocurrency, it's too risky for me."
+   ]
+  },
+  {
+   "id": "money.kids_money",
+   "lv": "B2-C2",
+   "type": "open",
+   "t": [
+    "How should parents teach their children about money?",
+    "At what age should children learn about money?"
+   ],
+   "s": [
+    "Give them pocket money and let them make choices.",
+    "As early as possible."
+   ],
+   "kw": [
+    "children"
+   ]
+  },
+  {
+   "id": "money.cashless_c",
+   "lv": "C1-C2",
+   "type": "open",
+   "t": [
+    "Would a completely cashless society be a good thing?",
+    "How has the rise of digital payments changed people's spending habits?"
+   ],
+   "s": [
+    "It's convenient but bad for privacy.",
+    "People spend more because it doesn't feel real."
+   ],
+   "kw": [
+    "cashless",
+    "digital"
+   ]
+  }
+ ]
+}

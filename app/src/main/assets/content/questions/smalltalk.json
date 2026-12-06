@@ -1,0 +1,330 @@
+{
+ "topic": "smalltalk",
+ "scenarios": [
+  {
+   "id": "smalltalk.greet_today",
+   "title": "How are you",
+   "lv": "A1-C2",
+   "entry": [
+    "smalltalk.how_are_you",
+    "smalltalk.how_day"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "smalltalk.greet_week",
+   "title": "How is your week",
+   "lv": "A2-C2",
+   "entry": [
+    "smalltalk.how_week",
+    "smalltalk.up_to"
+   ],
+   "w": 1.0
+  },
+  {
+   "id": "smalltalk.greet_weekend",
+   "title": "Weekend",
+   "lv": "A1-C2",
+   "entry": [
+    "smalltalk.weekend_how"
+   ],
+   "w": 0.6
+  }
+ ],
+ "questions": [
+  {
+   "id": "smalltalk.how_are_you",
+   "lv": "A1-C2",
+   "type": "open",
+   "t": [
+    "How are you today?",
+    "How are you doing today?",
+    "How's it going today?"
+   ],
+   "s": [
+    "I'm fine, thank you.",
+    "I'm great!",
+    "I'm a little tired."
+   ],
+   "b": [
+    "I'm doing great, thanks for asking!"
+   ],
+   "n": {
+    "positive": [
+     "smalltalk.good_why"
+    ],
+    "negative": [
+     "smalltalk.bad_why"
+    ],
+    "any": [
+     "smalltalk.day_plan"
+    ]
+   },
+   "kw": [
+    "feel"
+   ]
+  },
+  {
+   "id": "smalltalk.how_day",
+   "lv": "A1-C2",
+   "type": "open",
+   "t": [
+    "How was your day?",
+    "How has your day been so far?",
+    "How was your day today?"
+   ],
+   "s": [
+    "It was good. I went shopping.",
+    "It was busy.",
+    "It was boring."
+   ],
+   "b": [
+    "My day was nice and calm. I had a lot of good conversations!"
+   ],
+   "n": {
+    "positive": [
+     "smalltalk.day_best"
+    ],
+    "negative": [
+     "smalltalk.bad_why"
+    ],
+    "any": [
+     "smalltalk.day_did"
+    ]
+   },
+   "kw": [
+    "day"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "smalltalk.how_week",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "How's your week going?",
+    "How has your week been so far?"
+   ],
+   "s": [
+    "It's going well.",
+    "It's very busy.",
+    "Not bad, thanks."
+   ],
+   "b": [
+    "My week is going really well, thanks!"
+   ],
+   "n": {
+    "positive": [
+     "smalltalk.day_best"
+    ],
+    "negative": [
+     "smalltalk.bad_why"
+    ],
+    "any": [
+     "smalltalk.week_plans"
+    ]
+   },
+   "kw": [
+    "week"
+   ]
+  },
+  {
+   "id": "smalltalk.up_to",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "What have you been up to lately?",
+    "What have you been doing recently?"
+   ],
+   "s": [
+    "I've been working a lot.",
+    "I've been studying for an exam.",
+    "Not much, just relaxing."
+   ],
+   "b": [
+    "I've been practicing English with lots of people like you!"
+   ],
+   "n": {
+    "any": [
+     "smalltalk.up_to_more"
+    ]
+   },
+   "kw": [
+    "lately",
+    "recently"
+   ]
+  },
+  {
+   "id": "smalltalk.weekend_how",
+   "lv": "A1-C2",
+   "type": "open",
+   "t": [
+    "How was your weekend?",
+    "Did you have a good weekend?"
+   ],
+   "s": [
+    "It was great! I visited my friends.",
+    "It was relaxing.",
+    "It was too short!"
+   ],
+   "b": [
+    "My weekend was quiet. I read a good book."
+   ],
+   "n": {
+    "positive": [
+     "smalltalk.day_best"
+    ],
+    "negative": [
+     "smalltalk.bad_why"
+    ],
+    "any": [
+     "smalltalk.weekend_did"
+    ]
+   },
+   "kw": [
+    "weekend"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "smalltalk.good_why",
+   "lv": "A1-B1",
+   "type": "open",
+   "t": [
+    "That's good! What did you do today?",
+    "What did you do this morning?"
+   ],
+   "s": [
+    "I worked.",
+    "I went to school.",
+    "I met a friend."
+   ],
+   "kw": [
+    "today"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "smalltalk.day_did",
+   "lv": "A1-C2",
+   "type": "open",
+   "t": [
+    "What did you do today?",
+    "What did you do earlier today?"
+   ],
+   "s": [
+    "I went to work.",
+    "I studied English.",
+    "I stayed at home."
+   ],
+   "kw": [
+    "today"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "smalltalk.day_best",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "What was the best part of it?",
+    "What was the highlight?"
+   ],
+   "s": [
+    "Lunch with my friend.",
+    "I finished a big project.",
+    "I had a long walk."
+   ],
+   "kw": [
+    "best"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "smalltalk.bad_why",
+   "lv": "A1-C2",
+   "type": "open",
+   "t": [
+    "Oh no. What happened?",
+    "I'm sorry to hear that. What happened?"
+   ],
+   "s": [
+    "I was very busy at work.",
+    "I didn't sleep well.",
+    "I had a headache."
+   ],
+   "tense": "past",
+   "easy": "What happened?"
+  },
+  {
+   "id": "smalltalk.day_plan",
+   "lv": "A1-C2",
+   "type": "open",
+   "t": [
+    "What are your plans for the rest of the day?",
+    "What are you going to do later today?"
+   ],
+   "s": [
+    "I'm going to cook dinner.",
+    "I'm going to relax.",
+    "I have to work."
+   ],
+   "kw": [
+    "plan",
+    "later"
+   ],
+   "tense": "future"
+  },
+  {
+   "id": "smalltalk.week_plans",
+   "lv": "A2-C2",
+   "type": "open",
+   "t": [
+    "Do you have any plans for this weekend?",
+    "What are you doing this weekend?"
+   ],
+   "s": [
+    "I'm going to visit my family.",
+    "Not yet.",
+    "I'm going to the beach."
+   ],
+   "kw": [
+    "weekend",
+    "plans"
+   ],
+   "tense": "future"
+  },
+  {
+   "id": "smalltalk.weekend_did",
+   "lv": "A1-C2",
+   "type": "open",
+   "t": [
+    "What did you do?",
+    "What did you do on the weekend?"
+   ],
+   "s": [
+    "I visited my family.",
+    "I went to the movies.",
+    "I relaxed at home."
+   ],
+   "kw": [
+    "weekend"
+   ],
+   "tense": "past"
+  },
+  {
+   "id": "smalltalk.up_to_more",
+   "lv": "B1-C2",
+   "type": "open",
+   "t": [
+    "How is that going?",
+    "And how is that going so far?"
+   ],
+   "s": [
+    "It's going well, thanks.",
+    "It's a bit stressful.",
+    "Pretty good!"
+   ]
+  }
+ ]
+}

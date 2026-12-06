@@ -1,0 +1,4240 @@
+{
+ "words": [
+  {
+   "w": "happy",
+   "pos": "adjective",
+   "d": "feeling good and pleased",
+   "ex": "I am happy to see you.",
+   "lv": "A1",
+   "topic": "general",
+   "syn": [
+    "glad"
+   ]
+  },
+  {
+   "w": "tired",
+   "pos": "adjective",
+   "d": "needing rest or sleep",
+   "ex": "I am tired after work.",
+   "lv": "A1",
+   "topic": "general",
+   "syn": [
+    "sleepy"
+   ]
+  },
+  {
+   "w": "favorite",
+   "pos": "adjective",
+   "d": "liked more than all the others",
+   "ex": "Blue is my favorite color.",
+   "lv": "A1",
+   "topic": "general"
+  },
+  {
+   "w": "often",
+   "pos": "adverb",
+   "d": "many times",
+   "ex": "I often drink tea in the morning.",
+   "lv": "A1",
+   "topic": "general",
+   "syn": [
+    "frequently"
+   ]
+  },
+  {
+   "w": "usually",
+   "pos": "adverb",
+   "d": "in most cases or most of the time",
+   "ex": "I usually get up at seven.",
+   "lv": "A2",
+   "topic": "general",
+   "syn": [
+    "normally"
+   ]
+  },
+  {
+   "w": "enjoy",
+   "pos": "verb",
+   "d": "to like doing something very much",
+   "ex": "I enjoy talking with friends.",
+   "lv": "A2",
+   "topic": "general"
+  },
+  {
+   "w": "interesting",
+   "pos": "adjective",
+   "d": "making you want to know more",
+   "ex": "This book is very interesting.",
+   "lv": "A2",
+   "topic": "general"
+  },
+  {
+   "w": "plan",
+   "pos": "noun",
+   "d": "something you have decided to do in the future",
+   "ex": "What are your plans for the weekend?",
+   "lv": "A2",
+   "topic": "general"
+  },
+  {
+   "w": "actually",
+   "pos": "adverb",
+   "d": "in fact, used to add something true or surprising",
+   "ex": "I actually prefer tea to coffee.",
+   "lv": "B1",
+   "topic": "general",
+   "syn": [
+    "in fact"
+   ]
+  },
+  {
+   "w": "experience",
+   "pos": "noun",
+   "d": "something that happens to you and affects you",
+   "ex": "Traveling alone was a great experience.",
+   "lv": "B1",
+   "topic": "general"
+  },
+  {
+   "w": "opinion",
+   "pos": "noun",
+   "d": "what you think or believe about something",
+   "ex": "In my opinion, the movie was too long.",
+   "lv": "B1",
+   "topic": "general",
+   "syn": [
+    "view"
+   ]
+  },
+  {
+   "w": "recommend",
+   "pos": "verb",
+   "d": "to suggest that something is good",
+   "ex": "Can you recommend a good restaurant?",
+   "lv": "B1",
+   "topic": "general",
+   "syn": [
+    "suggest"
+   ]
+  },
+  {
+   "w": "nevertheless",
+   "pos": "adverb",
+   "d": "in spite of what has just been said",
+   "ex": "It was raining; nevertheless, we went out.",
+   "lv": "B2",
+   "topic": "general",
+   "syn": [
+    "however"
+   ]
+  },
+  {
+   "w": "appreciate",
+   "pos": "verb",
+   "d": "to be grateful for something",
+   "ex": "I really appreciate your help.",
+   "lv": "B2",
+   "topic": "general"
+  },
+  {
+   "w": "point of view",
+   "pos": "phrase",
+   "d": "a particular way of thinking about something",
+   "ex": "From my point of view, it's a good idea.",
+   "lv": "B2",
+   "topic": "general",
+   "syn": [
+    "perspective"
+   ]
+  },
+  {
+   "w": "look forward to",
+   "pos": "phrasal verb",
+   "d": "to feel happy about something that is going to happen",
+   "ex": "I'm looking forward to the holidays.",
+   "lv": "B2",
+   "topic": "general"
+  },
+  {
+   "w": "nuance",
+   "pos": "noun",
+   "d": "a very small difference in meaning or feeling",
+   "ex": "Learners often miss the nuances of a language.",
+   "lv": "C1",
+   "topic": "general",
+   "syn": [
+    "subtlety"
+   ]
+  },
+  {
+   "w": "by and large",
+   "pos": "idiom",
+   "d": "in general, when everything is considered",
+   "ex": "By and large, people here are very friendly.",
+   "lv": "C1",
+   "topic": "general",
+   "syn": [
+    "on the whole"
+   ]
+  },
+  {
+   "w": "tentative",
+   "pos": "adjective",
+   "d": "not certain or not fully decided",
+   "ex": "We made a tentative plan to meet on Friday.",
+   "lv": "C1",
+   "topic": "general"
+  },
+  {
+   "w": "reluctant",
+   "pos": "adjective",
+   "d": "not willing to do something",
+   "ex": "He was reluctant to talk about his past.",
+   "lv": "C1",
+   "topic": "general",
+   "syn": [
+    "unwilling"
+   ]
+  },
+  {
+   "w": "ubiquitous",
+   "pos": "adjective",
+   "d": "seeming to be everywhere",
+   "ex": "Smartphones have become ubiquitous.",
+   "lv": "C2",
+   "topic": "general",
+   "syn": [
+    "omnipresent"
+   ]
+  },
+  {
+   "w": "serendipity",
+   "pos": "noun",
+   "d": "finding something good by chance",
+   "ex": "Meeting my best friend was pure serendipity.",
+   "lv": "C2",
+   "topic": "general"
+  },
+  {
+   "w": "quintessential",
+   "pos": "adjective",
+   "d": "being the most typical example of something",
+   "ex": "Pho is the quintessential Vietnamese dish.",
+   "lv": "C2",
+   "topic": "general"
+  },
+  {
+   "w": "ephemeral",
+   "pos": "adjective",
+   "d": "lasting for a very short time",
+   "ex": "Fame on social media is often ephemeral.",
+   "lv": "C2",
+   "topic": "general",
+   "syn": [
+    "fleeting"
+   ]
+  },
+  {
+   "w": "breakfast",
+   "pos": "noun",
+   "d": "the first meal of the day",
+   "ex": "I have bread and eggs for breakfast.",
+   "lv": "A1",
+   "topic": "daily_life"
+  },
+  {
+   "w": "wake up",
+   "pos": "phrasal verb",
+   "d": "to stop sleeping",
+   "ex": "I wake up at six every day.",
+   "lv": "A1",
+   "topic": "daily_life"
+  },
+  {
+   "w": "shower",
+   "pos": "noun",
+   "d": "washing your body while standing under water",
+   "ex": "I take a shower every morning.",
+   "lv": "A1",
+   "topic": "daily_life"
+  },
+  {
+   "w": "bedtime",
+   "pos": "noun",
+   "d": "the time when you usually go to bed",
+   "ex": "My bedtime is eleven o'clock.",
+   "lv": "A1",
+   "topic": "daily_life"
+  },
+  {
+   "w": "routine",
+   "pos": "noun",
+   "d": "the usual things you do every day in the same order",
+   "ex": "My morning routine is very simple.",
+   "lv": "A2",
+   "topic": "daily_life",
+   "syn": [
+    "habit"
+   ]
+  },
+  {
+   "w": "commute",
+   "pos": "verb",
+   "d": "to travel to and from work or school regularly",
+   "ex": "I commute to work by bus.",
+   "lv": "A2",
+   "topic": "daily_life"
+  },
+  {
+   "w": "chore",
+   "pos": "noun",
+   "d": "a small job you do regularly at home",
+   "ex": "Washing the dishes is my least favorite chore.",
+   "lv": "A2",
+   "topic": "daily_life",
+   "syn": [
+    "housework"
+   ]
+  },
+  {
+   "w": "get dressed",
+   "pos": "phrase",
+   "d": "to put on your clothes",
+   "ex": "I get dressed after breakfast.",
+   "lv": "A2",
+   "topic": "daily_life"
+  },
+  {
+   "w": "oversleep",
+   "pos": "verb",
+   "d": "to sleep longer than you planned",
+   "ex": "If I oversleep, I miss the bus.",
+   "lv": "B1",
+   "topic": "daily_life"
+  },
+  {
+   "w": "rush hour",
+   "pos": "noun",
+   "d": "the busy time when people travel to and from work",
+   "ex": "The traffic is terrible during rush hour.",
+   "lv": "B1",
+   "topic": "daily_life"
+  },
+  {
+   "w": "tidy up",
+   "pos": "phrasal verb",
+   "d": "to make a place clean and neat",
+   "ex": "I tidy up my room on Sundays.",
+   "lv": "B1",
+   "topic": "daily_life"
+  },
+  {
+   "w": "errand",
+   "pos": "noun",
+   "d": "a short trip to do or buy something",
+   "ex": "I have some errands to run this afternoon.",
+   "lv": "B1",
+   "topic": "daily_life"
+  },
+  {
+   "w": "night owl",
+   "pos": "idiom",
+   "d": "a person who likes to stay up late",
+   "ex": "I'm a night owl, so I work best at night.",
+   "lv": "B2",
+   "topic": "daily_life"
+  },
+  {
+   "w": "hectic",
+   "pos": "adjective",
+   "d": "very busy and full of activity",
+   "ex": "I had a hectic day at work.",
+   "lv": "B2",
+   "topic": "daily_life",
+   "syn": [
+    "frantic"
+   ]
+  },
+  {
+   "w": "unwind",
+   "pos": "verb",
+   "d": "to relax after work or stress",
+   "ex": "I unwind by listening to music.",
+   "lv": "B2",
+   "topic": "daily_life",
+   "syn": [
+    "relax"
+   ]
+  },
+  {
+   "w": "run late",
+   "pos": "phrase",
+   "d": "to be behind schedule",
+   "ex": "Sorry, I'm running late this morning.",
+   "lv": "B2",
+   "topic": "daily_life"
+  },
+  {
+   "w": "monotonous",
+   "pos": "adjective",
+   "d": "boring because it never changes",
+   "ex": "My old job was very monotonous.",
+   "lv": "C1",
+   "topic": "daily_life",
+   "syn": [
+    "repetitive"
+   ]
+  },
+  {
+   "w": "juggle",
+   "pos": "verb",
+   "d": "to manage several activities at the same time",
+   "ex": "She juggles work, study and family.",
+   "lv": "C1",
+   "topic": "daily_life"
+  },
+  {
+   "w": "work-life balance",
+   "pos": "noun",
+   "d": "a healthy division of time between work and personal life",
+   "ex": "A good work-life balance is important.",
+   "lv": "C1",
+   "topic": "daily_life"
+  },
+  {
+   "w": "wind down",
+   "pos": "phrasal verb",
+   "d": "to relax gradually at the end of the day",
+   "ex": "I read a book to wind down before bed.",
+   "lv": "C1",
+   "topic": "daily_life"
+  },
+  {
+   "w": "humdrum",
+   "pos": "adjective",
+   "d": "boring and ordinary",
+   "ex": "He wanted to escape his humdrum life.",
+   "lv": "C2",
+   "topic": "daily_life",
+   "syn": [
+    "mundane"
+   ]
+  },
+  {
+   "w": "circadian rhythm",
+   "pos": "noun",
+   "d": "the natural daily cycle of your body",
+   "ex": "Night shifts can disrupt your circadian rhythm.",
+   "lv": "C2",
+   "topic": "daily_life"
+  },
+  {
+   "w": "quotidian",
+   "pos": "adjective",
+   "d": "ordinary and happening every day",
+   "ex": "The novel describes quotidian life in a small town.",
+   "lv": "C2",
+   "topic": "daily_life"
+  },
+  {
+   "w": "habitual",
+   "pos": "adjective",
+   "d": "done often, as a habit",
+   "ex": "His habitual lateness annoyed his boss.",
+   "lv": "C2",
+   "topic": "daily_life"
+  },
+  {
+   "w": "parent",
+   "pos": "noun",
+   "d": "a mother or a father",
+   "ex": "My parents live in the countryside.",
+   "lv": "A1",
+   "topic": "family"
+  },
+  {
+   "w": "brother",
+   "pos": "noun",
+   "d": "a boy or man who has the same parents as you",
+   "ex": "My brother is two years older than me.",
+   "lv": "A1",
+   "topic": "family"
+  },
+  {
+   "w": "sister",
+   "pos": "noun",
+   "d": "a girl or woman who has the same parents as you",
+   "ex": "My sister is a nurse.",
+   "lv": "A1",
+   "topic": "family"
+  },
+  {
+   "w": "grandmother",
+   "pos": "noun",
+   "d": "the mother of your mother or father",
+   "ex": "My grandmother makes great soup.",
+   "lv": "A1",
+   "topic": "family",
+   "syn": [
+    "grandma"
+   ]
+  },
+  {
+   "w": "cousin",
+   "pos": "noun",
+   "d": "the child of your aunt or uncle",
+   "ex": "My cousin lives in Da Nang.",
+   "lv": "A2",
+   "topic": "family"
+  },
+  {
+   "w": "only child",
+   "pos": "noun",
+   "d": "a person with no brothers or sisters",
+   "ex": "I'm an only child.",
+   "lv": "A2",
+   "topic": "family"
+  },
+  {
+   "w": "get along",
+   "pos": "phrasal verb",
+   "d": "to have a friendly relationship",
+   "ex": "I get along well with my sister.",
+   "lv": "A2",
+   "topic": "family"
+  },
+  {
+   "w": "grow up",
+   "pos": "phrasal verb",
+   "d": "to change from a child to an adult",
+   "ex": "I grew up in a small town.",
+   "lv": "A2",
+   "topic": "family"
+  },
+  {
+   "w": "sibling",
+   "pos": "noun",
+   "d": "a brother or sister",
+   "ex": "Do you have any siblings?",
+   "lv": "B1",
+   "topic": "family"
+  },
+  {
+   "w": "relative",
+   "pos": "noun",
+   "d": "a member of your family",
+   "ex": "We visit our relatives during Tet.",
+   "lv": "B1",
+   "topic": "family"
+  },
+  {
+   "w": "raise",
+   "pos": "verb",
+   "d": "to take care of a child until they are an adult",
+   "ex": "My grandparents raised me.",
+   "lv": "B1",
+   "topic": "family",
+   "syn": [
+    "bring up"
+   ]
+  },
+  {
+   "w": "take after",
+   "pos": "phrasal verb",
+   "d": "to look or behave like an older family member",
+   "ex": "I take after my father.",
+   "lv": "B1",
+   "topic": "family",
+   "syn": [
+    "resemble"
+   ]
+  },
+  {
+   "w": "upbringing",
+   "pos": "noun",
+   "d": "the way a child is cared for and taught",
+   "ex": "She had a strict upbringing.",
+   "lv": "B2",
+   "topic": "family"
+  },
+  {
+   "w": "extended family",
+   "pos": "noun",
+   "d": "a family including aunts, uncles, grandparents and cousins",
+   "ex": "My extended family meets every year.",
+   "lv": "B2",
+   "topic": "family"
+  },
+  {
+   "w": "household",
+   "pos": "noun",
+   "d": "all the people who live together in one home",
+   "ex": "There are five people in my household.",
+   "lv": "B2",
+   "topic": "family"
+  },
+  {
+   "w": "look up to",
+   "pos": "phrasal verb",
+   "d": "to admire and respect someone",
+   "ex": "I've always looked up to my mother.",
+   "lv": "B2",
+   "topic": "family",
+   "syn": [
+    "admire"
+   ]
+  },
+  {
+   "w": "generation gap",
+   "pos": "noun",
+   "d": "differences in ideas between young and older people",
+   "ex": "There is a big generation gap in my family.",
+   "lv": "C1",
+   "topic": "family"
+  },
+  {
+   "w": "sibling rivalry",
+   "pos": "noun",
+   "d": "competition between brothers and sisters",
+   "ex": "There was some sibling rivalry when we were kids.",
+   "lv": "C1",
+   "topic": "family"
+  },
+  {
+   "w": "close-knit",
+   "pos": "adjective",
+   "d": "having strong relationships and supporting each other",
+   "ex": "We are a close-knit family.",
+   "lv": "C1",
+   "topic": "family"
+  },
+  {
+   "w": "dote on",
+   "pos": "phrasal verb",
+   "d": "to love someone very much and show it",
+   "ex": "My grandparents dote on their grandchildren.",
+   "lv": "C1",
+   "topic": "family"
+  },
+  {
+   "w": "kinship",
+   "pos": "noun",
+   "d": "a family relationship or close connection",
+   "ex": "Kinship is very important in our culture.",
+   "lv": "C2",
+   "topic": "family"
+  },
+  {
+   "w": "filial",
+   "pos": "adjective",
+   "d": "relating to the duty of a son or daughter",
+   "ex": "Filial respect is a traditional value.",
+   "lv": "C2",
+   "topic": "family"
+  },
+  {
+   "w": "lineage",
+   "pos": "noun",
+   "d": "the line of people from whom you are descended",
+   "ex": "She can trace her lineage back 300 years.",
+   "lv": "C2",
+   "topic": "family",
+   "syn": [
+    "ancestry"
+   ]
+  },
+  {
+   "w": "matriarch",
+   "pos": "noun",
+   "d": "a woman who leads a family",
+   "ex": "My grandmother is the matriarch of our family.",
+   "lv": "C2",
+   "topic": "family"
+  },
+  {
+   "w": "friend",
+   "pos": "noun",
+   "d": "a person you know well and like",
+   "ex": "She is my best friend.",
+   "lv": "A1",
+   "topic": "friends"
+  },
+  {
+   "w": "together",
+   "pos": "adverb",
+   "d": "with each other",
+   "ex": "We often study together.",
+   "lv": "A1",
+   "topic": "friends"
+  },
+  {
+   "w": "meet",
+   "pos": "verb",
+   "d": "to see and talk with someone",
+   "ex": "I meet my friends on Saturday.",
+   "lv": "A1",
+   "topic": "friends"
+  },
+  {
+   "w": "party",
+   "pos": "noun",
+   "d": "a social event with food, music and friends",
+   "ex": "We had a party for her birthday.",
+   "lv": "A1",
+   "topic": "friends"
+  },
+  {
+   "w": "hang out",
+   "pos": "phrasal verb",
+   "d": "to spend time with friends in a relaxed way",
+   "ex": "We hang out at the cafe after class.",
+   "lv": "A2",
+   "topic": "friends"
+  },
+  {
+   "w": "classmate",
+   "pos": "noun",
+   "d": "a person in the same class as you",
+   "ex": "My classmates are very friendly.",
+   "lv": "A2",
+   "topic": "friends"
+  },
+  {
+   "w": "invite",
+   "pos": "verb",
+   "d": "to ask someone to come to an event",
+   "ex": "She invited me to her party.",
+   "lv": "A2",
+   "topic": "friends"
+  },
+  {
+   "w": "trust",
+   "pos": "verb",
+   "d": "to believe that someone is honest and good",
+   "ex": "I trust my best friend completely.",
+   "lv": "A2",
+   "topic": "friends"
+  },
+  {
+   "w": "make friends",
+   "pos": "phrase",
+   "d": "to start a friendship with someone",
+   "ex": "It's easy to make friends at university.",
+   "lv": "B1",
+   "topic": "friends"
+  },
+  {
+   "w": "keep in touch",
+   "pos": "phrase",
+   "d": "to continue to talk or write to someone",
+   "ex": "We keep in touch online.",
+   "lv": "B1",
+   "topic": "friends",
+   "syn": [
+    "stay in contact"
+   ]
+  },
+  {
+   "w": "loyal",
+   "pos": "adjective",
+   "d": "always supporting your friends",
+   "ex": "A good friend is loyal.",
+   "lv": "B1",
+   "topic": "friends",
+   "syn": [
+    "faithful"
+   ]
+  },
+  {
+   "w": "catch up",
+   "pos": "phrasal verb",
+   "d": "to talk about what has happened since you last met",
+   "ex": "Let's meet for coffee and catch up.",
+   "lv": "B1",
+   "topic": "friends"
+  },
+  {
+   "w": "acquaintance",
+   "pos": "noun",
+   "d": "a person you know a little but not well",
+   "ex": "He's an acquaintance, not a close friend.",
+   "lv": "B2",
+   "topic": "friends"
+  },
+  {
+   "w": "fall out",
+   "pos": "phrasal verb",
+   "d": "to stop being friends after an argument",
+   "ex": "We fell out over something silly.",
+   "lv": "B2",
+   "topic": "friends"
+  },
+  {
+   "w": "have a lot in common",
+   "pos": "phrase",
+   "d": "to share many interests or opinions",
+   "ex": "My best friend and I have a lot in common.",
+   "lv": "B2",
+   "topic": "friends"
+  },
+  {
+   "w": "reliable",
+   "pos": "adjective",
+   "d": "someone you can depend on",
+   "ex": "She is a very reliable friend.",
+   "lv": "B2",
+   "topic": "friends",
+   "syn": [
+    "dependable"
+   ]
+  },
+  {
+   "w": "drift apart",
+   "pos": "phrasal verb",
+   "d": "to slowly become less close",
+   "ex": "We drifted apart after high school.",
+   "lv": "C1",
+   "topic": "friends"
+  },
+  {
+   "w": "confide in",
+   "pos": "phrasal verb",
+   "d": "to tell someone your secrets",
+   "ex": "I confide in my sister about everything.",
+   "lv": "C1",
+   "topic": "friends"
+  },
+  {
+   "w": "camaraderie",
+   "pos": "noun",
+   "d": "friendship and trust among a group",
+   "ex": "There was great camaraderie in our team.",
+   "lv": "C1",
+   "topic": "friends"
+  },
+  {
+   "w": "companionship",
+   "pos": "noun",
+   "d": "the good feeling of being with friends",
+   "ex": "Older people often need companionship.",
+   "lv": "C1",
+   "topic": "friends"
+  },
+  {
+   "w": "kindred spirit",
+   "pos": "idiom",
+   "d": "a person with the same feelings and ideas as you",
+   "ex": "We were kindred spirits from the first day.",
+   "lv": "C2",
+   "topic": "friends"
+  },
+  {
+   "w": "fair-weather friend",
+   "pos": "idiom",
+   "d": "a friend who disappears when you have problems",
+   "ex": "He turned out to be a fair-weather friend.",
+   "lv": "C2",
+   "topic": "friends"
+  },
+  {
+   "w": "rapport",
+   "pos": "noun",
+   "d": "a friendly relationship with good understanding",
+   "ex": "She quickly built a rapport with her new colleagues.",
+   "lv": "C2",
+   "topic": "friends"
+  },
+  {
+   "w": "platonic",
+   "pos": "adjective",
+   "d": "friendly but not romantic",
+   "ex": "Their relationship is purely platonic.",
+   "lv": "C2",
+   "topic": "friends"
+  },
+  {
+   "w": "job",
+   "pos": "noun",
+   "d": "the work you do to earn money",
+   "ex": "I like my job very much.",
+   "lv": "A1",
+   "topic": "work"
+  },
+  {
+   "w": "office",
+   "pos": "noun",
+   "d": "a room or building where people work",
+   "ex": "My office is near the river.",
+   "lv": "A1",
+   "topic": "work"
+  },
+  {
+   "w": "boss",
+   "pos": "noun",
+   "d": "the person who is in charge of you at work",
+   "ex": "My boss is very kind.",
+   "lv": "A1",
+   "topic": "work",
+   "syn": [
+    "manager"
+   ]
+  },
+  {
+   "w": "busy",
+   "pos": "adjective",
+   "d": "having a lot of things to do",
+   "ex": "I am very busy this week.",
+   "lv": "A1",
+   "topic": "work"
+  },
+  {
+   "w": "colleague",
+   "pos": "noun",
+   "d": "a person you work with",
+   "ex": "My colleagues are friendly.",
+   "lv": "A2",
+   "topic": "work",
+   "syn": [
+    "coworker"
+   ]
+  },
+  {
+   "w": "salary",
+   "pos": "noun",
+   "d": "the money you get for your job every month",
+   "ex": "He wants a higher salary.",
+   "lv": "A2",
+   "topic": "work",
+   "syn": [
+    "pay"
+   ]
+  },
+  {
+   "w": "meeting",
+   "pos": "noun",
+   "d": "a time when people come together to discuss something",
+   "ex": "We have a meeting every Monday.",
+   "lv": "A2",
+   "topic": "work"
+  },
+  {
+   "w": "deadline",
+   "pos": "noun",
+   "d": "the time by which a job must be finished",
+   "ex": "The deadline is on Friday.",
+   "lv": "A2",
+   "topic": "work"
+  },
+  {
+   "w": "promotion",
+   "pos": "noun",
+   "d": "a move to a higher position at work",
+   "ex": "She got a promotion last year.",
+   "lv": "B1",
+   "topic": "work"
+  },
+  {
+   "w": "overtime",
+   "pos": "noun",
+   "d": "time you work after your normal hours",
+   "ex": "I worked overtime yesterday.",
+   "lv": "B1",
+   "topic": "work"
+  },
+  {
+   "w": "responsible for",
+   "pos": "phrase",
+   "d": "having the job of looking after something",
+   "ex": "I'm responsible for the company's website.",
+   "lv": "B1",
+   "topic": "work",
+   "syn": [
+    "in charge of"
+   ]
+  },
+  {
+   "w": "remote work",
+   "pos": "noun",
+   "d": "working from home or another place outside the office",
+   "ex": "Remote work is popular now.",
+   "lv": "B1",
+   "topic": "work"
+  },
+  {
+   "w": "workload",
+   "pos": "noun",
+   "d": "the amount of work a person has to do",
+   "ex": "My workload is too heavy this month.",
+   "lv": "B2",
+   "topic": "work"
+  },
+  {
+   "w": "burnout",
+   "pos": "noun",
+   "d": "being extremely tired because of too much work",
+   "ex": "Long hours can lead to burnout.",
+   "lv": "B2",
+   "topic": "work",
+   "syn": [
+    "exhaustion"
+   ]
+  },
+  {
+   "w": "career path",
+   "pos": "noun",
+   "d": "the series of jobs in a person's working life",
+   "ex": "I'm thinking about my career path.",
+   "lv": "B2",
+   "topic": "work"
+  },
+  {
+   "w": "delegate",
+   "pos": "verb",
+   "d": "to give part of your work to someone else",
+   "ex": "A good manager knows how to delegate.",
+   "lv": "B2",
+   "topic": "work"
+  },
+  {
+   "w": "job satisfaction",
+   "pos": "noun",
+   "d": "how happy a person is with their job",
+   "ex": "Job satisfaction is more important than money.",
+   "lv": "C1",
+   "topic": "work"
+  },
+  {
+   "w": "meticulous",
+   "pos": "adjective",
+   "d": "very careful about small details",
+   "ex": "She is meticulous in her work.",
+   "lv": "C1",
+   "topic": "work",
+   "syn": [
+    "thorough"
+   ]
+  },
+  {
+   "w": "incentive",
+   "pos": "noun",
+   "d": "something that encourages people to work harder",
+   "ex": "The company offers bonuses as an incentive.",
+   "lv": "C1",
+   "topic": "work"
+  },
+  {
+   "w": "climb the career ladder",
+   "pos": "idiom",
+   "d": "to move up to better positions over time",
+   "ex": "He climbed the career ladder quickly.",
+   "lv": "C1",
+   "topic": "work"
+  },
+  {
+   "w": "sinecure",
+   "pos": "noun",
+   "d": "a job that pays well but needs little work",
+   "ex": "His position was almost a sinecure.",
+   "lv": "C2",
+   "topic": "work"
+  },
+  {
+   "w": "glass ceiling",
+   "pos": "idiom",
+   "d": "an invisible barrier that stops some people from getting top jobs",
+   "ex": "She broke through the glass ceiling.",
+   "lv": "C2",
+   "topic": "work"
+  },
+  {
+   "w": "indispensable",
+   "pos": "adjective",
+   "d": "too important to be without",
+   "ex": "She has become indispensable to the team.",
+   "lv": "C2",
+   "topic": "work",
+   "syn": [
+    "essential"
+   ]
+  },
+  {
+   "w": "entrepreneurial",
+   "pos": "adjective",
+   "d": "good at starting and running businesses",
+   "ex": "He has an entrepreneurial spirit.",
+   "lv": "C2",
+   "topic": "work"
+  },
+  {
+   "w": "company",
+   "pos": "noun",
+   "d": "a business that sells things or services",
+   "ex": "She works for a big company.",
+   "lv": "A1",
+   "topic": "business",
+   "syn": [
+    "firm"
+   ]
+  },
+  {
+   "w": "customer",
+   "pos": "noun",
+   "d": "a person who buys things from a shop or business",
+   "ex": "The customer is always right.",
+   "lv": "A1",
+   "topic": "business",
+   "syn": [
+    "client"
+   ]
+  },
+  {
+   "w": "sell",
+   "pos": "verb",
+   "d": "to give something to someone for money",
+   "ex": "They sell coffee and cakes.",
+   "lv": "A1",
+   "topic": "business"
+  },
+  {
+   "w": "price",
+   "pos": "noun",
+   "d": "the amount of money something costs",
+   "ex": "The price is too high.",
+   "lv": "A1",
+   "topic": "business",
+   "syn": [
+    "cost"
+   ]
+  },
+  {
+   "w": "product",
+   "pos": "noun",
+   "d": "something that is made to be sold",
+   "ex": "This is our newest product.",
+   "lv": "A2",
+   "topic": "business"
+  },
+  {
+   "w": "profit",
+   "pos": "noun",
+   "d": "money you make after paying all costs",
+   "ex": "The company made a big profit this year.",
+   "lv": "A2",
+   "topic": "business"
+  },
+  {
+   "w": "market",
+   "pos": "noun",
+   "d": "the people who might buy something",
+   "ex": "There is a big market for electric cars.",
+   "lv": "A2",
+   "topic": "business"
+  },
+  {
+   "w": "advertise",
+   "pos": "verb",
+   "d": "to tell people about a product to make them buy it",
+   "ex": "They advertise on social media.",
+   "lv": "A2",
+   "topic": "business"
+  },
+  {
+   "w": "competitor",
+   "pos": "noun",
+   "d": "a company that sells the same things as another",
+   "ex": "Our main competitor is cheaper.",
+   "lv": "B1",
+   "topic": "business",
+   "syn": [
+    "rival"
+   ]
+  },
+  {
+   "w": "negotiate",
+   "pos": "verb",
+   "d": "to discuss something to reach an agreement",
+   "ex": "We negotiated a better price.",
+   "lv": "B1",
+   "topic": "business"
+  },
+  {
+   "w": "brand",
+   "pos": "noun",
+   "d": "the name of a product made by a company",
+   "ex": "Which brand of phone do you use?",
+   "lv": "B1",
+   "topic": "business"
+  },
+  {
+   "w": "launch",
+   "pos": "verb",
+   "d": "to start selling a new product",
+   "ex": "They launched a new app last month.",
+   "lv": "B1",
+   "topic": "business"
+  },
+  {
+   "w": "revenue",
+   "pos": "noun",
+   "d": "the money a business receives from sales",
+   "ex": "Revenue increased by ten percent.",
+   "lv": "B2",
+   "topic": "business",
+   "syn": [
+    "income"
+   ]
+  },
+  {
+   "w": "startup",
+   "pos": "noun",
+   "d": "a new small company",
+   "ex": "He works at a tech startup.",
+   "lv": "B2",
+   "topic": "business"
+  },
+  {
+   "w": "target audience",
+   "pos": "noun",
+   "d": "the group of people a product is made for",
+   "ex": "Our target audience is young people.",
+   "lv": "B2",
+   "topic": "business"
+  },
+  {
+   "w": "break even",
+   "pos": "phrasal verb",
+   "d": "to earn as much money as you spend",
+   "ex": "The shop broke even in its first year.",
+   "lv": "B2",
+   "topic": "business"
+  },
+  {
+   "w": "stakeholder",
+   "pos": "noun",
+   "d": "a person with an interest in a business",
+   "ex": "We must listen to all our stakeholders.",
+   "lv": "C1",
+   "topic": "business"
+  },
+  {
+   "w": "merger",
+   "pos": "noun",
+   "d": "when two companies join together",
+   "ex": "The merger created the biggest bank in the country.",
+   "lv": "C1",
+   "topic": "business"
+  },
+  {
+   "w": "leverage",
+   "pos": "verb",
+   "d": "to use something to get the best result",
+   "ex": "We can leverage our experience in Asia.",
+   "lv": "C1",
+   "topic": "business"
+  },
+  {
+   "w": "cutting-edge",
+   "pos": "adjective",
+   "d": "very modern and advanced",
+   "ex": "They use cutting-edge technology.",
+   "lv": "C1",
+   "topic": "business",
+   "syn": [
+    "state-of-the-art"
+   ]
+  },
+  {
+   "w": "conglomerate",
+   "pos": "noun",
+   "d": "a large company made of many different businesses",
+   "ex": "The conglomerate owns hotels and airlines.",
+   "lv": "C2",
+   "topic": "business"
+  },
+  {
+   "w": "due diligence",
+   "pos": "noun",
+   "d": "careful research before a business decision",
+   "ex": "We did our due diligence before investing.",
+   "lv": "C2",
+   "topic": "business"
+  },
+  {
+   "w": "paradigm shift",
+   "pos": "noun",
+   "d": "a complete change in the usual way of doing something",
+   "ex": "AI is causing a paradigm shift in business.",
+   "lv": "C2",
+   "topic": "business"
+  },
+  {
+   "w": "lucrative",
+   "pos": "adjective",
+   "d": "producing a lot of money",
+   "ex": "It's a very lucrative business.",
+   "lv": "C2",
+   "topic": "business",
+   "syn": [
+    "profitable"
+   ]
+  },
+  {
+   "w": "buy",
+   "pos": "verb",
+   "d": "to get something by paying money",
+   "ex": "I want to buy a new bag.",
+   "lv": "A1",
+   "topic": "shopping",
+   "syn": [
+    "purchase"
+   ]
+  },
+  {
+   "w": "cheap",
+   "pos": "adjective",
+   "d": "not costing much money",
+   "ex": "These shoes are very cheap.",
+   "lv": "A1",
+   "topic": "shopping",
+   "syn": [
+    "inexpensive"
+   ]
+  },
+  {
+   "w": "expensive",
+   "pos": "adjective",
+   "d": "costing a lot of money",
+   "ex": "This phone is too expensive.",
+   "lv": "A1",
+   "topic": "shopping",
+   "syn": [
+    "pricey"
+   ]
+  },
+  {
+   "w": "shop",
+   "pos": "noun",
+   "d": "a place where you can buy things",
+   "ex": "There is a small shop near my house.",
+   "lv": "A1",
+   "topic": "shopping",
+   "syn": [
+    "store"
+   ]
+  },
+  {
+   "w": "sale",
+   "pos": "noun",
+   "d": "a time when things are sold at lower prices",
+   "ex": "I bought this jacket in a sale.",
+   "lv": "A2",
+   "topic": "shopping"
+  },
+  {
+   "w": "try on",
+   "pos": "phrasal verb",
+   "d": "to put on clothes to see if they fit",
+   "ex": "Can I try on this shirt?",
+   "lv": "A2",
+   "topic": "shopping"
+  },
+  {
+   "w": "receipt",
+   "pos": "noun",
+   "d": "a paper that shows what you bought",
+   "ex": "Keep the receipt in case you need it.",
+   "lv": "A2",
+   "topic": "shopping"
+  },
+  {
+   "w": "size",
+   "pos": "noun",
+   "d": "how big or small clothes or shoes are",
+   "ex": "What size do you wear?",
+   "lv": "A2",
+   "topic": "shopping"
+  },
+  {
+   "w": "bargain",
+   "pos": "noun",
+   "d": "something bought for less than its usual price",
+   "ex": "This dress was a real bargain.",
+   "lv": "B1",
+   "topic": "shopping",
+   "syn": [
+    "good deal"
+   ]
+  },
+  {
+   "w": "refund",
+   "pos": "noun",
+   "d": "money given back when you return something",
+   "ex": "I asked for a refund.",
+   "lv": "B1",
+   "topic": "shopping"
+  },
+  {
+   "w": "window-shopping",
+   "pos": "noun",
+   "d": "looking at things in shops without buying",
+   "ex": "We went window-shopping at the mall.",
+   "lv": "B1",
+   "topic": "shopping"
+  },
+  {
+   "w": "afford",
+   "pos": "verb",
+   "d": "to have enough money to buy something",
+   "ex": "I can't afford a new car.",
+   "lv": "B1",
+   "topic": "shopping"
+  },
+  {
+   "w": "impulse buy",
+   "pos": "noun",
+   "d": "something you buy suddenly without planning",
+   "ex": "These sunglasses were an impulse buy.",
+   "lv": "B2",
+   "topic": "shopping"
+  },
+  {
+   "w": "haggle",
+   "pos": "verb",
+   "d": "to argue about the price of something",
+   "ex": "You can haggle at the night market.",
+   "lv": "B2",
+   "topic": "shopping",
+   "syn": [
+    "bargain"
+   ]
+  },
+  {
+   "w": "second-hand",
+   "pos": "adjective",
+   "d": "owned by someone else before",
+   "ex": "I bought a second-hand bike.",
+   "lv": "B2",
+   "topic": "shopping",
+   "syn": [
+    "used"
+   ]
+  },
+  {
+   "w": "splurge",
+   "pos": "verb",
+   "d": "to spend a lot of money on something you enjoy",
+   "ex": "I splurged on a nice watch.",
+   "lv": "B2",
+   "topic": "shopping"
+  },
+  {
+   "w": "consumerism",
+   "pos": "noun",
+   "d": "the idea that buying more things is good",
+   "ex": "Consumerism is growing in big cities.",
+   "lv": "C1",
+   "topic": "shopping"
+  },
+  {
+   "w": "rip-off",
+   "pos": "noun",
+   "d": "something that costs much more than it should",
+   "ex": "That restaurant was a total rip-off.",
+   "lv": "C1",
+   "topic": "shopping"
+  },
+  {
+   "w": "shop around",
+   "pos": "phrasal verb",
+   "d": "to compare prices in different shops",
+   "ex": "It's worth shopping around for a laptop.",
+   "lv": "C1",
+   "topic": "shopping"
+  },
+  {
+   "w": "retail therapy",
+   "pos": "idiom",
+   "d": "shopping to make yourself feel better",
+   "ex": "After a hard week, I needed some retail therapy.",
+   "lv": "C1",
+   "topic": "shopping"
+  },
+  {
+   "w": "frugal",
+   "pos": "adjective",
+   "d": "careful not to spend much money",
+   "ex": "My grandparents are very frugal.",
+   "lv": "C2",
+   "topic": "shopping",
+   "syn": [
+    "thrifty"
+   ]
+  },
+  {
+   "w": "extravagant",
+   "pos": "adjective",
+   "d": "spending too much money",
+   "ex": "Buying a second car seemed extravagant.",
+   "lv": "C2",
+   "topic": "shopping"
+  },
+  {
+   "w": "conspicuous consumption",
+   "pos": "noun",
+   "d": "buying expensive things to show your wealth",
+   "ex": "Luxury cars are a form of conspicuous consumption.",
+   "lv": "C2",
+   "topic": "shopping"
+  },
+  {
+   "w": "discerning",
+   "pos": "adjective",
+   "d": "able to judge quality well",
+   "ex": "Discerning shoppers read the reviews first.",
+   "lv": "C2",
+   "topic": "shopping"
+  },
+  {
+   "w": "menu",
+   "pos": "noun",
+   "d": "a list of the food you can order",
+   "ex": "Can I see the menu, please?",
+   "lv": "A1",
+   "topic": "restaurants"
+  },
+  {
+   "w": "order",
+   "pos": "verb",
+   "d": "to ask for food or drink in a restaurant",
+   "ex": "I'd like to order a coffee.",
+   "lv": "A1",
+   "topic": "restaurants"
+  },
+  {
+   "w": "delicious",
+   "pos": "adjective",
+   "d": "tasting very good",
+   "ex": "This soup is delicious!",
+   "lv": "A1",
+   "topic": "restaurants",
+   "syn": [
+    "tasty"
+   ]
+  },
+  {
+   "w": "waiter",
+   "pos": "noun",
+   "d": "a person who brings food in a restaurant",
+   "ex": "The waiter was very polite.",
+   "lv": "A1",
+   "topic": "restaurants",
+   "syn": [
+    "server"
+   ]
+  },
+  {
+   "w": "bill",
+   "pos": "noun",
+   "d": "a paper showing how much you must pay for a meal",
+   "ex": "Can we have the bill, please?",
+   "lv": "A2",
+   "topic": "restaurants",
+   "syn": [
+    "check"
+   ]
+  },
+  {
+   "w": "dessert",
+   "pos": "noun",
+   "d": "sweet food eaten at the end of a meal",
+   "ex": "We had ice cream for dessert.",
+   "lv": "A2",
+   "topic": "restaurants"
+  },
+  {
+   "w": "spicy",
+   "pos": "adjective",
+   "d": "having a hot, strong taste",
+   "ex": "I love spicy food.",
+   "lv": "A2",
+   "topic": "restaurants",
+   "syn": [
+    "hot"
+   ]
+  },
+  {
+   "w": "book a table",
+   "pos": "phrase",
+   "d": "to reserve a place at a restaurant",
+   "ex": "I booked a table for two.",
+   "lv": "A2",
+   "topic": "restaurants",
+   "syn": [
+    "reserve"
+   ]
+  },
+  {
+   "w": "recipe",
+   "pos": "noun",
+   "d": "instructions for cooking a dish",
+   "ex": "Can you give me the recipe for this cake?",
+   "lv": "B1",
+   "topic": "restaurants"
+  },
+  {
+   "w": "takeaway",
+   "pos": "noun",
+   "d": "food you buy at a restaurant and eat somewhere else",
+   "ex": "Let's get a takeaway tonight.",
+   "lv": "B1",
+   "topic": "restaurants",
+   "syn": [
+    "takeout"
+   ]
+  },
+  {
+   "w": "portion",
+   "pos": "noun",
+   "d": "the amount of food for one person",
+   "ex": "The portions here are huge.",
+   "lv": "B1",
+   "topic": "restaurants",
+   "syn": [
+    "serving"
+   ]
+  },
+  {
+   "w": "vegetarian",
+   "pos": "adjective",
+   "d": "without meat or fish",
+   "ex": "Do you have any vegetarian dishes?",
+   "lv": "B1",
+   "topic": "restaurants"
+  },
+  {
+   "w": "cuisine",
+   "pos": "noun",
+   "d": "a style of cooking from a country or region",
+   "ex": "I love Thai cuisine.",
+   "lv": "B2",
+   "topic": "restaurants"
+  },
+  {
+   "w": "mouth-watering",
+   "pos": "adjective",
+   "d": "looking or smelling so good that you want to eat it",
+   "ex": "There was a mouth-watering smell from the kitchen.",
+   "lv": "B2",
+   "topic": "restaurants"
+  },
+  {
+   "w": "bland",
+   "pos": "adjective",
+   "d": "without much flavor",
+   "ex": "The soup was a bit bland.",
+   "lv": "B2",
+   "topic": "restaurants",
+   "syn": [
+    "tasteless"
+   ]
+  },
+  {
+   "w": "tip",
+   "pos": "noun",
+   "d": "extra money you give to a waiter",
+   "ex": "In some countries you leave a tip.",
+   "lv": "B2",
+   "topic": "restaurants"
+  },
+  {
+   "w": "savory",
+   "pos": "adjective",
+   "d": "salty or spicy rather than sweet",
+   "ex": "I prefer savory snacks to sweet ones.",
+   "lv": "C1",
+   "topic": "restaurants"
+  },
+  {
+   "w": "culinary",
+   "pos": "adjective",
+   "d": "relating to cooking",
+   "ex": "She has amazing culinary skills.",
+   "lv": "C1",
+   "topic": "restaurants"
+  },
+  {
+   "w": "eat out",
+   "pos": "phrasal verb",
+   "d": "to have a meal in a restaurant",
+   "ex": "We eat out once a week.",
+   "lv": "C1",
+   "topic": "restaurants",
+   "syn": [
+    "dine out"
+   ]
+  },
+  {
+   "w": "signature dish",
+   "pos": "noun",
+   "d": "the most famous dish of a chef or restaurant",
+   "ex": "Pho is the signature dish here.",
+   "lv": "C1",
+   "topic": "restaurants"
+  },
+  {
+   "w": "gastronomy",
+   "pos": "noun",
+   "d": "the art and science of good food",
+   "ex": "Lyon is famous for its gastronomy.",
+   "lv": "C2",
+   "topic": "restaurants"
+  },
+  {
+   "w": "palate",
+   "pos": "noun",
+   "d": "a person's ability to taste and judge food",
+   "ex": "He has a very refined palate.",
+   "lv": "C2",
+   "topic": "restaurants"
+  },
+  {
+   "w": "epicurean",
+   "pos": "adjective",
+   "d": "enjoying fine food and drink",
+   "ex": "They took an epicurean tour of Italy.",
+   "lv": "C2",
+   "topic": "restaurants"
+  },
+  {
+   "w": "delectable",
+   "pos": "adjective",
+   "d": "extremely pleasant to taste",
+   "ex": "The chef served a delectable chocolate cake.",
+   "lv": "C2",
+   "topic": "restaurants",
+   "syn": [
+    "scrumptious"
+   ]
+  },
+  {
+   "w": "trip",
+   "pos": "noun",
+   "d": "a journey to a place and back again",
+   "ex": "We took a trip to the beach.",
+   "lv": "A1",
+   "topic": "travel",
+   "syn": [
+    "journey"
+   ]
+  },
+  {
+   "w": "hotel",
+   "pos": "noun",
+   "d": "a building where you pay to stay the night",
+   "ex": "Our hotel was near the sea.",
+   "lv": "A1",
+   "topic": "travel"
+  },
+  {
+   "w": "ticket",
+   "pos": "noun",
+   "d": "a paper that lets you travel or enter a place",
+   "ex": "I bought a train ticket.",
+   "lv": "A1",
+   "topic": "travel"
+  },
+  {
+   "w": "passport",
+   "pos": "noun",
+   "d": "an official document you need to travel abroad",
+   "ex": "Don't forget your passport!",
+   "lv": "A1",
+   "topic": "travel"
+  },
+  {
+   "w": "abroad",
+   "pos": "adverb",
+   "d": "in or to another country",
+   "ex": "I want to study abroad.",
+   "lv": "A2",
+   "topic": "travel",
+   "syn": [
+    "overseas"
+   ]
+  },
+  {
+   "w": "luggage",
+   "pos": "noun",
+   "d": "the bags you take when you travel",
+   "ex": "My luggage is very heavy.",
+   "lv": "A2",
+   "topic": "travel",
+   "syn": [
+    "baggage"
+   ]
+  },
+  {
+   "w": "sightseeing",
+   "pos": "noun",
+   "d": "visiting famous places as a tourist",
+   "ex": "We went sightseeing in Hue.",
+   "lv": "A2",
+   "topic": "travel"
+  },
+  {
+   "w": "souvenir",
+   "pos": "noun",
+   "d": "something you buy to remember a place",
+   "ex": "I bought a souvenir for my mother.",
+   "lv": "A2",
+   "topic": "travel"
+  },
+  {
+   "w": "itinerary",
+   "pos": "noun",
+   "d": "a plan of a journey and the places you will visit",
+   "ex": "Our itinerary includes three cities.",
+   "lv": "B1",
+   "topic": "travel",
+   "syn": [
+    "schedule"
+   ]
+  },
+  {
+   "w": "jet lag",
+   "pos": "noun",
+   "d": "feeling tired after a long flight to a different time zone",
+   "ex": "I had terrible jet lag after flying to London.",
+   "lv": "B1",
+   "topic": "travel"
+  },
+  {
+   "w": "accommodation",
+   "pos": "noun",
+   "d": "a place to stay",
+   "ex": "We found cheap accommodation near the station.",
+   "lv": "B1",
+   "topic": "travel",
+   "syn": [
+    "lodging"
+   ]
+  },
+  {
+   "w": "backpacking",
+   "pos": "noun",
+   "d": "traveling cheaply with your things in a backpack",
+   "ex": "He went backpacking around Southeast Asia.",
+   "lv": "B1",
+   "topic": "travel"
+  },
+  {
+   "w": "off the beaten track",
+   "pos": "idiom",
+   "d": "far from the places most tourists visit",
+   "ex": "We found a village off the beaten track.",
+   "lv": "B2",
+   "topic": "travel"
+  },
+  {
+   "w": "wanderlust",
+   "pos": "noun",
+   "d": "a strong wish to travel",
+   "ex": "My wanderlust started when I was a child.",
+   "lv": "B2",
+   "topic": "travel"
+  },
+  {
+   "w": "breathtaking",
+   "pos": "adjective",
+   "d": "extremely beautiful or surprising",
+   "ex": "The view from the mountain was breathtaking.",
+   "lv": "B2",
+   "topic": "travel",
+   "syn": [
+    "stunning"
+   ]
+  },
+  {
+   "w": "layover",
+   "pos": "noun",
+   "d": "a short stop between two flights",
+   "ex": "We had a three-hour layover in Singapore.",
+   "lv": "B2",
+   "topic": "travel",
+   "syn": [
+    "stopover"
+   ]
+  },
+  {
+   "w": "immerse yourself",
+   "pos": "phrase",
+   "d": "to become completely involved in something",
+   "ex": "I immersed myself in the local culture.",
+   "lv": "C1",
+   "topic": "travel"
+  },
+  {
+   "w": "picturesque",
+   "pos": "adjective",
+   "d": "pretty, like a painting",
+   "ex": "Hoi An is a picturesque old town.",
+   "lv": "C1",
+   "topic": "travel",
+   "syn": [
+    "charming"
+   ]
+  },
+  {
+   "w": "tourist trap",
+   "pos": "noun",
+   "d": "a place that is crowded and overpriced for tourists",
+   "ex": "That street is a bit of a tourist trap.",
+   "lv": "C1",
+   "topic": "travel"
+  },
+  {
+   "w": "culture shock",
+   "pos": "noun",
+   "d": "feeling confused in a new country with a different culture",
+   "ex": "I experienced culture shock in my first month.",
+   "lv": "C1",
+   "topic": "travel"
+  },
+  {
+   "w": "globetrotter",
+   "pos": "noun",
+   "d": "a person who travels to many countries",
+   "ex": "She is a real globetrotter.",
+   "lv": "C2",
+   "topic": "travel"
+  },
+  {
+   "w": "sojourn",
+   "pos": "noun",
+   "d": "a short stay in a place",
+   "ex": "After a brief sojourn in Paris, we went to Rome.",
+   "lv": "C2",
+   "topic": "travel",
+   "syn": [
+    "stay"
+   ]
+  },
+  {
+   "w": "peripatetic",
+   "pos": "adjective",
+   "d": "traveling from place to place",
+   "ex": "He lived a peripatetic life as a journalist.",
+   "lv": "C2",
+   "topic": "travel"
+  },
+  {
+   "w": "unspoiled",
+   "pos": "adjective",
+   "d": "still natural and not changed by tourism",
+   "ex": "We found an unspoiled beach in the south.",
+   "lv": "C2",
+   "topic": "travel",
+   "syn": [
+    "pristine"
+   ]
+  },
+  {
+   "w": "phone",
+   "pos": "noun",
+   "d": "a device you use to call people",
+   "ex": "My phone is on the table.",
+   "lv": "A1",
+   "topic": "technology"
+  },
+  {
+   "w": "computer",
+   "pos": "noun",
+   "d": "an electronic machine for working and storing information",
+   "ex": "I use my computer every day.",
+   "lv": "A1",
+   "topic": "technology"
+  },
+  {
+   "w": "internet",
+   "pos": "noun",
+   "d": "the global network that connects computers",
+   "ex": "I read the news on the internet.",
+   "lv": "A1",
+   "topic": "technology"
+  },
+  {
+   "w": "app",
+   "pos": "noun",
+   "d": "a program on a phone or tablet",
+   "ex": "This app helps me learn English.",
+   "lv": "A1",
+   "topic": "technology",
+   "syn": [
+    "application"
+   ]
+  },
+  {
+   "w": "download",
+   "pos": "verb",
+   "d": "to copy a file from the internet to your device",
+   "ex": "I downloaded a new game.",
+   "lv": "A2",
+   "topic": "technology"
+  },
+  {
+   "w": "password",
+   "pos": "noun",
+   "d": "a secret word that lets you use an account",
+   "ex": "Don't share your password.",
+   "lv": "A2",
+   "topic": "technology"
+  },
+  {
+   "w": "charge",
+   "pos": "verb",
+   "d": "to put electricity into a battery",
+   "ex": "I need to charge my phone.",
+   "lv": "A2",
+   "topic": "technology"
+  },
+  {
+   "w": "website",
+   "pos": "noun",
+   "d": "a place on the internet with information",
+   "ex": "I found it on their website.",
+   "lv": "A2",
+   "topic": "technology"
+  },
+  {
+   "w": "update",
+   "pos": "verb",
+   "d": "to make software newer",
+   "ex": "You should update your phone regularly.",
+   "lv": "B1",
+   "topic": "technology"
+  },
+  {
+   "w": "device",
+   "pos": "noun",
+   "d": "a machine or tool made for a special purpose",
+   "ex": "How many devices do you have at home?",
+   "lv": "B1",
+   "topic": "technology",
+   "syn": [
+    "gadget"
+   ]
+  },
+  {
+   "w": "online",
+   "pos": "adjective",
+   "d": "connected to or available on the internet",
+   "ex": "I take an online English class.",
+   "lv": "B1",
+   "topic": "technology"
+  },
+  {
+   "w": "screen time",
+   "pos": "noun",
+   "d": "the time you spend looking at a screen",
+   "ex": "I try to reduce my screen time.",
+   "lv": "B1",
+   "topic": "technology"
+  },
+  {
+   "w": "artificial intelligence",
+   "pos": "noun",
+   "d": "computer systems that can do tasks that need human intelligence",
+   "ex": "Artificial intelligence is changing many jobs.",
+   "lv": "B2",
+   "topic": "technology",
+   "syn": [
+    "AI"
+   ]
+  },
+  {
+   "w": "user-friendly",
+   "pos": "adjective",
+   "d": "easy to use",
+   "ex": "This app is very user-friendly.",
+   "lv": "B2",
+   "topic": "technology",
+   "syn": [
+    "intuitive"
+   ]
+  },
+  {
+   "w": "privacy",
+   "pos": "noun",
+   "d": "the right to keep your personal information secret",
+   "ex": "Social media can be a risk to your privacy.",
+   "lv": "B2",
+   "topic": "technology"
+  },
+  {
+   "w": "back up",
+   "pos": "phrasal verb",
+   "d": "to make a copy of your files in case they are lost",
+   "ex": "Always back up your photos.",
+   "lv": "B2",
+   "topic": "technology"
+  },
+  {
+   "w": "cybersecurity",
+   "pos": "noun",
+   "d": "protecting computers and data from attacks",
+   "ex": "Cybersecurity is a growing industry.",
+   "lv": "C1",
+   "topic": "technology"
+  },
+  {
+   "w": "obsolete",
+   "pos": "adjective",
+   "d": "no longer used because something newer exists",
+   "ex": "CDs are almost obsolete now.",
+   "lv": "C1",
+   "topic": "technology",
+   "syn": [
+    "outdated"
+   ]
+  },
+  {
+   "w": "algorithm",
+   "pos": "noun",
+   "d": "a set of rules a computer follows to solve a problem",
+   "ex": "The app uses an algorithm to suggest videos.",
+   "lv": "C1",
+   "topic": "technology"
+  },
+  {
+   "w": "tech-savvy",
+   "pos": "adjective",
+   "d": "good at using modern technology",
+   "ex": "My younger brother is very tech-savvy.",
+   "lv": "C1",
+   "topic": "technology"
+  },
+  {
+   "w": "disruptive",
+   "pos": "adjective",
+   "d": "changing an industry completely",
+   "ex": "Smartphones were a disruptive technology.",
+   "lv": "C2",
+   "topic": "technology"
+  },
+  {
+   "w": "ubiquitous computing",
+   "pos": "noun",
+   "d": "computers built into everyday objects everywhere",
+   "ex": "Smart homes are an example of ubiquitous computing.",
+   "lv": "C2",
+   "topic": "technology"
+  },
+  {
+   "w": "digital divide",
+   "pos": "noun",
+   "d": "the gap between people who have technology and those who don't",
+   "ex": "The digital divide affects rural areas.",
+   "lv": "C2",
+   "topic": "technology"
+  },
+  {
+   "w": "proliferation",
+   "pos": "noun",
+   "d": "a rapid increase in number",
+   "ex": "There has been a proliferation of apps.",
+   "lv": "C2",
+   "topic": "technology"
+  },
+  {
+   "w": "school",
+   "pos": "noun",
+   "d": "a place where children learn",
+   "ex": "My school is near my house.",
+   "lv": "A1",
+   "topic": "education"
+  },
+  {
+   "w": "teacher",
+   "pos": "noun",
+   "d": "a person whose job is to teach",
+   "ex": "My English teacher is very patient.",
+   "lv": "A1",
+   "topic": "education"
+  },
+  {
+   "w": "homework",
+   "pos": "noun",
+   "d": "school work you do at home",
+   "ex": "I do my homework in the evening.",
+   "lv": "A1",
+   "topic": "education"
+  },
+  {
+   "w": "study",
+   "pos": "verb",
+   "d": "to spend time learning about something",
+   "ex": "I study English every day.",
+   "lv": "A1",
+   "topic": "education",
+   "syn": [
+    "learn"
+   ]
+  },
+  {
+   "w": "subject",
+   "pos": "noun",
+   "d": "something you study at school, like math or history",
+   "ex": "My favorite subject is history.",
+   "lv": "A2",
+   "topic": "education"
+  },
+  {
+   "w": "exam",
+   "pos": "noun",
+   "d": "a formal test of what you know",
+   "ex": "I have an exam next week.",
+   "lv": "A2",
+   "topic": "education",
+   "syn": [
+    "test"
+   ]
+  },
+  {
+   "w": "university",
+   "pos": "noun",
+   "d": "a place where people study after high school",
+   "ex": "My sister goes to university.",
+   "lv": "A2",
+   "topic": "education",
+   "syn": [
+    "college"
+   ]
+  },
+  {
+   "w": "pass",
+   "pos": "verb",
+   "d": "to succeed in an exam",
+   "ex": "I hope I pass my exam.",
+   "lv": "A2",
+   "topic": "education"
+  },
+  {
+   "w": "degree",
+   "pos": "noun",
+   "d": "a qualification from a university",
+   "ex": "She has a degree in economics.",
+   "lv": "B1",
+   "topic": "education"
+  },
+  {
+   "w": "revise",
+   "pos": "verb",
+   "d": "to study again before an exam",
+   "ex": "I need to revise for my test.",
+   "lv": "B1",
+   "topic": "education",
+   "syn": [
+    "review"
+   ]
+  },
+  {
+   "w": "scholarship",
+   "pos": "noun",
+   "d": "money given to a student to pay for their studies",
+   "ex": "He got a scholarship to study in Australia.",
+   "lv": "B1",
+   "topic": "education"
+  },
+  {
+   "w": "fail",
+   "pos": "verb",
+   "d": "to not pass an exam",
+   "ex": "I failed my driving test the first time.",
+   "lv": "B1",
+   "topic": "education"
+  },
+  {
+   "w": "curriculum",
+   "pos": "noun",
+   "d": "all the subjects taught in a school",
+   "ex": "The curriculum includes two foreign languages.",
+   "lv": "B2",
+   "topic": "education"
+  },
+  {
+   "w": "tuition",
+   "pos": "noun",
+   "d": "money paid for teaching, or the teaching itself",
+   "ex": "University tuition is expensive in some countries.",
+   "lv": "B2",
+   "topic": "education"
+  },
+  {
+   "w": "cram",
+   "pos": "verb",
+   "d": "to study a lot just before an exam",
+   "ex": "I crammed all night for the test.",
+   "lv": "B2",
+   "topic": "education"
+  },
+  {
+   "w": "drop out",
+   "pos": "phrasal verb",
+   "d": "to leave school before finishing",
+   "ex": "He dropped out of college to start a business.",
+   "lv": "B2",
+   "topic": "education"
+  },
+  {
+   "w": "lifelong learning",
+   "pos": "noun",
+   "d": "continuing to learn throughout your life",
+   "ex": "Lifelong learning keeps your mind active.",
+   "lv": "C1",
+   "topic": "education"
+  },
+  {
+   "w": "rote learning",
+   "pos": "noun",
+   "d": "learning by repeating rather than understanding",
+   "ex": "Rote learning is common in many schools.",
+   "lv": "C1",
+   "topic": "education"
+  },
+  {
+   "w": "academic",
+   "pos": "adjective",
+   "d": "relating to education and study",
+   "ex": "She has excellent academic results.",
+   "lv": "C1",
+   "topic": "education"
+  },
+  {
+   "w": "plagiarism",
+   "pos": "noun",
+   "d": "copying someone else's work and saying it is yours",
+   "ex": "Plagiarism is taken very seriously at university.",
+   "lv": "C1",
+   "topic": "education"
+  },
+  {
+   "w": "pedagogy",
+   "pos": "noun",
+   "d": "the methods and theory of teaching",
+   "ex": "Modern pedagogy focuses on the student.",
+   "lv": "C2",
+   "topic": "education"
+  },
+  {
+   "w": "erudite",
+   "pos": "adjective",
+   "d": "having a lot of knowledge from studying",
+   "ex": "He is an erudite professor.",
+   "lv": "C2",
+   "topic": "education",
+   "syn": [
+    "scholarly"
+   ]
+  },
+  {
+   "w": "autodidact",
+   "pos": "noun",
+   "d": "a person who teaches themselves",
+   "ex": "She learned three languages as an autodidact.",
+   "lv": "C2",
+   "topic": "education"
+  },
+  {
+   "w": "pedantic",
+   "pos": "adjective",
+   "d": "caring too much about small details and rules",
+   "ex": "He is pedantic about grammar.",
+   "lv": "C2",
+   "topic": "education"
+  },
+  {
+   "w": "sick",
+   "pos": "adjective",
+   "d": "not well; ill",
+   "ex": "I'm sick today.",
+   "lv": "A1",
+   "topic": "health",
+   "syn": [
+    "ill"
+   ]
+  },
+  {
+   "w": "doctor",
+   "pos": "noun",
+   "d": "a person who treats sick people",
+   "ex": "You should see a doctor.",
+   "lv": "A1",
+   "topic": "health"
+  },
+  {
+   "w": "headache",
+   "pos": "noun",
+   "d": "a pain in your head",
+   "ex": "I have a headache.",
+   "lv": "A1",
+   "topic": "health"
+  },
+  {
+   "w": "healthy",
+   "pos": "adjective",
+   "d": "good for your body; not sick",
+   "ex": "I try to eat healthy food.",
+   "lv": "A1",
+   "topic": "health"
+  },
+  {
+   "w": "exercise",
+   "pos": "noun",
+   "d": "physical activity to stay fit",
+   "ex": "Exercise is good for your health.",
+   "lv": "A2",
+   "topic": "health",
+   "syn": [
+    "workout"
+   ]
+  },
+  {
+   "w": "medicine",
+   "pos": "noun",
+   "d": "something you take to get better when you are ill",
+   "ex": "Take this medicine twice a day.",
+   "lv": "A2",
+   "topic": "health"
+  },
+  {
+   "w": "fever",
+   "pos": "noun",
+   "d": "a high body temperature when you are ill",
+   "ex": "She has a fever.",
+   "lv": "A2",
+   "topic": "health",
+   "syn": [
+    "temperature"
+   ]
+  },
+  {
+   "w": "rest",
+   "pos": "verb",
+   "d": "to relax or sleep so you feel better",
+   "ex": "You should rest at home today.",
+   "lv": "A2",
+   "topic": "health"
+  },
+  {
+   "w": "diet",
+   "pos": "noun",
+   "d": "the food that you usually eat",
+   "ex": "A balanced diet is important.",
+   "lv": "B1",
+   "topic": "health"
+  },
+  {
+   "w": "symptom",
+   "pos": "noun",
+   "d": "a sign that you have an illness",
+   "ex": "Coughing is a symptom of a cold.",
+   "lv": "B1",
+   "topic": "health"
+  },
+  {
+   "w": "recover",
+   "pos": "verb",
+   "d": "to get better after an illness",
+   "ex": "He recovered quickly from the flu.",
+   "lv": "B1",
+   "topic": "health",
+   "syn": [
+    "get better"
+   ]
+  },
+  {
+   "w": "get in shape",
+   "pos": "phrase",
+   "d": "to become fit and healthy",
+   "ex": "I want to get in shape this year.",
+   "lv": "B1",
+   "topic": "health"
+  },
+  {
+   "w": "well-being",
+   "pos": "noun",
+   "d": "feeling healthy and happy",
+   "ex": "Sleep is important for your well-being.",
+   "lv": "B2",
+   "topic": "health"
+  },
+  {
+   "w": "sedentary",
+   "pos": "adjective",
+   "d": "sitting a lot and not moving much",
+   "ex": "Office workers often have a sedentary lifestyle.",
+   "lv": "B2",
+   "topic": "health",
+   "syn": [
+    "inactive"
+   ]
+  },
+  {
+   "w": "nutritious",
+   "pos": "adjective",
+   "d": "containing things your body needs",
+   "ex": "Vegetables are very nutritious.",
+   "lv": "B2",
+   "topic": "health",
+   "syn": [
+    "nourishing"
+   ]
+  },
+  {
+   "w": "under the weather",
+   "pos": "idiom",
+   "d": "feeling a little ill",
+   "ex": "I'm feeling a bit under the weather today.",
+   "lv": "B2",
+   "topic": "health"
+  },
+  {
+   "w": "chronic",
+   "pos": "adjective",
+   "d": "lasting a long time, often about illness",
+   "ex": "She suffers from chronic back pain.",
+   "lv": "C1",
+   "topic": "health"
+  },
+  {
+   "w": "mental health",
+   "pos": "noun",
+   "d": "the health of your mind and emotions",
+   "ex": "Talking to friends is good for your mental health.",
+   "lv": "C1",
+   "topic": "health"
+  },
+  {
+   "w": "immune system",
+   "pos": "noun",
+   "d": "the system in your body that fights illness",
+   "ex": "Sleep helps your immune system.",
+   "lv": "C1",
+   "topic": "health"
+  },
+  {
+   "w": "burn the candle at both ends",
+   "pos": "idiom",
+   "d": "to work too hard and sleep too little",
+   "ex": "You're burning the candle at both ends.",
+   "lv": "C1",
+   "topic": "health"
+  },
+  {
+   "w": "holistic",
+   "pos": "adjective",
+   "d": "treating the whole person, not just the illness",
+   "ex": "She prefers a holistic approach to health.",
+   "lv": "C2",
+   "topic": "health"
+  },
+  {
+   "w": "debilitating",
+   "pos": "adjective",
+   "d": "making someone very weak",
+   "ex": "The illness was debilitating.",
+   "lv": "C2",
+   "topic": "health"
+  },
+  {
+   "w": "sedentary behavior",
+   "pos": "noun",
+   "d": "long periods of sitting with little movement",
+   "ex": "Sedentary behavior increases health risks.",
+   "lv": "C2",
+   "topic": "health"
+  },
+  {
+   "w": "convalesce",
+   "pos": "verb",
+   "d": "to rest and recover after an illness",
+   "ex": "He went to the countryside to convalesce.",
+   "lv": "C2",
+   "topic": "health"
+  },
+  {
+   "w": "movie",
+   "pos": "noun",
+   "d": "a story shown on a screen",
+   "ex": "Let's watch a movie tonight.",
+   "lv": "A1",
+   "topic": "entertainment",
+   "syn": [
+    "film"
+   ]
+  },
+  {
+   "w": "music",
+   "pos": "noun",
+   "d": "sounds made by singing or playing instruments",
+   "ex": "I listen to music every day.",
+   "lv": "A1",
+   "topic": "entertainment"
+  },
+  {
+   "w": "song",
+   "pos": "noun",
+   "d": "a short piece of music with words",
+   "ex": "This is my favorite song.",
+   "lv": "A1",
+   "topic": "entertainment"
+  },
+  {
+   "w": "funny",
+   "pos": "adjective",
+   "d": "making you laugh",
+   "ex": "The movie was very funny.",
+   "lv": "A1",
+   "topic": "entertainment"
+  },
+  {
+   "w": "actor",
+   "pos": "noun",
+   "d": "a person who performs in movies or plays",
+   "ex": "Who is your favorite actor?",
+   "lv": "A2",
+   "topic": "entertainment"
+  },
+  {
+   "w": "concert",
+   "pos": "noun",
+   "d": "a performance of music",
+   "ex": "I went to a concert last night.",
+   "lv": "A2",
+   "topic": "entertainment"
+  },
+  {
+   "w": "series",
+   "pos": "noun",
+   "d": "a TV show with many episodes",
+   "ex": "I'm watching a Korean series.",
+   "lv": "A2",
+   "topic": "entertainment",
+   "syn": [
+    "show"
+   ]
+  },
+  {
+   "w": "scary",
+   "pos": "adjective",
+   "d": "making you feel afraid",
+   "ex": "I don't like scary movies.",
+   "lv": "A2",
+   "topic": "entertainment",
+   "syn": [
+    "frightening"
+   ]
+  },
+  {
+   "w": "episode",
+   "pos": "noun",
+   "d": "one part of a TV series",
+   "ex": "I watched three episodes last night.",
+   "lv": "B1",
+   "topic": "entertainment"
+  },
+  {
+   "w": "plot",
+   "pos": "noun",
+   "d": "the story of a movie or book",
+   "ex": "The plot was very exciting.",
+   "lv": "B1",
+   "topic": "entertainment",
+   "syn": [
+    "storyline"
+   ]
+  },
+  {
+   "w": "stream",
+   "pos": "verb",
+   "d": "to watch or listen to something online without downloading it",
+   "ex": "I stream music on my phone.",
+   "lv": "B1",
+   "topic": "entertainment"
+  },
+  {
+   "w": "recommendation",
+   "pos": "noun",
+   "d": "a suggestion of something good",
+   "ex": "Thanks for the movie recommendation!",
+   "lv": "B1",
+   "topic": "entertainment"
+  },
+  {
+   "w": "binge-watch",
+   "pos": "verb",
+   "d": "to watch many episodes one after another",
+   "ex": "I binge-watched the whole series this weekend.",
+   "lv": "B2",
+   "topic": "entertainment"
+  },
+  {
+   "w": "spoiler",
+   "pos": "noun",
+   "d": "information that tells you what happens before you see it",
+   "ex": "No spoilers, please!",
+   "lv": "B2",
+   "topic": "entertainment"
+  },
+  {
+   "w": "soundtrack",
+   "pos": "noun",
+   "d": "the music in a movie",
+   "ex": "The soundtrack was beautiful.",
+   "lv": "B2",
+   "topic": "entertainment"
+  },
+  {
+   "w": "gripping",
+   "pos": "adjective",
+   "d": "so exciting that you can't stop watching",
+   "ex": "It was a gripping thriller.",
+   "lv": "B2",
+   "topic": "entertainment",
+   "syn": [
+    "thrilling"
+   ]
+  },
+  {
+   "w": "critically acclaimed",
+   "pos": "adjective",
+   "d": "praised by critics",
+   "ex": "It's a critically acclaimed film.",
+   "lv": "C1",
+   "topic": "entertainment"
+  },
+  {
+   "w": "cliffhanger",
+   "pos": "noun",
+   "d": "an exciting ending that makes you want to see more",
+   "ex": "The episode ended on a cliffhanger.",
+   "lv": "C1",
+   "topic": "entertainment"
+  },
+  {
+   "w": "predictable",
+   "pos": "adjective",
+   "d": "easy to guess what will happen",
+   "ex": "The ending was too predictable.",
+   "lv": "C1",
+   "topic": "entertainment"
+  },
+  {
+   "w": "box office",
+   "pos": "noun",
+   "d": "the money a film earns from ticket sales",
+   "ex": "The movie was a huge box office success.",
+   "lv": "C1",
+   "topic": "entertainment"
+  },
+  {
+   "w": "escapism",
+   "pos": "noun",
+   "d": "activities that help you forget real life",
+   "ex": "Fantasy movies are a form of escapism.",
+   "lv": "C2",
+   "topic": "entertainment"
+  },
+  {
+   "w": "cinematography",
+   "pos": "noun",
+   "d": "the art of filming a movie",
+   "ex": "The cinematography was stunning.",
+   "lv": "C2",
+   "topic": "entertainment"
+  },
+  {
+   "w": "highbrow",
+   "pos": "adjective",
+   "d": "intellectual and serious",
+   "ex": "He prefers highbrow films.",
+   "lv": "C2",
+   "topic": "entertainment"
+  },
+  {
+   "w": "blockbuster",
+   "pos": "noun",
+   "d": "a very successful and popular movie",
+   "ex": "Summer is the season for blockbusters.",
+   "lv": "C2",
+   "topic": "entertainment"
+  },
+  {
+   "w": "hobby",
+   "pos": "noun",
+   "d": "something you enjoy doing in your free time",
+   "ex": "My hobby is painting.",
+   "lv": "A1",
+   "topic": "hobbies"
+  },
+  {
+   "w": "free time",
+   "pos": "noun",
+   "d": "time when you are not working or studying",
+   "ex": "What do you do in your free time?",
+   "lv": "A1",
+   "topic": "hobbies",
+   "syn": [
+    "spare time"
+   ]
+  },
+  {
+   "w": "draw",
+   "pos": "verb",
+   "d": "to make a picture with a pencil or pen",
+   "ex": "I like to draw animals.",
+   "lv": "A1",
+   "topic": "hobbies"
+  },
+  {
+   "w": "game",
+   "pos": "noun",
+   "d": "an activity you play for fun",
+   "ex": "We played a board game.",
+   "lv": "A1",
+   "topic": "hobbies"
+  },
+  {
+   "w": "collect",
+   "pos": "verb",
+   "d": "to keep things of the same type as a hobby",
+   "ex": "I collect stamps.",
+   "lv": "A2",
+   "topic": "hobbies"
+  },
+  {
+   "w": "relaxing",
+   "pos": "adjective",
+   "d": "helping you feel calm",
+   "ex": "Gardening is very relaxing.",
+   "lv": "A2",
+   "topic": "hobbies",
+   "syn": [
+    "calming"
+   ]
+  },
+  {
+   "w": "photography",
+   "pos": "noun",
+   "d": "taking photos as a hobby or job",
+   "ex": "I'm interested in photography.",
+   "lv": "A2",
+   "topic": "hobbies"
+  },
+  {
+   "w": "take up",
+   "pos": "phrasal verb",
+   "d": "to start doing a new hobby",
+   "ex": "I took up yoga last year.",
+   "lv": "A2",
+   "topic": "hobbies"
+  },
+  {
+   "w": "be into",
+   "pos": "phrase",
+   "d": "to be very interested in something",
+   "ex": "I'm really into board games.",
+   "lv": "B1",
+   "topic": "hobbies",
+   "syn": [
+    "be keen on"
+   ]
+  },
+  {
+   "w": "passion",
+   "pos": "noun",
+   "d": "a very strong interest in something",
+   "ex": "Music is my passion.",
+   "lv": "B1",
+   "topic": "hobbies"
+  },
+  {
+   "w": "creative",
+   "pos": "adjective",
+   "d": "good at making new things or ideas",
+   "ex": "She is very creative.",
+   "lv": "B1",
+   "topic": "hobbies",
+   "syn": [
+    "imaginative"
+   ]
+  },
+  {
+   "w": "beginner",
+   "pos": "noun",
+   "d": "a person who has just started doing something",
+   "ex": "I'm a beginner at chess.",
+   "lv": "B1",
+   "topic": "hobbies",
+   "syn": [
+    "novice"
+   ]
+  },
+  {
+   "w": "pastime",
+   "pos": "noun",
+   "d": "an activity you do for pleasure",
+   "ex": "Fishing is a popular pastime.",
+   "lv": "B2",
+   "topic": "hobbies"
+  },
+  {
+   "w": "keen",
+   "pos": "adjective",
+   "d": "very interested and eager",
+   "ex": "He's a keen photographer.",
+   "lv": "B2",
+   "topic": "hobbies",
+   "syn": [
+    "enthusiastic"
+   ]
+  },
+  {
+   "w": "get the hang of",
+   "pos": "idiom",
+   "d": "to learn how to do something",
+   "ex": "I'm getting the hang of the guitar.",
+   "lv": "B2",
+   "topic": "hobbies"
+  },
+  {
+   "w": "addictive",
+   "pos": "adjective",
+   "d": "so enjoyable that you want to do it all the time",
+   "ex": "This game is really addictive.",
+   "lv": "B2",
+   "topic": "hobbies"
+  },
+  {
+   "w": "amateur",
+   "pos": "noun",
+   "d": "a person who does something for fun, not as a job",
+   "ex": "He's an amateur painter.",
+   "lv": "C1",
+   "topic": "hobbies"
+  },
+  {
+   "w": "recharge",
+   "pos": "verb",
+   "d": "to rest so that you have energy again",
+   "ex": "A weekend of hiking helps me recharge.",
+   "lv": "C1",
+   "topic": "hobbies"
+  },
+  {
+   "w": "do-it-yourself",
+   "pos": "noun",
+   "d": "making or repairing things yourself",
+   "ex": "He enjoys do-it-yourself projects.",
+   "lv": "C1",
+   "topic": "hobbies",
+   "syn": [
+    "DIY"
+   ]
+  },
+  {
+   "w": "fanatic",
+   "pos": "noun",
+   "d": "a person who is extremely interested in something",
+   "ex": "She's a crossword fanatic.",
+   "lv": "C1",
+   "topic": "hobbies",
+   "syn": [
+    "enthusiast"
+   ]
+  },
+  {
+   "w": "connoisseur",
+   "pos": "noun",
+   "d": "an expert in a subject such as art or food",
+   "ex": "He is a wine connoisseur.",
+   "lv": "C2",
+   "topic": "hobbies"
+  },
+  {
+   "w": "dabble",
+   "pos": "verb",
+   "d": "to do something a little, not seriously",
+   "ex": "I dabble in painting.",
+   "lv": "C2",
+   "topic": "hobbies"
+  },
+  {
+   "w": "avid",
+   "pos": "adjective",
+   "d": "very eager and enthusiastic",
+   "ex": "She is an avid reader.",
+   "lv": "C2",
+   "topic": "hobbies"
+  },
+  {
+   "w": "aficionado",
+   "pos": "noun",
+   "d": "a person who knows a lot about an activity and loves it",
+   "ex": "He's a jazz aficionado.",
+   "lv": "C2",
+   "topic": "hobbies"
+  },
+  {
+   "w": "team",
+   "pos": "noun",
+   "d": "a group of people who play together",
+   "ex": "Our team won the match.",
+   "lv": "A1",
+   "topic": "sports"
+  },
+  {
+   "w": "win",
+   "pos": "verb",
+   "d": "to be the best in a game",
+   "ex": "Did your team win?",
+   "lv": "A1",
+   "topic": "sports"
+  },
+  {
+   "w": "ball",
+   "pos": "noun",
+   "d": "a round object used in games",
+   "ex": "Kick the ball!",
+   "lv": "A1",
+   "topic": "sports"
+  },
+  {
+   "w": "swim",
+   "pos": "verb",
+   "d": "to move through water using your arms and legs",
+   "ex": "I swim every weekend.",
+   "lv": "A1",
+   "topic": "sports"
+  },
+  {
+   "w": "match",
+   "pos": "noun",
+   "d": "a sports game between two teams or players",
+   "ex": "We watched the football match.",
+   "lv": "A2",
+   "topic": "sports",
+   "syn": [
+    "game"
+   ]
+  },
+  {
+   "w": "score",
+   "pos": "verb",
+   "d": "to get a point or goal",
+   "ex": "He scored two goals.",
+   "lv": "A2",
+   "topic": "sports"
+  },
+  {
+   "w": "lose",
+   "pos": "verb",
+   "d": "to not win a game",
+   "ex": "We lost the match 2-1.",
+   "lv": "A2",
+   "topic": "sports"
+  },
+  {
+   "w": "coach",
+   "pos": "noun",
+   "d": "a person who trains a team or player",
+   "ex": "Our coach is very strict.",
+   "lv": "A2",
+   "topic": "sports",
+   "syn": [
+    "trainer"
+   ]
+  },
+  {
+   "w": "tournament",
+   "pos": "noun",
+   "d": "a competition with many teams or players",
+   "ex": "The tournament lasts two weeks.",
+   "lv": "B1",
+   "topic": "sports",
+   "syn": [
+    "championship"
+   ]
+  },
+  {
+   "w": "fan",
+   "pos": "noun",
+   "d": "a person who loves a sport or team",
+   "ex": "I'm a big football fan.",
+   "lv": "B1",
+   "topic": "sports",
+   "syn": [
+    "supporter"
+   ]
+  },
+  {
+   "w": "tie",
+   "pos": "noun",
+   "d": "a game that ends with equal scores",
+   "ex": "The match ended in a tie.",
+   "lv": "B1",
+   "topic": "sports",
+   "syn": [
+    "draw"
+   ]
+  },
+  {
+   "w": "work out",
+   "pos": "phrasal verb",
+   "d": "to exercise to make your body stronger",
+   "ex": "I work out at the gym.",
+   "lv": "B1",
+   "topic": "sports"
+  },
+  {
+   "w": "stamina",
+   "pos": "noun",
+   "d": "the energy to do something for a long time",
+   "ex": "Running builds stamina.",
+   "lv": "B2",
+   "topic": "sports",
+   "syn": [
+    "endurance"
+   ]
+  },
+  {
+   "w": "opponent",
+   "pos": "noun",
+   "d": "the person or team you play against",
+   "ex": "Our opponent was very strong.",
+   "lv": "B2",
+   "topic": "sports",
+   "syn": [
+    "rival"
+   ]
+  },
+  {
+   "w": "warm up",
+   "pos": "phrasal verb",
+   "d": "to do light exercise before playing a sport",
+   "ex": "Always warm up before you run.",
+   "lv": "B2",
+   "topic": "sports"
+  },
+  {
+   "w": "referee",
+   "pos": "noun",
+   "d": "a person who makes sure players follow the rules",
+   "ex": "The referee gave him a yellow card.",
+   "lv": "B2",
+   "topic": "sports"
+  },
+  {
+   "w": "sportsmanship",
+   "pos": "noun",
+   "d": "fair and polite behavior in sport",
+   "ex": "They showed great sportsmanship.",
+   "lv": "C1",
+   "topic": "sports"
+  },
+  {
+   "w": "underdog",
+   "pos": "noun",
+   "d": "a team or player that is expected to lose",
+   "ex": "Everyone supports the underdog.",
+   "lv": "C1",
+   "topic": "sports"
+  },
+  {
+   "w": "grueling",
+   "pos": "adjective",
+   "d": "very tiring and difficult",
+   "ex": "The marathon was grueling.",
+   "lv": "C1",
+   "topic": "sports",
+   "syn": [
+    "exhausting"
+   ]
+  },
+  {
+   "w": "personal best",
+   "pos": "noun",
+   "d": "your best ever result",
+   "ex": "She ran a personal best this year.",
+   "lv": "C1",
+   "topic": "sports"
+  },
+  {
+   "w": "indomitable",
+   "pos": "adjective",
+   "d": "impossible to defeat or discourage",
+   "ex": "She has an indomitable spirit.",
+   "lv": "C2",
+   "topic": "sports"
+  },
+  {
+   "w": "level playing field",
+   "pos": "idiom",
+   "d": "a situation that is fair for everyone",
+   "ex": "New rules created a level playing field.",
+   "lv": "C2",
+   "topic": "sports"
+  },
+  {
+   "w": "prowess",
+   "pos": "noun",
+   "d": "great skill at doing something",
+   "ex": "His athletic prowess is amazing.",
+   "lv": "C2",
+   "topic": "sports"
+  },
+  {
+   "w": "nail-biting",
+   "pos": "adjective",
+   "d": "very exciting because the result is uncertain",
+   "ex": "It was a nail-biting final.",
+   "lv": "C2",
+   "topic": "sports"
+  },
+  {
+   "w": "sunny",
+   "pos": "adjective",
+   "d": "with a lot of sun",
+   "ex": "It's sunny today.",
+   "lv": "A1",
+   "topic": "weather"
+  },
+  {
+   "w": "rain",
+   "pos": "verb",
+   "d": "when water falls from the sky",
+   "ex": "It often rains in summer.",
+   "lv": "A1",
+   "topic": "weather"
+  },
+  {
+   "w": "hot",
+   "pos": "adjective",
+   "d": "very warm",
+   "ex": "It's very hot today.",
+   "lv": "A1",
+   "topic": "weather"
+  },
+  {
+   "w": "cold",
+   "pos": "adjective",
+   "d": "having a low temperature",
+   "ex": "It's cold in the morning.",
+   "lv": "A1",
+   "topic": "weather"
+  },
+  {
+   "w": "cloudy",
+   "pos": "adjective",
+   "d": "with many clouds in the sky",
+   "ex": "It's cloudy and grey today.",
+   "lv": "A2",
+   "topic": "weather"
+  },
+  {
+   "w": "windy",
+   "pos": "adjective",
+   "d": "with a lot of wind",
+   "ex": "It's too windy to go to the beach.",
+   "lv": "A2",
+   "topic": "weather"
+  },
+  {
+   "w": "season",
+   "pos": "noun",
+   "d": "one of the four parts of the year",
+   "ex": "My favorite season is autumn.",
+   "lv": "A2",
+   "topic": "weather"
+  },
+  {
+   "w": "forecast",
+   "pos": "noun",
+   "d": "a statement about what the weather will be like",
+   "ex": "The forecast says it will rain tomorrow.",
+   "lv": "A2",
+   "topic": "weather"
+  },
+  {
+   "w": "humid",
+   "pos": "adjective",
+   "d": "warm and wet, so you feel sticky",
+   "ex": "Summers here are very humid.",
+   "lv": "B1",
+   "topic": "weather",
+   "syn": [
+    "muggy"
+   ]
+  },
+  {
+   "w": "temperature",
+   "pos": "noun",
+   "d": "how hot or cold something is",
+   "ex": "The temperature dropped at night.",
+   "lv": "B1",
+   "topic": "weather"
+  },
+  {
+   "w": "storm",
+   "pos": "noun",
+   "d": "very bad weather with strong wind and rain",
+   "ex": "A big storm hit the coast.",
+   "lv": "B1",
+   "topic": "weather"
+  },
+  {
+   "w": "freezing",
+   "pos": "adjective",
+   "d": "extremely cold",
+   "ex": "It's freezing outside!",
+   "lv": "B1",
+   "topic": "weather",
+   "syn": [
+    "icy"
+   ]
+  },
+  {
+   "w": "drizzle",
+   "pos": "noun",
+   "d": "very light rain",
+   "ex": "There was a light drizzle in the morning.",
+   "lv": "B2",
+   "topic": "weather"
+  },
+  {
+   "w": "heatwave",
+   "pos": "noun",
+   "d": "a period of unusually hot weather",
+   "ex": "Europe had a heatwave last summer.",
+   "lv": "B2",
+   "topic": "weather"
+  },
+  {
+   "w": "chilly",
+   "pos": "adjective",
+   "d": "cold enough to be unpleasant",
+   "ex": "It's a bit chilly this evening.",
+   "lv": "B2",
+   "topic": "weather"
+  },
+  {
+   "w": "pouring",
+   "pos": "adjective",
+   "d": "raining very heavily",
+   "ex": "It's pouring outside.",
+   "lv": "B2",
+   "topic": "weather"
+  },
+  {
+   "w": "scorching",
+   "pos": "adjective",
+   "d": "extremely hot",
+   "ex": "It was a scorching afternoon.",
+   "lv": "C1",
+   "topic": "weather",
+   "syn": [
+    "sweltering"
+   ]
+  },
+  {
+   "w": "climate change",
+   "pos": "noun",
+   "d": "long-term changes in the Earth's weather",
+   "ex": "Climate change affects everyone.",
+   "lv": "C1",
+   "topic": "weather"
+  },
+  {
+   "w": "monsoon",
+   "pos": "noun",
+   "d": "the season of heavy rain in South and Southeast Asia",
+   "ex": "The monsoon starts in May.",
+   "lv": "C1",
+   "topic": "weather"
+  },
+  {
+   "w": "overcast",
+   "pos": "adjective",
+   "d": "covered with clouds",
+   "ex": "The sky was overcast all day.",
+   "lv": "C1",
+   "topic": "weather"
+  },
+  {
+   "w": "inclement",
+   "pos": "adjective",
+   "d": "cold, wet and unpleasant (about weather)",
+   "ex": "The match was cancelled due to inclement weather.",
+   "lv": "C2",
+   "topic": "weather"
+  },
+  {
+   "w": "torrential",
+   "pos": "adjective",
+   "d": "falling in large amounts (about rain)",
+   "ex": "Torrential rain caused flooding.",
+   "lv": "C2",
+   "topic": "weather"
+  },
+  {
+   "w": "balmy",
+   "pos": "adjective",
+   "d": "pleasantly warm",
+   "ex": "We enjoyed a balmy summer evening.",
+   "lv": "C2",
+   "topic": "weather"
+  },
+  {
+   "w": "sweltering",
+   "pos": "adjective",
+   "d": "so hot that you feel uncomfortable",
+   "ex": "It was a sweltering day in the city.",
+   "lv": "C2",
+   "topic": "weather"
+  },
+  {
+   "w": "love",
+   "pos": "verb",
+   "d": "to like someone very much",
+   "ex": "I love my family.",
+   "lv": "A1",
+   "topic": "relationships"
+  },
+  {
+   "w": "kind",
+   "pos": "adjective",
+   "d": "friendly and helpful",
+   "ex": "She is very kind to everyone.",
+   "lv": "A1",
+   "topic": "relationships",
+   "syn": [
+    "nice"
+   ]
+  },
+  {
+   "w": "married",
+   "pos": "adjective",
+   "d": "having a husband or wife",
+   "ex": "My brother is married.",
+   "lv": "A1",
+   "topic": "relationships"
+  },
+  {
+   "w": "boyfriend",
+   "pos": "noun",
+   "d": "a man or boy you are in a romantic relationship with",
+   "ex": "Her boyfriend is a teacher.",
+   "lv": "A1",
+   "topic": "relationships"
+  },
+  {
+   "w": "date",
+   "pos": "noun",
+   "d": "a romantic meeting",
+   "ex": "They went on a date last night.",
+   "lv": "A2",
+   "topic": "relationships"
+  },
+  {
+   "w": "argue",
+   "pos": "verb",
+   "d": "to disagree with angry words",
+   "ex": "My parents rarely argue.",
+   "lv": "A2",
+   "topic": "relationships",
+   "syn": [
+    "quarrel"
+   ]
+  },
+  {
+   "w": "wedding",
+   "pos": "noun",
+   "d": "a ceremony where two people get married",
+   "ex": "Their wedding was beautiful.",
+   "lv": "A2",
+   "topic": "relationships"
+  },
+  {
+   "w": "honest",
+   "pos": "adjective",
+   "d": "always telling the truth",
+   "ex": "An honest partner is important.",
+   "lv": "A2",
+   "topic": "relationships",
+   "syn": [
+    "truthful"
+   ]
+  },
+  {
+   "w": "relationship",
+   "pos": "noun",
+   "d": "the way two people feel and behave toward each other",
+   "ex": "They have a good relationship.",
+   "lv": "B1",
+   "topic": "relationships"
+  },
+  {
+   "w": "break up",
+   "pos": "phrasal verb",
+   "d": "to end a romantic relationship",
+   "ex": "They broke up last year.",
+   "lv": "B1",
+   "topic": "relationships",
+   "syn": [
+    "split up"
+   ]
+  },
+  {
+   "w": "apologize",
+   "pos": "verb",
+   "d": "to say you are sorry",
+   "ex": "You should apologize to her.",
+   "lv": "B1",
+   "topic": "relationships"
+  },
+  {
+   "w": "support",
+   "pos": "verb",
+   "d": "to help and encourage someone",
+   "ex": "My partner always supports me.",
+   "lv": "B1",
+   "topic": "relationships"
+  },
+  {
+   "w": "compromise",
+   "pos": "noun",
+   "d": "an agreement where both people accept less than they wanted",
+   "ex": "A good relationship needs compromise.",
+   "lv": "B2",
+   "topic": "relationships"
+  },
+  {
+   "w": "fall in love",
+   "pos": "phrase",
+   "d": "to begin to love someone",
+   "ex": "They fell in love in Paris.",
+   "lv": "B2",
+   "topic": "relationships"
+  },
+  {
+   "w": "commitment",
+   "pos": "noun",
+   "d": "a promise to stay loyal",
+   "ex": "Marriage is a big commitment.",
+   "lv": "B2",
+   "topic": "relationships"
+  },
+  {
+   "w": "get on someone's nerves",
+   "pos": "idiom",
+   "d": "to annoy someone",
+   "ex": "His jokes get on my nerves.",
+   "lv": "B2",
+   "topic": "relationships"
+  },
+  {
+   "w": "compatible",
+   "pos": "adjective",
+   "d": "able to have a good relationship because you are similar",
+   "ex": "We're very compatible.",
+   "lv": "C1",
+   "topic": "relationships"
+  },
+  {
+   "w": "empathy",
+   "pos": "noun",
+   "d": "the ability to understand other people's feelings",
+   "ex": "Empathy is key in any relationship.",
+   "lv": "C1",
+   "topic": "relationships"
+  },
+  {
+   "w": "on the same page",
+   "pos": "idiom",
+   "d": "agreeing about something",
+   "ex": "We need to be on the same page about money.",
+   "lv": "C1",
+   "topic": "relationships"
+  },
+  {
+   "w": "resentment",
+   "pos": "noun",
+   "d": "a feeling of anger about something unfair",
+   "ex": "Small problems can cause resentment.",
+   "lv": "C1",
+   "topic": "relationships"
+  },
+  {
+   "w": "reciprocity",
+   "pos": "noun",
+   "d": "giving and taking equally in a relationship",
+   "ex": "Friendship depends on reciprocity.",
+   "lv": "C2",
+   "topic": "relationships"
+  },
+  {
+   "w": "estranged",
+   "pos": "adjective",
+   "d": "no longer in contact with a family member or partner",
+   "ex": "He is estranged from his father.",
+   "lv": "C2",
+   "topic": "relationships"
+  },
+  {
+   "w": "amicable",
+   "pos": "adjective",
+   "d": "friendly and without arguments",
+   "ex": "They had an amicable divorce.",
+   "lv": "C2",
+   "topic": "relationships",
+   "syn": [
+    "cordial"
+   ]
+  },
+  {
+   "w": "codependent",
+   "pos": "adjective",
+   "d": "relying too much on another person emotionally",
+   "ex": "They have a codependent relationship.",
+   "lv": "C2",
+   "topic": "relationships"
+  },
+  {
+   "w": "goal",
+   "pos": "noun",
+   "d": "something you want to do in the future",
+   "ex": "My goal is to speak English well.",
+   "lv": "A1",
+   "topic": "personal_development",
+   "syn": [
+    "aim"
+   ]
+  },
+  {
+   "w": "learn",
+   "pos": "verb",
+   "d": "to get knowledge or a new skill",
+   "ex": "I want to learn to swim.",
+   "lv": "A1",
+   "topic": "personal_development"
+  },
+  {
+   "w": "practice",
+   "pos": "verb",
+   "d": "to do something many times to get better",
+   "ex": "I practice English every day.",
+   "lv": "A1",
+   "topic": "personal_development"
+  },
+  {
+   "w": "try",
+   "pos": "verb",
+   "d": "to make an effort to do something",
+   "ex": "Try again!",
+   "lv": "A1",
+   "topic": "personal_development"
+  },
+  {
+   "w": "improve",
+   "pos": "verb",
+   "d": "to make something better",
+   "ex": "I want to improve my English.",
+   "lv": "A2",
+   "topic": "personal_development"
+  },
+  {
+   "w": "habit",
+   "pos": "noun",
+   "d": "something you do regularly",
+   "ex": "Reading is a good habit.",
+   "lv": "A2",
+   "topic": "personal_development"
+  },
+  {
+   "w": "confident",
+   "pos": "adjective",
+   "d": "sure about your own abilities",
+   "ex": "I feel more confident now.",
+   "lv": "A2",
+   "topic": "personal_development"
+  },
+  {
+   "w": "skill",
+   "pos": "noun",
+   "d": "the ability to do something well",
+   "ex": "Communication is an important skill.",
+   "lv": "A2",
+   "topic": "personal_development"
+  },
+  {
+   "w": "motivation",
+   "pos": "noun",
+   "d": "the desire to do something",
+   "ex": "I need some motivation to study.",
+   "lv": "B1",
+   "topic": "personal_development"
+  },
+  {
+   "w": "challenge",
+   "pos": "noun",
+   "d": "something difficult that tests your ability",
+   "ex": "Learning a language is a challenge.",
+   "lv": "B1",
+   "topic": "personal_development"
+  },
+  {
+   "w": "achieve",
+   "pos": "verb",
+   "d": "to succeed in doing something",
+   "ex": "She achieved her goal.",
+   "lv": "B1",
+   "topic": "personal_development",
+   "syn": [
+    "accomplish"
+   ]
+  },
+  {
+   "w": "give up",
+   "pos": "phrasal verb",
+   "d": "to stop trying",
+   "ex": "Don't give up!",
+   "lv": "B1",
+   "topic": "personal_development",
+   "syn": [
+    "quit"
+   ]
+  },
+  {
+   "w": "self-discipline",
+   "pos": "noun",
+   "d": "the ability to make yourself do things",
+   "ex": "Running every day takes self-discipline.",
+   "lv": "B2",
+   "topic": "personal_development"
+  },
+  {
+   "w": "comfort zone",
+   "pos": "noun",
+   "d": "a situation where you feel safe and relaxed",
+   "ex": "Try to step out of your comfort zone.",
+   "lv": "B2",
+   "topic": "personal_development"
+  },
+  {
+   "w": "procrastinate",
+   "pos": "verb",
+   "d": "to delay doing something you should do",
+   "ex": "I always procrastinate before exams.",
+   "lv": "B2",
+   "topic": "personal_development",
+   "syn": [
+    "put off"
+   ]
+  },
+  {
+   "w": "setback",
+   "pos": "noun",
+   "d": "a problem that stops your progress",
+   "ex": "Don't let one setback stop you.",
+   "lv": "B2",
+   "topic": "personal_development"
+  },
+  {
+   "w": "resilience",
+   "pos": "noun",
+   "d": "the ability to recover quickly from difficulties",
+   "ex": "Resilience helps you deal with stress.",
+   "lv": "C1",
+   "topic": "personal_development"
+  },
+  {
+   "w": "growth mindset",
+   "pos": "noun",
+   "d": "the belief that you can develop your abilities",
+   "ex": "A growth mindset helps you learn.",
+   "lv": "C1",
+   "topic": "personal_development"
+  },
+  {
+   "w": "self-aware",
+   "pos": "adjective",
+   "d": "knowing your own feelings and character",
+   "ex": "She is very self-aware.",
+   "lv": "C1",
+   "topic": "personal_development"
+  },
+  {
+   "w": "hit the ground running",
+   "pos": "idiom",
+   "d": "to start something quickly and successfully",
+   "ex": "He hit the ground running in his new job.",
+   "lv": "C1",
+   "topic": "personal_development"
+  },
+  {
+   "w": "introspection",
+   "pos": "noun",
+   "d": "examining your own thoughts and feelings",
+   "ex": "Journaling encourages introspection.",
+   "lv": "C2",
+   "topic": "personal_development",
+   "syn": [
+    "self-reflection"
+   ]
+  },
+  {
+   "w": "tenacity",
+   "pos": "noun",
+   "d": "the quality of not giving up",
+   "ex": "Her tenacity helped her succeed.",
+   "lv": "C2",
+   "topic": "personal_development",
+   "syn": [
+    "perseverance"
+   ]
+  },
+  {
+   "w": "self-actualization",
+   "pos": "noun",
+   "d": "reaching your full potential",
+   "ex": "Self-actualization is the top of Maslow's pyramid.",
+   "lv": "C2",
+   "topic": "personal_development"
+  },
+  {
+   "w": "equanimity",
+   "pos": "noun",
+   "d": "staying calm in difficult situations",
+   "ex": "She accepted the news with equanimity.",
+   "lv": "C2",
+   "topic": "personal_development",
+   "syn": [
+    "composure"
+   ]
+  },
+  {
+   "w": "interview",
+   "pos": "noun",
+   "d": "a meeting where someone asks you questions for a job",
+   "ex": "I have a job interview tomorrow.",
+   "lv": "A1",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "nervous",
+   "pos": "adjective",
+   "d": "worried and a little afraid",
+   "ex": "I'm nervous about the interview.",
+   "lv": "A1",
+   "topic": "job_interviews",
+   "syn": [
+    "anxious"
+   ]
+  },
+  {
+   "w": "question",
+   "pos": "noun",
+   "d": "something you ask to get information",
+   "ex": "They asked me many questions.",
+   "lv": "A1",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "answer",
+   "pos": "verb",
+   "d": "to say something when someone asks a question",
+   "ex": "Answer the question clearly.",
+   "lv": "A1",
+   "topic": "job_interviews",
+   "syn": [
+    "reply"
+   ]
+  },
+  {
+   "w": "apply",
+   "pos": "verb",
+   "d": "to ask formally for a job",
+   "ex": "I applied for a job at a bank.",
+   "lv": "A2",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "work experience",
+   "pos": "noun",
+   "d": "knowledge you get from doing a job",
+   "ex": "Do you have any work experience in sales?",
+   "lv": "A2",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "strength",
+   "pos": "noun",
+   "d": "a good quality or ability",
+   "ex": "My biggest strength is teamwork.",
+   "lv": "A2",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "weakness",
+   "pos": "noun",
+   "d": "something you are not good at",
+   "ex": "What is your biggest weakness?",
+   "lv": "A2",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "CV",
+   "pos": "noun",
+   "d": "a document that lists your education and work experience",
+   "ex": "Send your CV by email.",
+   "lv": "B1",
+   "topic": "job_interviews",
+   "syn": [
+    "resume"
+   ]
+  },
+  {
+   "w": "candidate",
+   "pos": "noun",
+   "d": "a person who applies for a job",
+   "ex": "There were ten candidates for the job.",
+   "lv": "B1",
+   "topic": "job_interviews",
+   "syn": [
+    "applicant"
+   ]
+  },
+  {
+   "w": "qualification",
+   "pos": "noun",
+   "d": "an exam or course you have passed",
+   "ex": "What qualifications do you have?",
+   "lv": "B1",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "hire",
+   "pos": "verb",
+   "d": "to give someone a job",
+   "ex": "They hired me last week.",
+   "lv": "B1",
+   "topic": "job_interviews",
+   "syn": [
+    "employ"
+   ]
+  },
+  {
+   "w": "cover letter",
+   "pos": "noun",
+   "d": "a letter you send with your CV",
+   "ex": "Write a short cover letter.",
+   "lv": "B2",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "reference",
+   "pos": "noun",
+   "d": "a statement about your abilities from a former employer",
+   "ex": "My old boss gave me a reference.",
+   "lv": "B2",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "shortlist",
+   "pos": "verb",
+   "d": "to choose a small number of candidates from a larger group",
+   "ex": "I was shortlisted for the position.",
+   "lv": "B2",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "follow up",
+   "pos": "phrasal verb",
+   "d": "to contact someone again after a meeting",
+   "ex": "Follow up with an email after the interview.",
+   "lv": "B2",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "transferable skills",
+   "pos": "noun",
+   "d": "skills you can use in many different jobs",
+   "ex": "Communication is a transferable skill.",
+   "lv": "C1",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "track record",
+   "pos": "noun",
+   "d": "your past achievements",
+   "ex": "She has a strong track record in marketing.",
+   "lv": "C1",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "proactive",
+   "pos": "adjective",
+   "d": "acting before problems happen",
+   "ex": "Employers want proactive people.",
+   "lv": "C1",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "sell yourself",
+   "pos": "phrase",
+   "d": "to show people your best qualities",
+   "ex": "You need to sell yourself in an interview.",
+   "lv": "C1",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "articulate",
+   "pos": "adjective",
+   "d": "able to express ideas clearly",
+   "ex": "He was very articulate in the interview.",
+   "lv": "C2",
+   "topic": "job_interviews",
+   "syn": [
+    "eloquent"
+   ]
+  },
+  {
+   "w": "caliber",
+   "pos": "noun",
+   "d": "the quality or level of ability",
+   "ex": "We need candidates of the highest caliber.",
+   "lv": "C2",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "poise",
+   "pos": "noun",
+   "d": "calm and confident behavior",
+   "ex": "She answered the questions with poise.",
+   "lv": "C2",
+   "topic": "job_interviews",
+   "syn": [
+    "composure"
+   ]
+  },
+  {
+   "w": "remuneration",
+   "pos": "noun",
+   "d": "payment for work",
+   "ex": "The remuneration package includes a bonus.",
+   "lv": "C2",
+   "topic": "job_interviews"
+  },
+  {
+   "w": "money",
+   "pos": "noun",
+   "d": "what you use to buy things",
+   "ex": "I don't have much money.",
+   "lv": "A1",
+   "topic": "money"
+  },
+  {
+   "w": "pay",
+   "pos": "verb",
+   "d": "to give money for something",
+   "ex": "I pay for lunch every day.",
+   "lv": "A1",
+   "topic": "money"
+  },
+  {
+   "w": "cost",
+   "pos": "verb",
+   "d": "to have a price",
+   "ex": "How much does it cost?",
+   "lv": "A1",
+   "topic": "money"
+  },
+  {
+   "w": "cash",
+   "pos": "noun",
+   "d": "money in coins and notes",
+   "ex": "Do you pay in cash or by card?",
+   "lv": "A1",
+   "topic": "money"
+  },
+  {
+   "w": "save",
+   "pos": "verb",
+   "d": "to keep money to use later",
+   "ex": "I save money every month.",
+   "lv": "A2",
+   "topic": "money"
+  },
+  {
+   "w": "spend",
+   "pos": "verb",
+   "d": "to use money to buy things",
+   "ex": "I spend too much on clothes.",
+   "lv": "A2",
+   "topic": "money"
+  },
+  {
+   "w": "bank",
+   "pos": "noun",
+   "d": "a place that keeps money safe for people",
+   "ex": "I went to the bank yesterday.",
+   "lv": "A2",
+   "topic": "money"
+  },
+  {
+   "w": "borrow",
+   "pos": "verb",
+   "d": "to take something and give it back later",
+   "ex": "Can I borrow some money?",
+   "lv": "A2",
+   "topic": "money"
+  },
+  {
+   "w": "budget",
+   "pos": "noun",
+   "d": "a plan for how to spend your money",
+   "ex": "I'm on a tight budget this month.",
+   "lv": "B1",
+   "topic": "money"
+  },
+  {
+   "w": "debt",
+   "pos": "noun",
+   "d": "money that you owe",
+   "ex": "He paid off all his debts.",
+   "lv": "B1",
+   "topic": "money"
+  },
+  {
+   "w": "lend",
+   "pos": "verb",
+   "d": "to give money that will be paid back",
+   "ex": "Could you lend me 100,000 dong?",
+   "lv": "B1",
+   "topic": "money"
+  },
+  {
+   "w": "savings",
+   "pos": "noun",
+   "d": "money you have saved",
+   "ex": "I used my savings to buy a laptop.",
+   "lv": "B1",
+   "topic": "money"
+  },
+  {
+   "w": "invest",
+   "pos": "verb",
+   "d": "to put money into something to make a profit",
+   "ex": "She invests in property.",
+   "lv": "B2",
+   "topic": "money"
+  },
+  {
+   "w": "interest rate",
+   "pos": "noun",
+   "d": "the percentage a bank charges or pays",
+   "ex": "Interest rates are high now.",
+   "lv": "B2",
+   "topic": "money"
+  },
+  {
+   "w": "make ends meet",
+   "pos": "idiom",
+   "d": "to have just enough money to live",
+   "ex": "It's hard to make ends meet in a big city.",
+   "lv": "B2",
+   "topic": "money"
+  },
+  {
+   "w": "financial",
+   "pos": "adjective",
+   "d": "relating to money",
+   "ex": "She gave me some financial advice.",
+   "lv": "B2",
+   "topic": "money"
+  },
+  {
+   "w": "cost of living",
+   "pos": "noun",
+   "d": "how much money you need for basic things",
+   "ex": "The cost of living is rising.",
+   "lv": "C1",
+   "topic": "money"
+  },
+  {
+   "w": "inflation",
+   "pos": "noun",
+   "d": "the rate at which prices increase",
+   "ex": "Inflation was over five percent last year.",
+   "lv": "C1",
+   "topic": "money"
+  },
+  {
+   "w": "nest egg",
+   "pos": "idiom",
+   "d": "money saved for the future",
+   "ex": "They have a small nest egg for retirement.",
+   "lv": "C1",
+   "topic": "money"
+  },
+  {
+   "w": "tighten your belt",
+   "pos": "idiom",
+   "d": "to spend less money",
+   "ex": "We need to tighten our belts this year.",
+   "lv": "C1",
+   "topic": "money"
+  },
+  {
+   "w": "frugality",
+   "pos": "noun",
+   "d": "being careful with money",
+   "ex": "Frugality helped them buy a house.",
+   "lv": "C2",
+   "topic": "money",
+   "syn": [
+    "thrift"
+   ]
+  },
+  {
+   "w": "insolvent",
+   "pos": "adjective",
+   "d": "unable to pay debts",
+   "ex": "The company became insolvent.",
+   "lv": "C2",
+   "topic": "money",
+   "syn": [
+    "bankrupt"
+   ]
+  },
+  {
+   "w": "windfall",
+   "pos": "noun",
+   "d": "money you get unexpectedly",
+   "ex": "They received a windfall from a relative.",
+   "lv": "C2",
+   "topic": "money"
+  },
+  {
+   "w": "affluent",
+   "pos": "adjective",
+   "d": "having a lot of money",
+   "ex": "They live in an affluent area.",
+   "lv": "C2",
+   "topic": "money",
+   "syn": [
+    "wealthy"
+   ]
+  }
+ ]
+}
