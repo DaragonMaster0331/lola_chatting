@@ -23,7 +23,7 @@ android {
         versionName = "1.0.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk {
-            // ONNX Runtime ships native libraries; keep phones + emulator ABIs only.
+            // libengine.so + libonnxruntime.so are built for phones + emulator ABIs only.
             abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64")
         }
     }
@@ -68,6 +68,9 @@ android {
         viewBinding = true
         buildConfig = true
     }
+
+    // libengine.so (Kotlin/Native engine) + libonnxruntime.so, per ABI, built by :engine:assembleNativeLibs.
+    sourceSets.getByName("main").jniLibs.directories.add(project(":engine").layout.buildDirectory.dir("jniLibs").get().asFile.path)
 
     androidResources {
         // Memory-map friendly: keep the model uncompressed inside the APK.
@@ -126,4 +129,9 @@ dependencies {
     kspTest(libs.hilt.compiler)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
+}
+
+// Build the native engine before packaging native libraries.
+tasks.matching { it.name.startsWith("merge") && it.name.endsWith("JniLibFolders") }.configureEach {
+    dependsOn(":engine:assembleNativeLibs")
 }

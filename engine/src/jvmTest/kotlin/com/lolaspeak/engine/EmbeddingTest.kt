@@ -1,0 +1,103 @@
+package com.lolaspeak.engine
+
+import com.lolaspeak.engine.TestSupport.content
+import com.lolaspeak.engine.TestSupport.onnx
+import com.lolaspeak.engine.TestSupport.onnxEngine
+import com.lolaspeak.engine.embeddings.EmbeddingStore
+import com.lolaspeak.engine.embeddings.OnnxSentenceEncoder
+import com.lolaspeak.engine.embeddings.StaticEmbeddingFile
+import com.lolaspeak.engine.embeddings.read
+import com.lolaspeak.engine.embeddings.write
+import com.lolaspeak.engine.embeddings.VectorMath
+import com.lolaspeak.engine.embeddings.WordPieceTokenizer
+import com.lolaspeak.engine.intent.DialogAct
+import com.lolaspeak.engine.intent.NluContext
+import org.junit.Assert.assertArrayEquals
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Assume.assumeTrue
+import org.junit.Test
+import java.io.ByteArrayInputStream
+import java.io.ByteArrayOutputStream
+import kotlin.math.abs
+
+/** Area 12: on-device embeddings (tokenizer parity, ONNX model, semantic NLU, static vector file). */
+class EmbeddingTest {
+
+    @Test fun wordPieceMatchesBertUncased() {
+        val tok = WordPieceTokenizer(TestSupport.vocabFile.readLines())
+        // Reference ids from the HuggingFace tokenizer of all-MiniLM-L6-v2.
+        assertArrayEquals(longArrayOf(101, 7592, 2088, 999, 102), tok.encode("Hello world!").inputIds)
+        assertEquals(listOf("token", "##ization"), tok.tokenize("tokenization"))
+        assertEquals(listOf("cafe"), tok.tokenize("Café"))
+    }
+
+    @Test fun encoderProducesNormalizedVectors() {
+        assumeTrue("ONNX Runtime native library not available", TestSupport.onnxAvailable)
+        val v = onnx.encode("I like playing football with my friends.")
+        assertEquals(384, v.size)
+        assertTrue(abs(VectorMath.dot(v, v) - 1.0) < 1e-3)
+    }
+
+    @Test fun paraphrasesAreCloserThanUnrelatedSentences() {
+        assumeTrue("ONNX Runtime native library not available", TestSupport.onnxAvailable)
+        val a = onnx.encode("I'm really tired today.")
+        val b = onnx.encode("I feel exhausted.")
+        val c = onnx.encode("My favorite food is pizza.")
+        assertTrue(VectorMath.dot(a, b) > VectorMath.dot(a, c) + 0.15)
+    }
+
+    @Test fun semanticFallbackCatchesParaphrasedActs() {
+        assumeTrue("ONNX Runtime native library not available", TestSupport.onnxAvailable)
+        val nlu = onnxEngine.nlu
+        val cases = mapOf(
+            "I'm lost" to DialogAct.CLARIFY,
+            "This topic is a bit boring" to DialogAct.CHANGE_TOPIC,
+            "Can you say it in an easier way" to DialogAct.CLARIFY,
+            "I have no clue" to DialogAct.DONT_KNOW,
+            "Your turn" to DialogAct.ASK_BACK,
+            "Catch you later" to DialogAct.FAREWELL,
+        )
+        val wrong = cases.mapNotNull { (t, want) -> nlu.analyze(t).act.takeIf { it != want }?.let { "$t -> $it (want $want)" } }
+        assertTrue(wrong.joinToString("\n"), wrong.size <= 1)
+        // Ordinary answers must stay statements.
+        for (s in listOf("I usually take the bus to work", "My sister lives in Seoul", "I watched a movie with my family"))
+            assertEquals(s, DialogAct.STATEMENT, nlu.analyze(s).act)
+    }
+
+    @Test fun answerIntentsMapParaphrasesToEntities() {
+        assumeTrue("ONNX Runtime native library not available", TestSupport.onnxAvailable)
+        val nlu = onnxEngine.nlu
+        val bus = nlu.analyze("Usually I catch a bus in the morning", NluContext(currentTopic = "daily_life"))
+        assertEquals("ans.commute_bus", bus.answerIntent)
+        assertTrue(bus.entities.any { it.id == "bus" })
+        val only = nlu.analyze("I don't have any brothers or sisters", NluContext(currentTopic = "family"))
+        assertEquals("ans.only_child", only.answerIntent)
+    }
+
+    @Test fun staticEmbeddingFileRoundTrip() {
+        assumeTrue("ONNX Runtime native library not available", TestSupport.onnxAvailable)
+        val texts = listOf("Hello there", "Nice to meet you", "I like tea")
+        val vectors = texts.associate { EmbeddingStore.key(OnnxSentenceEncoder.MODEL_ID, it) to onnx.encode(it) }
+        val bytes = ByteArrayOutputStream().also { StaticEmbeddingFile.write(it, OnnxSentenceEncoder.MODEL_ID, vectors) }.toByteArray()
+        val store = StaticEmbeddingFile.read(ByteArrayInputStream(bytes), OnnxSentenceEncoder.MODEL_ID)
+        assertNotNull(store)
+        for ((k, v) in vectors) {
+            val back = store!!.get(k)!!
+            assertTrue(VectorMath.dot(v, back) > 0.995) // int8 quantization keeps vectors almost identical
+        }
+        assertNull(StaticEmbeddingFile.read(ByteArrayInputStream(bytes), "another-model"))
+    }
+
+    @Test fun shippedStaticEmbeddingsCoverAllStaticTexts() {
+        val file = java.io.File(TestSupport.assetsDir, "models/static_embeddings.lse")
+        if (!file.exists()) return // generated by `gradlew :engine:precomputeEmbeddings`
+        val store = file.inputStream().use { StaticEmbeddingFile.read(it, OnnxSentenceEncoder.MODEL_ID) }
+        assertNotNull("static embeddings are for a different model", store)
+        val missing = com.lolaspeak.engine.semantic.SemanticMatcher.staticTexts(content)
+            .filter { store!!.get(EmbeddingStore.key(OnnxSentenceEncoder.MODEL_ID, it)) == null }
+        assertTrue("${missing.size} static texts are missing; rerun precomputeEmbeddings: ${missing.take(5)}", missing.isEmpty())
+    }
+}
