@@ -128,9 +128,29 @@ def cpp():
     for d, c in comp:
         print(f'  {{0x{ord(d[0]):04X}, 0x{ord(d[1]):04X}, 0x{c:04X}}},')
     print('};')
-    for name, rs in (('kNonspacingMarks', mn), ('kPunctuation', punct)):
+    # Character classes and case mappings with the semantics of Kotlin's Char functions on the JVM.
+    letters = ranges(lambda ch: u.category(ch).startswith('L'))
+    digits = ranges(lambda ch: u.category(ch) == 'Nd')
+    upper = ranges(lambda ch: u.category(ch) == 'Lu' or (ch.isupper() and u.category(ch) != 'Lt'))
+    lower = ranges(lambda ch: u.category(ch) == 'Ll' or (ch.islower() and u.category(ch) != 'Lt'))
+    space = ranges(lambda ch: ord(ch) in (0x09, 0x0A, 0x0B, 0x0C, 0x0D, 0x1C, 0x1D, 0x1E, 0x1F) or u.category(ch) in ('Zs', 'Zl', 'Zp'))
+    for name, rs in (('kNonspacingMarks', mn), ('kPunctuation', punct), ('kLetters', letters), ('kDigits', digits),
+                     ('kUpper', upper), ('kLower', lower), ('kWhitespace', space)):
         print(f'static const char16_t {name}[][2] = {{')
         for a, b in rs:
+            print(f'  {{0x{a:04X}, 0x{b:04X}}},')
+        print('};')
+    # Simple (1:1) case mappings, as Char.lowercaseChar() / uppercaseChar().
+    for name, fn in (('kToLower', str.lower), ('kToUpper', str.upper)):
+        pairs = []
+        for c in range(0x10000):
+            if 0xD800 <= c <= 0xDFFF:
+                continue
+            m = fn(chr(c))
+            if len(m) == 1 and m != chr(c) and ord(m) < 0x10000:
+                pairs.append((c, ord(m)))
+        print(f'static const char16_t {name}[][2] = {{')
+        for a, b in pairs:
             print(f'  {{0x{a:04X}, 0x{b:04X}}},')
         print('};')
 

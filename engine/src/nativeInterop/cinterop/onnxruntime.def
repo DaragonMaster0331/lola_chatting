@@ -1,5 +1,0 @@
-# ONNX Runtime C API (libonnxruntime.so from the official Android release, used directly).
-# The include dir and the per-ABI library dir are passed from engine/build.gradle.kts.
-headers = onnxruntime_c_api.h
-headerFilter = onnxruntime_c_api.h
-package = onnxruntime

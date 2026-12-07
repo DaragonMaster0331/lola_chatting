@@ -14,6 +14,7 @@ val keystore = Properties().apply { if (keystoreFile.exists()) keystoreFile.inpu
 android {
     namespace = "com.lolaspeak.tutor"
     compileSdk = 37
+    ndkVersion = "30.0.16248370"
 
     defaultConfig {
         applicationId = "com.lolaspeak.tutor"
@@ -25,6 +26,12 @@ android {
         ndk {
             // libengine.so + libonnxruntime.so are built for phones + emulator ABIs only.
             abiFilters += listOf("arm64-v8a", "armeabi-v7a", "x86_64")
+        }
+        externalNativeBuild {
+            cmake {
+                arguments += listOf("-DANDROID_STL=c++_static")
+                cppFlags += listOf("-O2")
+            }
         }
     }
 
@@ -69,8 +76,15 @@ android {
         buildConfig = true
     }
 
-    // libengine.so (Kotlin/Native engine) + libonnxruntime.so, per ABI, built by :engine:assembleNativeLibs.
-    sourceSets.getByName("main").jniLibs.directories.add(project(":engine").layout.buildDirectory.dir("jniLibs").get().asFile.path)
+    // libengine.so: the conversation engine in C++ (engine-native/), built with the NDK.
+    externalNativeBuild {
+        cmake {
+            path = rootProject.file("engine-native/CMakeLists.txt")
+            version = "4.1.2"
+        }
+    }
+    // libonnxruntime.so per ABI, fetched by :fetchOnnxRuntime (used through its C API, no AAR).
+    sourceSets.getByName("main").jniLibs.directories.add(rootProject.file("third_party/onnxruntime/lib").path)
 
     androidResources {
         // Memory-map friendly: keep the model uncompressed inside the APK.
@@ -131,7 +145,9 @@ dependencies {
     androidTestImplementation(libs.androidx.espresso.core)
 }
 
-// Build the native engine before packaging native libraries.
-tasks.matching { it.name.startsWith("merge") && it.name.endsWith("JniLibFolders") }.configureEach {
-    dependsOn(":engine:assembleNativeLibs")
+// ONNX Runtime's headers and libraries must be present before CMake runs and before packaging.
+tasks.matching {
+    (it.name.startsWith("merge") && it.name.endsWith("JniLibFolders")) || it.name.startsWith("configureCMake") || it.name.startsWith("buildCMake")
+}.configureEach {
+    dependsOn(":fetchOnnxRuntime")
 }
