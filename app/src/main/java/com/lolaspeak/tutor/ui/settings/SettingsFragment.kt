@@ -48,7 +48,7 @@ class SettingsViewModel @Inject constructor(
         val rt = engines.get()
         val mode = if (rt.mode == UnderstandingMode.SEMANTIC_MODEL) "semantic model" else "lexical fallback"
         val grammar = rt.grammarModel?.let { "grammar model $it" } ?: "grammar rules only"
-        return "Understanding: $mode · $grammar · loaded in ${rt.loadMillis} ms · ${rt.precomputedVectors + rt.computedVectors} cached vectors"
+        return "Engine: ${rt.implementation} (libengine.so) · understanding: $mode · $grammar · loaded in ${rt.loadMillis} ms · ${rt.precomputedVectors + rt.computedVectors} cached vectors"
     }
 }
 

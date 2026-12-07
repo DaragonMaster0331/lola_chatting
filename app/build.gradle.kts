@@ -89,7 +89,8 @@ ksp {
 }
 
 dependencies {
-    implementation(project(":engine"))
+    // Data models + JSON protocol only; the engine itself is the native library libengine.so.
+    implementation(project(":engine-api"))
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
@@ -114,8 +115,8 @@ dependencies {
 
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.kotlinx.serialization.json)
-    implementation(libs.onnxruntime.android)
 
+    testImplementation(project(":engine"))
     testImplementation(libs.junit)
     testImplementation(libs.kotlinx.coroutines.test)
     testImplementation(libs.robolectric)

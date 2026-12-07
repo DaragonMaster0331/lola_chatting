@@ -6,26 +6,7 @@ import com.lolaspeak.engine.dialogue.SessionState
 import com.lolaspeak.engine.intent.DialogAct
 import com.lolaspeak.engine.intent.UserAnalysis
 import com.lolaspeak.engine.content.Tense
-import kotlinx.serialization.Serializable
 import kotlin.random.Random
-
-@Serializable
-enum class MemoryType { NAME, INTEREST, DISLIKE, FACT, EXPERIENCE, PLAN }
-
-@Serializable
-data class MemoryItem(
-    val key: String,
-    val type: MemoryType,
-    val value: String,
-    val entityId: String? = null,
-    val category: String? = null,
-    val topic: String? = null,
-    val sessionId: String = "",
-    val createdDay: Long = 0,
-    val lastUsedDay: Long = -1,
-    val mentions: Int = 1,
-    val confidence: Double = 0.7,
-)
 
 /**
  * Extracts long-term facts about the learner from their answers and selects relevant

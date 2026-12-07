@@ -2,15 +2,10 @@ package com.lolaspeak.engine.content
 
 import com.lolaspeak.engine.model.CefrLevel
 import kotlinx.serialization.json.Json
-import java.io.File
 
 /** Abstraction over where content files come from (Android assets, a folder, a database). */
 fun interface ContentSource {
     fun read(path: String): String
-}
-
-class FileContentSource(private val root: File) : ContentSource {
-    override fun read(path: String): String = File(root, path).readText(Charsets.UTF_8)
 }
 
 /**

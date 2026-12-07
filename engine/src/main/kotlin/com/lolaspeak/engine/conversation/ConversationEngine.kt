@@ -58,7 +58,7 @@ import kotlin.random.Random
  */
 class ConversationEngine(
     val content: ContentBundle,
-    encoder: SentenceEncoder? = null,
+    val encoder: SentenceEncoder? = null,
     /** Optional neural grammar corrector for learner messages (rules are always used). */
     val grammarModel: GrammarModel? = null,
 ) {
@@ -96,8 +96,9 @@ class ConversationEngine(
             params.hourOfDay in 12..17 -> "time:afternoon"
             else -> "time:evening"
         }
-        val greet = if (ctx.userName != null && ctx.conversationCount > 0)
-            turn.pick(TemplateCategory.GREETING_RETURN, mapOf("name" to ctx.userName), tags = setOf(timeTag))
+        val userName = ctx.userName
+        val greet = if (userName != null && ctx.conversationCount > 0)
+            turn.pick(TemplateCategory.GREETING_RETURN, mapOf("name" to userName), tags = setOf(timeTag))
         else turn.pick(TemplateCategory.GREETING, ctx.userName?.let { mapOf("name" to it) } ?: emptyMap(), tags = setOf(timeTag))
         turn.say(greet ?: Rendered(null, "Hi!"))
         if (ctx.userName == null) {
@@ -109,17 +110,22 @@ class ConversationEngine(
         } else {
             askSmalltalk(turn)
         }
-        return turn.finish(null, null, emptyList())
+        return turn.finish(null, emptyList())
     }
 
-    fun respond(previous: SessionState, text: String, ctx: LearnerContext): TurnResult {
+    fun respond(previous: SessionState, text: String, ctx: LearnerContext): TurnResult = respondDetailed(previous, text, ctx).result
+
+    /** A turn plus the NLU analysis of the learner message (for diagnostics and tests). */
+    class DetailedTurn(val result: TurnResult, val analysis: UserAnalysis?)
+
+    fun respondDetailed(previous: SessionState, text: String, ctx: LearnerContext): DetailedTurn {
         val state = previous.deepCopy()
         state.turn++
         val turn = Turn(state, ctx)
         if (state.ended) {
             turn.say(Rendered(null, "This conversation has ended. Start a new one whenever you're ready!"))
             turn.ended = true
-            return turn.finish(null, null, emptyList())
+            return DetailedTurn(turn.finish(null, emptyList()), null)
         }
         val q = state.question
         val bankQ = q?.id?.let { content.questionById[it] }
@@ -161,7 +167,7 @@ class ConversationEngine(
             }
             else -> handleAnswer(turn, analysis)
         }
-        return turn.finish(correction, analysis, memories)
+        return DetailedTurn(turn.finish(correction, memories), analysis)
     }
 
     // ================================================================ handlers
@@ -753,8 +759,9 @@ class ConversationEngine(
                 askBank(turn, easier.first)
                 return
             }
-            if (bankQ.easy != null && q != null && q.text != bankQ.easy) {
-                turn.reAsk(q.copy(text = bankQ.easy))
+            val easy = bankQ.easy
+            if (easy != null && q != null && q.text != easy) {
+                turn.reAsk(q.copy(text = easy))
                 return
             }
         }
@@ -916,7 +923,7 @@ class ConversationEngine(
             stage(DialogueStage.WAIT_FOR_ANSWER)
         }
 
-        fun finish(correction: GrammarCorrection?, analysis: UserAnalysis?, memories: List<MemoryItem>): TurnResult {
+        fun finish(correction: GrammarCorrection?, memories: List<MemoryItem>): TurnResult {
             val all = parts.toMutableList()
             asked?.let { all += it.text }
             val text = all.joinToString(" ").replace(Regex("\\s+"), " ").trim()
@@ -930,7 +937,6 @@ class ConversationEngine(
                 state = state,
                 message = BotMessage(text, highlights),
                 correction = correction,
-                analysis = analysis,
                 newMemories = memories,
                 usedMemoryKeys = usedMemories,
                 askedQuestionId = askedQuestionId,

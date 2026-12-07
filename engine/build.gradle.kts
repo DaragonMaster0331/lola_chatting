@@ -15,6 +15,7 @@ kotlin {
 }
 
 dependencies {
+    api(project(":engine-api"))
     implementation(libs.kotlinx.serialization.json)
     // The engine only codes against the ONNX Runtime Java API. On Android the
     // app module supplies `onnxruntime-android`; on the JVM (tests) the desktop

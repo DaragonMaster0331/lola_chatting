@@ -33,7 +33,8 @@ import org.robolectric.annotation.Config
 /**
  * End-to-end test of the app's data layer on the JVM (Robolectric): real assets, real engine,
  * Room (in memory), DataStore, seeding, persistence of every turn, SRS review and reset.
- * On the JVM, ONNX Runtime Android cannot load, so EngineProvider's lexical fallback is used.
+ * The Android libengine.so cannot load on the JVM, so the engine runs through [HostEngineBackend]
+ * (same JSON protocol); without ONNX Runtime on the PC it uses the lexical fallback.
  */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35])
@@ -45,6 +46,7 @@ class DataLayerTest {
     private val time = FakeTime(1_780_000_000_000L)
 
     @Before fun setUp() {
+        EngineProvider.backendFactory = ::HostEngineBackend
         db = Room.inMemoryDatabaseBuilder(context, AppDatabase::class.java).allowMainThreadQueries().build()
     }
 

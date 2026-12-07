@@ -41,8 +41,9 @@ class ChatProbeTest {
             out.append("**Lola:** ${r.message.text}\n\n")
             for (a in answers) {
                 if (r.ended) break
-                r = engine.respond(r.state, a, ctx)
-                val an = r.analysis
+                val d = engine.respondDetailed(r.state, a, ctx)
+                r = d.result
+                val an = d.analysis
                 out.append("> **Learner:** $a  \n> `${an?.act} mood=${an?.mood} yn=${an?.yesNo} ents=${an?.entities?.map { it.id + (if (it.negated) "(neg)" else "") }}`\n\n")
                 r.correction?.let { out.append("*(correction: ${it.corrected})*\n\n") }
                 out.append("**Lola:** ${r.message.text}\n\n")

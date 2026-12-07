@@ -3,7 +3,6 @@ package com.lolaspeak.engine.dialogue
 import com.lolaspeak.engine.content.QuestionType
 import com.lolaspeak.engine.content.Tense
 import com.lolaspeak.engine.grammar.GrammarCorrection
-import com.lolaspeak.engine.intent.UserAnalysis
 import com.lolaspeak.engine.memory.MemoryItem
 import com.lolaspeak.engine.model.CefrLevel
 import com.lolaspeak.engine.model.EngineSettings
@@ -101,6 +100,7 @@ data class SessionState(
     }
 }
 
+@Serializable
 data class SessionParams(
     val topics: List<String>,
     val epochDay: Long,
@@ -112,8 +112,10 @@ data class SessionParams(
     val sessionId: String = "session-$epochDay-$sessionIndexToday",
 )
 
+@Serializable
 data class QuestionStat(val lastEpochDay: Long, val count: Int)
 
+@Serializable
 /** A read-only snapshot of what the app knows about the learner. */
 data class LearnerContext(
     val settings: EngineSettings = EngineSettings(),
@@ -128,18 +130,21 @@ data class LearnerContext(
     val conversationCount: Int = 0,
 )
 
+@Serializable
 data class VocabHighlight(val word: String, val start: Int, val end: Int)
 
+@Serializable
 data class BotMessage(val text: String, val highlights: List<VocabHighlight> = emptyList())
 
+@Serializable
 data class SessionSummary(val learnerTurns: Int, val corrections: Int, val newWords: Int, val topics: List<String>)
 
+@Serializable
 /** Output of one engine step. The app persists it; the engine itself is stateless. */
 data class TurnResult(
     val state: SessionState,
     val message: BotMessage,
     val correction: GrammarCorrection?,
-    val analysis: UserAnalysis?,
     val newMemories: List<MemoryItem>,
     val usedMemoryKeys: List<String>,
     val askedQuestionId: String?,

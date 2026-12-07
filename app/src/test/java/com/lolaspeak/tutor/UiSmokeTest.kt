@@ -30,6 +30,11 @@ import org.robolectric.annotation.Config
 class UiSmokeTest {
     @get:Rule val hilt = HiltAndroidRule(this)
 
+    init {
+        // The Android libengine.so cannot load on the JVM; run the engine through the same JSON protocol.
+        com.lolaspeak.tutor.data.engine.EngineProvider.backendFactory = ::HostEngineBackend
+    }
+
     private fun waitUntil(what: String, timeoutMs: Long = 60_000, condition: () -> Boolean) {
         val end = System.currentTimeMillis() + timeoutMs
         while (System.currentTimeMillis() < end) {

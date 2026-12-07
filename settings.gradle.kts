@@ -15,4 +15,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "LolaSpeakTutor"
 include(":app")
+include(":engine-api")
 include(":engine")
